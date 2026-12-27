@@ -542,6 +542,8 @@ const WORK=[
  {v:"reel-burger.mp4",p:"reel-burger.jpg",tpl:1,en:["Stack'd Burgers","Restaurant promo · 2026"],ar:["ستاكد برجر","إعلان مطعم · 2026"]},
  {v:"reel-cafe.mp4",p:"reel-cafe.jpg",tpl:1,en:["Orvane Coffee","Café launch · 2026"],ar:["أورفان كوفي","إطلاق مقهى · 2026"]},
  {v:"reel-restaurant.mp4?v=2",p:"reel-restaurant.jpg?v=2",tpl:1,en:["The Palestinian House","Restaurant dishes · 2026"],ar:["البيت الفلسطيني","أطباق مطعم · 2026"]},
+ {v:"ugc-restaurant.mp4",p:"ugc-restaurant.jpg",lab:{en:"AI UGC",ar:"UGC بالذكاء"},en:["UGC sample · restaurant","AI UGC sample · customer style"],ar:["عينة UGC · مطعم","عينة UGC بالذكاء الاصطناعي · بأسلوب زبون"]},
+ {v:"ugc-coffee.mp4",p:"ugc-coffee.jpg",lab:{en:"AI UGC",ar:"UGC بالذكاء"},en:["UGC sample · coffee brand","AI UGC sample · customer style"],ar:["عينة UGC · براند قهوة","عينة UGC بالذكاء الاصطناعي · بأسلوب زبون"]},
  {v:"book-reel-clean.mp4",p:"book-reel-clean.jpg",en:["Book store promo","Author promo · 2026"],ar:["إعلان متجر كتب","إعلان مؤلف · 2026"]},
  {v:"gaza-reel-clean.mp4",p:"gaza-reel-clean.jpg",en:["Gaza designs shop","Product promo · 2026"],ar:["متجر تصاميم غزة","إعلان منتجات · 2026"]}
 ];
@@ -595,7 +597,7 @@ function render(){
  const t=T[L];
  $("#fml").innerHTML=NAV.map((n,i)=>`<li><a href="${n[0]}" style="transition-delay:${.03*i}s"><svg viewBox="0 0 24 24" aria-hidden="true">${NICO[n[0]]||""}</svg><span>${esc(n[1][L])}</span></a></li>`).join("");
  const fr=FILM.map(f=>`<figure><img src="${f[0]}" alt=""><figcaption>${esc(f[1])}</figcaption></figure>`).join("");$("#film").innerHTML=fr+fr;
- $("#phones").innerHTML=WORK.map((w,i)=>`<article class="ph rv"><div class="device"><div class="screen"><span class="notch"></span><video muted loop playsinline preload="none" poster="${w.p}" data-src="${w.v}"></video><button class="snd" type="button" data-i="${i}">${esc(t.snd)}</button><div class="side"><i></i><i></i><i></i></div><div class="ui"><b>@hazemabuhamda</b>${esc(w[L][0])}</div></div></div><div class="meta"><div><h3>${esc(w[L][0])}</h3><p>${esc(w[L][1])}</p></div><span class="mono" style="color:var(--red)">${w.tpl?esc(t.tpl):"0"+(i+1)}</span></div></article>`).join("");
+ $("#phones").innerHTML=WORK.map((w,i)=>`<article class="ph rv"><div class="device"><div class="screen"><span class="notch"></span><video muted loop playsinline preload="none" poster="${w.p}" data-src="${w.v}"></video><button class="snd" type="button" data-i="${i}">${esc(t.snd)}</button><div class="side"><i></i><i></i><i></i></div><div class="ui"><b>@hazemabuhamda</b>${esc(w[L][0])}</div></div></div><div class="meta"><div><h3>${esc(w[L][0])}</h3><p>${esc(w[L][1])}</p></div><span class="mono" style="color:var(--red)">${w.lab?esc(w.lab[L]):w.tpl?esc(t.tpl):"0"+(i+1)}</span></div></article>`).join("");
  $$("#phones video").forEach(v=>vio.observe(v));
  $("#ticks").innerHTML=t.ticks.map(x=>`<li>${esc(x)}</li>`).join("");
  $("#svc").innerHTML=SVC.map((s,i)=>`<div class="sv rv"><span class="n mono">0${i+1}</span><h3>${esc(s[L][0])}</h3><div><p>${esc(s[L][1])}</p><span class="tags mono">${esc(s.tags)}</span></div><div class="pr">${s.p?`<a class="seepr" href="#pricing">${esc(t.seePr)}</a>`:esc(t.onReq)}</div></div>`).join("");
