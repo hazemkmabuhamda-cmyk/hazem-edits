@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Manrope:wght@400;500;700;800&family=IBM+Plex+Mono:wght@400;500&family=Cairo:wght@700;900&family=IBM+Plex+Sans+Arabic:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:dark;--bg:#0a0a0a;--bg2:#121110;--bg3:#1a1817;--ink:#efe9df;--mute:#9c968c;--line:#2a2725;--red:#ff3b2a;--disp:'Anton','Cairo',Impact,sans-serif;--body:'Manrope','IBM Plex Sans Arabic',system-ui,sans-serif;--mono:'IBM Plex Mono',ui-monospace,Menlo,monospace}
+:root{color-scheme:dark;--bg:#0a0a0a;--bg2:#121110;--bg3:#1a1817;--ink:#efe9df;--mute:#9c968c;--line:#2a2725;--red:#F2A93B;--rec:#ff3b2a;--on:#140d04;--disp:'Anton','Cairo',Impact,sans-serif;--body:'Manrope','IBM Plex Sans Arabic',system-ui,sans-serif;--mono:'IBM Plex Mono',ui-monospace,Menlo,monospace}
 :root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:70px}
@@ -23,8 +23,8 @@ a{color:inherit}img,video{display:block;max-width:100%}button{font:inherit;color
 .grain{position:fixed;inset:-50%;pointer-events:none;z-index:90;opacity:.06;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");animation:gr 1.2s steps(6) infinite}
 @keyframes gr{0%{transform:translate(0)}33%{transform:translate(-3%,2%)}66%{transform:translate(2%,-4%)}100%{transform:translate(0)}}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 24px;border-radius:99px;border:1px solid transparent;background:var(--ink);color:var(--bg);font-weight:800;text-decoration:none;transition:transform .25s,background .25s,color .25s}
-.btn:hover{transform:translateY(-2px);background:var(--red);color:#fff}
-.btn.red{background:var(--red);color:#fff}.btn.red:hover{background:var(--ink);color:var(--bg)}
+.btn:hover{transform:translateY(-2px);background:var(--red);color:var(--on)}
+.btn.red{background:var(--red);color:var(--on)}.btn.red:hover{background:var(--ink);color:var(--bg)}
 .btn.line{background:none;border-color:var(--line);color:var(--ink)}.btn.line:hover{border-color:var(--red);background:none;color:var(--ink)}
 .btn i{width:28px;height:28px;border-radius:50%;background:currentColor;display:grid;place-items:center;margin-inline-end:-12px}
 .btn i::after{content:"↗";color:var(--bg);font-style:normal;font-size:14px}
@@ -37,7 +37,7 @@ nav .wrap{display:flex;align-items:center;gap:18px;height:66px}
 .logo{font:400 22px/1 var(--disp);letter-spacing:.02em;text-decoration:none;margin-inline-end:auto}
 [dir=rtl] .logo{font-weight:900;font-size:20px}
 .rec{display:flex;align-items:center;gap:8px;color:var(--ink)}
-.rec b{width:8px;height:8px;border-radius:50%;background:var(--red);animation:bl 1.4s infinite}
+.rec b{width:8px;height:8px;border-radius:50%;background:var(--rec);animation:bl 1.4s infinite}
 @keyframes bl{50%{opacity:.2}}
 .clock{color:var(--mute)}
 .lang,.menu-b{border:1px solid var(--line);background:none;border-radius:99px;min-height:40px;padding:0 16px;font-size:14px}
@@ -102,7 +102,7 @@ h2 em{font-style:normal;color:var(--red)}
 .sel .frame img{width:100%;height:100%;object-fit:cover;transform:scale(1.15);transition:transform 2s cubic-bezier(.2,.8,.2,1)}
 .sel .frame.in img{transform:scale(1)}
 .sel .frame .tc{position:absolute;top:14px;inset-inline-start:14px;display:flex;gap:8px;align-items:center}
-.sel .frame .tc b{width:8px;height:8px;border-radius:50%;background:var(--red)}
+.sel .frame .tc b{width:8px;height:8px;border-radius:50%;background:var(--rec)}
 .sel .corner{position:absolute;width:22px;height:22px;border:solid rgba(239,233,223,.6);border-width:0}
 .c1{top:12px;right:12px;border-top-width:2px!important;border-right-width:2px!important}.c2{bottom:12px;left:12px;border-bottom-width:2px!important;border-left-width:2px!important}
 .cred{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px 24px;border-top:1px solid var(--line);padding-top:20px;margin:22px 0}
@@ -144,7 +144,7 @@ h2 em{font-style:normal;color:var(--red)}
 .ph h3{margin:0;font-size:16px}.ph p{margin:2px 0 0;color:var(--mute);font-size:14px}
 .pn{display:flex;gap:10px}
 .pn button{width:48px;height:48px;border-radius:50%;border:1px solid var(--line);background:none;font-size:20px}
-.pn button:hover{background:var(--red);border-color:var(--red)}
+.pn button:hover{background:var(--red);border-color:var(--red);color:var(--on)}
 
 /* grade slider */
 .grade{position:relative;aspect-ratio:16/9;overflow:hidden;border-radius:6px;user-select:none;touch-action:pan-y;background:#000}
@@ -182,7 +182,7 @@ h2 em{font-style:normal;color:var(--red)}
 .plan{border:1px solid var(--line);border-radius:22px;padding:28px 24px;display:flex;flex-direction:column;background:var(--bg2);transition:transform .35s,border-color .35s;position:relative}
 .plan:hover{transform:translateY(-6px);border-color:#4a4542}
 .plan.hot{border-color:var(--red)}
-.plan .badge{position:absolute;top:-12px;inset-inline-start:22px;background:var(--red);color:#fff;font-size:12px;font-weight:800;padding:5px 12px;border-radius:99px}
+.plan .badge{position:absolute;top:-12px;inset-inline-start:22px;background:var(--red);color:var(--on);font-size:12px;font-weight:800;padding:5px 12px;border-radius:99px}
 .plan h4{margin:0;color:var(--mute);font-weight:500}
 .price{font:400 64px/1 var(--disp);margin:14px 0 6px}
 .plan .what{font-weight:700;margin:0 0 16px;min-height:3em}
@@ -301,10 +301,11 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;
 .hsoc a{display:inline-flex;align-items:center;justify-content:center;width:42px;height:42px;padding:0!important}.hsoc .ico{width:20px;height:20px}
 .soc a,.fsoc a,.foot a{display:inline-flex;align-items:center;gap:8px}
 .cta .ico-youtube,.cta .ico-instagram{fill:currentColor}
-.shop{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between;border:1px solid var(--line);border-radius:20px;padding:28px;background:linear-gradient(120deg,rgba(255,59,36,.16),transparent 60%),var(--bg2)}
+.shop{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between;border:1px solid var(--line);border-radius:20px;padding:28px;background:linear-gradient(120deg,rgba(242,169,59,.14),transparent 60%),var(--bg2)}
 .shop h3{margin:0 0 6px;font:400 clamp(26px,2.6vw,36px)/1 var(--disp);text-transform:uppercase}[dir=rtl] .shop h3{font-weight:900;line-height:1.3}
 .shop p{margin:0;color:var(--mute);max-width:52ch}.shop .tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}.shop .tags span{border:1px solid var(--line);border-radius:99px;padding:6px 12px;font-size:13px}
 .bkbtns{display:flex;gap:10px;flex-wrap:wrap}
+.seepr{font:500 14px var(--mono);color:var(--red);text-decoration:none;white-space:nowrap}.seepr:hover{text-decoration:underline}
 .fsoc{display:flex;gap:18px}.fsoc a{text-decoration:none;color:var(--ink)}.fsoc a:hover{color:var(--red)}
 footer .end{font:400 clamp(28px,4vw,48px)/1 var(--disp);color:var(--ink);text-transform:uppercase}
 [dir=rtl] .fsoc{display:flex;gap:18px}.fsoc a{text-decoration:none;color:var(--ink)}.fsoc a:hover{color:var(--red)}
@@ -356,18 +357,9 @@ footer .end{font-weight:900}
  </div>
 </section>
 
-<section id="pricing">
+<section id="process">
  <div class="wrap">
-  <div class="sh"><div><p class="lab mono"><b>02</b> <span data-k="pLab">Packages</span></p><h2 class="rv" data-k-html="pH">Clear <em>prices</em></h2><p class="sub rv" data-k="pS"></p></div></div>
-  <div class="tabs" role="tablist"><button type="button" role="tab" aria-selected="true" data-t="yt" data-k="tYt">YouTube editing</button><button type="button" role="tab" aria-selected="false" data-t="rl" data-k="tRl">Reels and shorts</button></div>
-  <div class="plans" id="plans"></div>
-  <div class="extra"><span><b>+$5</b> <span data-k="x1">extra revision</span></span><span><b>$15+</b> <span data-k="x2">logo design</span></span><span><b>$10+</b> <span data-k="x3">social media ad designs</span></span></div>
- </div>
-</section>
-
-<section id="process" style="background:var(--bg2)">
- <div class="wrap">
-  <div class="sh"><div><p class="lab mono"><b>03</b> <span data-k="prLab">Process</span></p><h2 class="rv" data-k-html="prH">From raw clips to <em>ready to post</em></h2></div></div>
+  <div class="sh"><div><p class="lab mono"><b>02</b> <span data-k="prLab">Process</span></p><h2 class="rv" data-k-html="prH">From raw clips to <em>ready to post</em></h2></div></div>
   <div class="ed" id="ed">
    <div class="bar1 mono"><span>YOUR_VIDEO_FINAL_v2.mp4</span><span id="tc2">00:00:00:00</span></div>
    <div class="tracks" id="tracks"></div>
@@ -376,24 +368,24 @@ footer .end{font-weight:900}
  </div>
 </section>
 
-<section id="work">
+<section id="work" style="background:var(--bg2)">
  <div class="wrap">
-  <div class="sh"><div><p class="lab mono"><b>04</b> <span data-k="wLab">Selected work</span></p><h2 class="rv" data-k-html="wH">Reels made for <em>the feed</em></h2><p class="sub rv" data-k="wS"></p></div><div class="pn"><button type="button" id="prev" aria-label="Previous">‹</button><button type="button" id="next" aria-label="Next">›</button></div></div>
+  <div class="sh"><div><p class="lab mono"><b>03</b> <span data-k="wLab">Selected work</span></p><h2 class="rv" data-k-html="wH">Reels made for <em>the feed</em></h2><p class="sub rv" data-k="wS"></p></div><div class="pn"><button type="button" id="prev" aria-label="Previous">‹</button><button type="button" id="next" aria-label="Next">›</button></div></div>
   <div class="phones" id="phones" tabindex="0"></div>
  </div>
 </section>
 
-<section id="field" style="background:var(--bg2)">
+<section id="field">
  <div class="wrap">
-  <div class="sh"><div><p class="lab mono"><b>05</b> <span data-k="fLab">On location</span></p><h2 class="rv" data-k-html="fH">Filming, events and <em>freelance</em></h2><p class="sub rv" data-k="fS"></p></div></div>
+  <div class="sh"><div><p class="lab mono"><b>04</b> <span data-k="fLab">On location</span></p><h2 class="rv" data-k-html="fH">Filming, events and <em>freelance</em></h2><p class="sub rv" data-k="fS"></p></div></div>
   <div class="fgrid" id="fgrid"></div>
   <p class="note" data-k="fN"></p>
  </div>
 </section>
 
-<section id="grade">
+<section id="grade" style="background:var(--bg2)">
  <div class="wrap gradeg">
-  <div><p class="lab mono"><b>06</b> <span data-k="gLab">Colour and sound</span></p><h2 class="rv" data-k-html="gH">Flat in. <em>Graded</em> out.</h2><p class="sub rv" data-k="gS"></p><ul class="ticks rv" id="ticks"></ul></div>
+  <div><p class="lab mono"><b>05</b> <span data-k="gLab">Colour and sound</span></p><h2 class="rv" data-k-html="gH">Flat in. <em>Graded</em> out.</h2><p class="sub rv" data-k="gS"></p><ul class="ticks rv" id="ticks"></ul></div>
   <div class="grade rv" id="gr" style="--p:50%">
    <img class="raw" src="mock-banner.jpg" alt=""><img class="after" src="mock-banner.jpg" alt="">
    <span class="bar"></span><span class="t1 mono" data-k="gRaw">Flat</span><span class="t2 mono" data-k="gFin">Graded</span>
@@ -402,9 +394,9 @@ footer .end{font-weight:900}
  </div>
 </section>
 
-<section id="selected" style="background:var(--bg2)">
+<section id="selected">
  <div class="wrap">
-  <p class="lab mono"><b>07</b> <span data-k="selLab">Selected frame</span></p>
+  <p class="lab mono"><b>06</b> <span data-k="selLab">Selected frame</span></p>
   <div class="sel">
    <div class="frame wipe" id="self"><img src="mock-menu.jpg" alt=""><span class="tc mono"><b></b>A001_C014 · 23.976</span><span class="corner c1"></span><span class="corner c2"></span></div>
    <div class="rv">
@@ -416,10 +408,10 @@ footer .end{font-weight:900}
  </div>
 </section>
 
-<section id="about" class="about">
+<section id="about" class="about" style="background:var(--bg2)">
  <div id="lens" aria-hidden="true"></div>
  <div class="wrap">
-  <p class="lab mono"><b>08</b> <span data-k="aLab">The story</span></p>
+  <p class="lab mono"><b>07</b> <span data-k="aLab">The story</span></p>
   <p class="big rv" data-k-html="aBig">A cameraman from Gaza who spent fifteen years filming the news. <span>Now I cut your footage with the same eye for story.</span></p>
   <div class="stats rv">
    <div class="stat"><b>15<em>y</em></b><span data-k="s1">behind a TV news camera</span></div>
@@ -431,17 +423,17 @@ footer .end{font-weight:900}
  </div>
 </section>
 
-<section id="design" style="background:var(--bg2)">
+<section id="design">
  <div class="wrap">
-  <div class="sh"><div><p class="lab mono"><b>09</b> <span data-k="dLab">Design</span></p><h2 class="rv" data-k-html="dH">Brands, menus and <em>print</em></h2><p class="sub rv" data-k="dS"></p></div></div>
+  <div class="sh"><div><p class="lab mono"><b>08</b> <span data-k="dLab">Design</span></p><h2 class="rv" data-k-html="dH">Brands, menus and <em>print</em></h2><p class="sub rv" data-k="dS"></p></div></div>
   <div class="gal" id="gal"></div>
   <p class="note" data-k="dN"></p>
  </div>
 </section>
 
-<section id="experience">
+<section id="experience" style="background:var(--bg2)">
  <div class="wrap">
-  <div class="sh"><div><p class="lab mono"><b>10</b> <span data-k="xLab">Experience</span></p><h2 class="rv" data-k-html="xH">From Gaza newsrooms to <em>Kuala Lumpur</em></h2></div></div>
+  <div class="sh"><div><p class="lab mono"><b>09</b> <span data-k="xLab">Experience</span></p><h2 class="rv" data-k-html="xH">From Gaza newsrooms to <em>Kuala Lumpur</em></h2></div></div>
   <div class="xp" id="xp"></div>
   <div class="two">
    <div class="rv"><h4 data-k="sk">Skills and tools</h4><div class="chips" id="chips"></div></div>
@@ -451,19 +443,28 @@ footer .end{font-weight:900}
  </div>
 </section>
 
-<section id="books" style="background:var(--bg2)">
+<section id="books">
  <div class="wrap">
-  <div class="sh"><div><p class="lab mono"><b>11</b> <span data-k="bLab">Books</span></p><h2 class="rv" data-k-html="bH">Writing <em>Gaza</em></h2></div><div class="bkbtns rv"><a class="btn red" href="https://payhip.com/hazemabuhamda" target="_blank" rel="noopener" data-k="bStore">Visit my books</a><a class="btn line" href="https://www.redbubble.com/people/hazemabuhamda/shop" target="_blank" rel="noopener" data-k="bShop">Visit my shop</a></div></div>
+  <div class="sh"><div><p class="lab mono"><b>10</b> <span data-k="bLab">Books</span></p><h2 class="rv" data-k-html="bH">Writing <em>Gaza</em></h2></div><div class="bkbtns rv"><a class="btn red" href="https://payhip.com/hazemabuhamda" target="_blank" rel="noopener" data-k="bStore">Visit my books</a><a class="btn line" href="https://www.redbubble.com/people/hazemabuhamda/shop" target="_blank" rel="noopener" data-k="bShop">Visit my shop</a></div></div>
   <div class="books"><div class="books" id="books-l" style="grid-column:1/-1"></div>
    <div class="shop rv"><div><h3 data-k="shH">My T-shirt shop</h3><p data-k="shP">T-shirts, mugs, stickers and more with my own designs. Printed and shipped worldwide by Redbubble.</p><div class="tags"><span data-k="shT1">T-shirts</span><span data-k="shT2">Mugs</span><span data-k="shT3">Stickers</span></div></div><a class="btn red" href="https://www.redbubble.com/people/hazemabuhamda/shop" target="_blank" rel="noopener" data-k="bShop">Visit my shop</a></div>
   </div>
  </div>
 </section>
 
-<section id="faq">
+<section id="faq" style="background:var(--bg2)">
  <div class="wrap">
-  <div class="sh"><div><p class="lab mono"><b>12</b> <span data-k="qLab">FAQ</span></p><h2 class="rv" data-k-html="qH">Questions, <em>answered</em></h2></div></div>
+  <div class="sh"><div><p class="lab mono"><b>11</b> <span data-k="qLab">FAQ</span></p><h2 class="rv" data-k-html="qH">Questions, <em>answered</em></h2></div></div>
   <div class="faq" id="faql"></div>
+ </div>
+</section>
+
+<section id="pricing">
+ <div class="wrap">
+  <div class="sh"><div><p class="lab mono"><b>12</b> <span data-k="pLab">Packages</span></p><h2 class="rv" data-k-html="pH">Clear <em>prices</em></h2><p class="sub rv" data-k="pS"></p></div></div>
+  <div class="tabs" role="tablist"><button type="button" role="tab" aria-selected="true" data-t="yt" data-k="tYt">YouTube editing</button><button type="button" role="tab" aria-selected="false" data-t="rl" data-k="tRl">Reels and shorts</button></div>
+  <div class="plans" id="plans"></div>
+  <div class="extra"><span><b>+$5</b> <span data-k="x1">extra revision</span></span><span><b>$15+</b> <span data-k="x2">logo design</span></span><span><b>$10+</b> <span data-k="x3">social media ad designs</span></span></div>
  </div>
 </section>
 
@@ -495,7 +496,7 @@ a1:"I grew up in Gaza and studied public relations and media at Al-Aqsa Universi
 a2:"News taught me what keeps people watching: a clear story, honest pictures and no wasted seconds. Since 2021 I've been based in Kuala Lumpur, where I make documentary content about Gaza, write books, and edit for channels and creators anywhere.",
 wLab:"Selected work",wH:'Reels made for <em>the feed</em>',wS:"Promo reels with motion graphics, titles, music and sound effects. Reels marked Template are samples for fictional brands. Tap Sound to listen.",snd:"Sound",mute:"Mute",tpl:"Template",prev:"Previous",next:"Next",
 gLab:"Colour and sound",gH:'Flat in. <em>Graded</em> out.',gS:"Drag the slider. A grade changes how a picture feels, and good sound keeps people watching. Demo on a sample image.",gRaw:"Flat",gFin:"Graded",ticks:["Colour correction and a look that fits your brand","Clean audio, music and sound effects","Captions in Arabic or English, hooks and pacing"],
-svLab:"What I do",svH:'Edits for every <em>screen</em>',from:"From",onReq:"Price on request",
+svLab:"What I do",svH:'Edits for every <em>screen</em>',from:"From",seePr:"See prices ↓",onReq:"Price on request",
 pLab:"Packages",pH:'Clear <em>prices</em>',pS:"Prices in US dollars, paid by PayPal. Not sure which fits? Email me your footage and I'll tell you.",tYt:"YouTube editing",tRl:"Reels and shorts",x1:"extra revision",x2:"logo design",x3:"social media ad designs",pick:"Choose",pay:"Pay with PayPal",pop:"Most popular",
 fLab:"On location",fH:'Filming, events and <em>freelance</em>',fS:"Fifteen years filming news on the ground, available for your channel, agency or event. Priced per assignment.",fN:"Filming and event shoots: assignments outside Malaysia, on request. Editing and collaboration: remote, worldwide.",ask:"Ask for a quote",
 prLab:"Process",prH:'From raw clips to <em>ready to post</em>',
@@ -512,7 +513,7 @@ a1:"كبرت في غزة ودرست العلاقات العامة والإعلا
 a2:"علّمتني الأخبار شو اللي بخلّي الناس تكمّل المشاهدة: قصة واضحة، صور صادقة، ولا ثانية ضايعة. من 2021 وأنا بكوالالمبور، بصنع محتوى وثائقي عن غزة، بكتب كتب، وبعمل مونتاج لقنوات وصنّاع محتوى من كل مكان.",
 wLab:"أعمال مختارة",wH:'ريلز معمولة <em>للفيد</em>',wS:"ريلز إعلانية مع موشن جرافيك وعناوين وموسيقى ومؤثرات صوتية. المكتوب عليها «قالب» نماذج لعلامات خيالية. اضغط «صوت» لتسمع.",snd:"صوت",mute:"كتم",tpl:"قالب",prev:"السابق",next:"التالي",
 gLab:"الألوان والصوت",gH:'لقطة باهتة. <em>ونتيجة</em> سينمائية.',gS:"اسحب السلايدر. التلوين بيغيّر إحساس الصورة، والصوت النظيف بخلّي الناس تكمّل. عرض توضيحي على صورة نموذجية.",gRaw:"قبل",gFin:"بعد",ticks:["تصحيح ألوان ولوك مناسب لهويتك","صوت نظيف وموسيقى ومؤثرات","ترجمة بالعربي أو الإنجليزي، بدايات جاذبة وإيقاع"],
-svLab:"شو بعمل",svH:'مونتاج لكل <em>شاشة</em>',from:"من",onReq:"السعر حسب الطلب",
+svLab:"شو بعمل",svH:'مونتاج لكل <em>شاشة</em>',from:"من",seePr:"شوف الأسعار ↓",onReq:"السعر حسب الطلب",
 pLab:"الباقات",pH:'أسعار <em>واضحة</em>',pS:"الأسعار بالدولار الأمريكي والدفع عبر PayPal. مش متأكد أي باقة تناسبك؟ ابعثلي لقطاتك وأنا بقلك.",tYt:"مونتاج يوتيوب",tRl:"ريلز وشورتس",x1:"تعديل إضافي",x2:"تصميم شعار",x3:"تصاميم إعلانات سوشيال ميديا",pick:"اختر",pay:"ادفع عبر PayPal",pop:"الأكثر طلباً",
 fLab:"بالموقع",fH:'تصوير، مناسبات، و<em>عمل بالقطعة</em>',fS:"خمسة عشر عاماً من تصوير الأخبار بالميدان، متاحة لقناتك أو وكالتك أو مناسبتك. السعر حسب المهمة.",fN:"التصوير الميداني وتصوير المناسبات: مهام خارج ماليزيا وحسب الطلب. المونتاج والتعاون: عن بُعد، لأي مكان بالعالم.",ask:"اطلب عرض سعر",
 prLab:"طريقة العمل",prH:'من اللقطات الخام <em>للنشر</em>',
@@ -523,7 +524,7 @@ qLab:"أسئلة",qH:'أسئلة <em>وأجوبة</em>',
 cLab:"تواصل",cH:"خلّينا نعمل فيديو بينحضر",cS:"ابعثلي رابط اللقطات وكم سطر عن الفيديو اللي بدك إياه، وبرد عليك بالباقة المناسبة وموعد التسليم.",cBtn:"ابدأ مشروعك",cCopy:"انسخ الإيميل",copied:"تم النسخ",sReel:"الشوريل",sBooks:"الكتب",end:"نهاية الشريط",
 mq:["خلّينا نعمل إشي بيستاهل المشاهدة","ابدأ مشروعك","عن بُعد · لكل العالم"]}
 };
-const NAV=[["#services",{en:"Services",ar:"الخدمات"}],["#pricing",{en:"Pricing",ar:"الأسعار"}],["#work",{en:"Work",ar:"الأعمال"}],["#about",{en:"Story",ar:"القصة"}],["#design",{en:"Design",ar:"التصميم"}],["#experience",{en:"Experience",ar:"الخبرة"}],["#books",{en:"Books & shop",ar:"كتبي ومتجري"}],["#contact",{en:"Contact",ar:"تواصل"}]];
+const NAV=[["#services",{en:"Services",ar:"الخدمات"}],["#work",{en:"Work",ar:"الأعمال"}],["#about",{en:"Story",ar:"القصة"}],["#design",{en:"Design",ar:"التصميم"}],["#experience",{en:"Experience",ar:"الخبرة"}],["#books",{en:"Books & shop",ar:"كتبي ومتجري"}],["#pricing",{en:"Pricing",ar:"الأسعار"}],["#contact",{en:"Contact",ar:"تواصل"}]];
 const WORK=[
  {v:"reel-burger.mp4",p:"reel-burger.jpg",tpl:1,en:["Stack'd Burgers","Restaurant promo · 2026"],ar:["ستاكد برجر","إعلان مطعم · 2026"]},
  {v:"reel-cafe.mp4",p:"reel-cafe.jpg",tpl:1,en:["Orvane Coffee","Café launch · 2026"],ar:["أورفان كوفي","إطلاق مقهى · 2026"]},
@@ -531,7 +532,7 @@ const WORK=[
  {v:"book-reel-clean.mp4",p:"book-reel-clean.jpg",en:["Book store promo","Author promo · 2026"],ar:["إعلان متجر كتب","إعلان مؤلف · 2026"]},
  {v:"gaza-reel-clean.mp4",p:"gaza-reel-clean.jpg",en:["Gaza designs shop","Product promo · 2026"],ar:["متجر تصاميم غزة","إعلان منتجات · 2026"]}
 ];
-const FILM=[["mock-menu.jpg","Sumaq House"],["reel-burger.jpg","Stack'd"],["mock-coffee.jpg","Orvane"],["book-memoir.jpg","Erased from Afar"],["mock-banner.jpg","Velt"],["reel-cafe.jpg","Cardamom latte"],["mock-invite.jpg","Layla & Omar"],["mock-gym.jpg","Kestra"],["reel-restaurant.jpg","Hummus"],["mock-phone.jpg","Double smash"],["book-moataz.jpg","Moataz"]];
+const FILM=[["ph-2.jpg","On set"],["ph-3.jpg","Field shoot"],["ph-4.jpg","Rooftop live"],["ph-5.jpg","Street story"],["ph-6.jpg","Night shift"],["ph-1.jpg","Out with the camera"],["ph-7.jpg","Interview set"],["ph-8.jpg","Press"]];
 const SVC=[
  {tags:"9:16 · Captions · Hooks",en:["Reels and shorts","Vertical edits for TikTok, Instagram and YouTube Shorts, with hooks, captions, music and sound effects."],ar:["ريلز وشورتس","مونتاج عمودي لتيك توك وإنستغرام وشورتس يوتيوب، مع بدايات جاذبة وترجمة وموسيقى ومؤثرات."],p:"$10"},
  {tags:"16:9 · Story · Colour",en:["YouTube videos","Story structure, pacing, captions, colour and clean audio for long-form videos."],ar:["فيديوهات يوتيوب","بناء القصة والإيقاع والترجمة والتلوين والصوت النظيف للفيديوهات الطويلة."],p:"$15"},
@@ -582,7 +583,7 @@ function render(){
  $("#phones").innerHTML=WORK.map((w,i)=>`<article class="ph rv"><div class="device"><div class="screen"><span class="notch"></span><video muted loop playsinline preload="none" poster="${w.p}" data-src="${w.v}"></video><button class="snd" type="button" data-i="${i}">${esc(t.snd)}</button><div class="side"><i></i><i></i><i></i></div><div class="ui"><b>@hazemabuhamda</b>${esc(w[L][0])}</div></div></div><div class="meta"><div><h3>${esc(w[L][0])}</h3><p>${esc(w[L][1])}</p></div><span class="mono" style="color:var(--red)">${w.tpl?esc(t.tpl):"0"+(i+1)}</span></div></article>`).join("");
  $$("#phones video").forEach(v=>vio.observe(v));
  $("#ticks").innerHTML=t.ticks.map(x=>`<li>${esc(x)}</li>`).join("");
- $("#svc").innerHTML=SVC.map((s,i)=>`<div class="sv rv"><span class="n mono">0${i+1}</span><h3>${esc(s[L][0])}</h3><div><p>${esc(s[L][1])}</p><span class="tags mono">${esc(s.tags)}</span></div><div class="pr">${s.p?`<small>${esc(t.from)}</small>${s.p}`:esc(t.onReq)}</div></div>`).join("");
+ $("#svc").innerHTML=SVC.map((s,i)=>`<div class="sv rv"><span class="n mono">0${i+1}</span><h3>${esc(s[L][0])}</h3><div><p>${esc(s[L][1])}</p><span class="tags mono">${esc(s.tags)}</span></div><div class="pr">${s.p?`<a class="seepr" href="#pricing">${esc(t.seePr)}</a>`:esc(t.onReq)}</div></div>`).join("");
  renderPlans();
  $("#fgrid").innerHTML=FIELD.map((f,i)=>`<div class="fc rv"><span class="n mono">0${i+1}</span><h3>${esc(f[L][0])}</h3><p>${esc(f[L][1])}</p><span class="q">${esc(t.onReq)}</span><a class="btn line" href="mailto:hazemkmabuhamda@gmail.com?subject=${encodeURIComponent("Quote: "+f.en[0])}">${esc(t.ask)}</a></div>`).join("");
  $("#tracks").innerHTML=TRACKS.map(tr=>`<div class="trk"><span class="mono">${tr[0]}</span><div class="lane">${tr[1].map((c,j)=>`<span class="clip ${c[2]=="wave"?"wave":""}" style="left:${c[0]}%;width:${c[1]}%;${c[2]!="wave"?"background:"+c[2]+";":""}transition-delay:${j*.15}s">${esc(c[3])}</span>`).join("")}</div></div>`).join("")+`<span class="head"></span>`;
