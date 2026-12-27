@@ -1,0 +1,648 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hazem Abu Hamda | TV cameraman, video editor, filmmaker</title>
+<meta name="claude:search" content="A dark cinematic personal website for a Palestinian TV cameraman, video editor and documentary filmmaker. Visitors watch reels in phone frames, compare a flat and graded image, see an animated editing timeline, browse design mockups, read his career and books, and pick a package. It looks like a film production studio or video editor portfolio, with a tilted filmstrip hero, REC timecode and an Arabic and English switch.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Manrope:wght@400;500;700;800&family=IBM+Plex+Mono:wght@400;500&family=Cairo:wght@700;900&family=IBM+Plex+Sans+Arabic:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0a0a0a;--bg2:#121110;--bg3:#1a1817;--ink:#efe9df;--mute:#9c968c;--line:#2a2725;--red:#ff3b2a;--disp:'Anton','Cairo',Impact,sans-serif;--body:'Manrope','IBM Plex Sans Arabic',system-ui,sans-serif;--mono:'IBM Plex Mono',ui-monospace,Menlo,monospace}
+:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--body);overflow-x:clip;-webkit-font-smoothing:antialiased}
+[dir=rtl]{--disp:'Cairo','Anton',sans-serif;--body:'IBM Plex Sans Arabic','Manrope',sans-serif}
+a{color:inherit}img,video{display:block;max-width:100%}button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+.wrap{max-width:1320px;margin:0 auto;padding:0 clamp(16px,4vw,44px)}
+.mono{font:500 12px/1.3 var(--mono);text-transform:uppercase;letter-spacing:.08em}
+[dir=rtl] .mono{letter-spacing:0;font-family:var(--body);font-size:13px}
+.grain{position:fixed;inset:-50%;pointer-events:none;z-index:90;opacity:.06;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");animation:gr 1.2s steps(6) infinite}
+@keyframes gr{0%{transform:translate(0)}33%{transform:translate(-3%,2%)}66%{transform:translate(2%,-4%)}100%{transform:translate(0)}}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 24px;border-radius:99px;border:1px solid transparent;background:var(--ink);color:var(--bg);font-weight:800;text-decoration:none;transition:transform .25s,background .25s,color .25s}
+.btn:hover{transform:translateY(-2px);background:var(--red);color:#fff}
+.btn.red{background:var(--red);color:#fff}.btn.red:hover{background:var(--ink);color:var(--bg)}
+.btn.line{background:none;border-color:var(--line);color:var(--ink)}.btn.line:hover{border-color:var(--red);background:none;color:var(--ink)}
+.btn i{width:28px;height:28px;border-radius:50%;background:currentColor;display:grid;place-items:center;margin-inline-end:-12px}
+.btn i::after{content:"↗";color:var(--bg);font-style:normal;font-size:14px}
+.btn.red i::after{color:var(--red)}
+
+/* nav */
+nav{position:fixed;inset:0 0 auto;z-index:60;mix-blend-mode:normal;transition:background .3s}
+nav.on{background:rgba(10,10,10,.82);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+nav .wrap{display:flex;align-items:center;gap:18px;height:66px}
+.logo{font:400 22px/1 var(--disp);letter-spacing:.02em;text-decoration:none;margin-inline-end:auto}
+[dir=rtl] .logo{font-weight:900;font-size:20px}
+.rec{display:flex;align-items:center;gap:8px;color:var(--ink)}
+.rec b{width:8px;height:8px;border-radius:50%;background:var(--red);animation:bl 1.4s infinite}
+@keyframes bl{50%{opacity:.2}}
+.clock{color:var(--mute)}
+.lang,.menu-b{border:1px solid var(--line);background:none;border-radius:99px;min-height:40px;padding:0 16px;font-size:14px}
+.menu-b{display:flex;align-items:center;gap:10px}
+.menu-b span{display:grid;gap:4px}.menu-b span::before,.menu-b span::after{content:"";width:18px;height:2px;background:var(--ink);display:block}
+@media(max-width:760px){.rec,.clock,nav .btn{display:none}}
+/* fullscreen menu */
+.fm{position:fixed;inset:0;z-index:80;background:var(--red);color:#120706;clip-path:circle(0% at calc(100% - 60px) 33px);transition:clip-path .8s cubic-bezier(.7,0,.2,1);display:flex;flex-direction:column;padding:20px clamp(16px,4vw,44px) 30px}
+[dir=rtl] .fm{clip-path:circle(0% at 60px 33px)}
+.fm.open{clip-path:circle(150% at calc(100% - 60px) 33px)}
+[dir=rtl] .fm.open{clip-path:circle(150% at 60px 33px)}
+.fm .top{display:flex;justify-content:space-between;align-items:center;height:46px}
+.fm .x{border:1px solid rgba(0,0,0,.3);background:none;border-radius:99px;min-height:44px;padding:0 18px;color:#120706}
+.fm ol{list-style:none;margin:auto 0;padding:0;display:grid;gap:2px}
+.fm a{display:flex;align-items:baseline;gap:18px;text-decoration:none;font:400 clamp(44px,9vw,108px)/1 var(--disp);text-transform:uppercase;transform:translateY(40px);opacity:0;transition:transform .6s,opacity .6s,color .2s}
+[dir=rtl] .fm a{font-weight:900;line-height:1.3}
+.fm a small{font:500 13px var(--mono)}
+.fm a:hover{color:#fff}
+.fm.open a{transform:none;opacity:1}
+.fm .foot{display:flex;flex-wrap:wrap;gap:10px 24px;font-weight:700}
+
+/* hero */
+.hero{position:relative;min-height:100svh;padding-top:84px;display:flex;flex-direction:column;overflow:hidden}
+.hero .name{font:400 clamp(64px,17.5vw,300px)/.82 var(--disp);letter-spacing:-.01em;text-transform:uppercase;margin:12px 0 0;white-space:nowrap;text-align:center}
+[dir=rtl] .hero .name{font-weight:900;line-height:1.05;font-size:clamp(64px,16vw,260px)}
+.hero .name span{display:inline-block;transform:translateY(110%);animation:up 1.1s cubic-bezier(.2,.8,.2,1) forwards}
+.hero .name span:nth-child(2){animation-delay:.1s;color:var(--red)}
+@keyframes up{to{transform:none}}
+.strip{position:relative;margin:clamp(10px,3vw,30px) -6vw 0;transform:rotate(-4deg) perspective(1200px) rotateY(-8deg);background:#050505;padding:22px 0;border-block:1px solid #222}
+.strip::before,.strip::after{content:"";position:absolute;inset-inline:0;height:12px;background:repeating-linear-gradient(90deg,transparent 0 14px,#2a2725 14px 30px)}
+.strip::before{top:5px}.strip::after{bottom:5px}
+.film{display:flex;gap:14px;width:max-content;animation:mq 60s linear infinite}
+[dir=rtl] .film{animation-direction:reverse}
+.film figure{margin:0;width:clamp(170px,22vw,300px);flex:none;position:relative}
+.film img{width:100%;aspect-ratio:4/3;object-fit:cover;filter:saturate(.9) contrast(1.05)}
+.film figcaption{position:absolute;top:-17px;inset-inline-start:0;color:var(--red);font:500 10px var(--mono);letter-spacing:.1em;text-transform:uppercase}
+@keyframes mq{to{transform:translateX(-50%)}}
+.hbar{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-top:auto;padding:28px 0}
+.hbar p{margin:0;max-width:30em;color:#cfc8bd;font-size:clamp(16px,1.5vw,18px)}
+.hbar .ctas{display:flex;gap:10px;flex-wrap:wrap}
+.hsoc{display:flex;gap:12px;align-items:center;color:var(--mute)}.hsoc a{color:var(--ink);text-decoration:none;border:1px solid var(--line);border-radius:99px;padding:6px 10px}.hsoc a:hover{border-color:var(--red)}
+.dev{color:var(--mute);display:flex;align-items:center;gap:10px}
+.dev::after{content:"";width:1px;height:30px;background:var(--mute);animation:dv 1.8s infinite}
+@keyframes dv{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+
+/* sections */
+section{padding:clamp(80px,11vw,150px) 0;position:relative}
+.lab{color:var(--mute);margin:0 0 18px;display:flex;gap:12px;align-items:center}
+.lab b{color:var(--red);font-weight:500}
+h2{font:400 clamp(40px,7vw,104px)/.92 var(--disp);text-transform:uppercase;margin:0;letter-spacing:-.005em}
+[dir=rtl] h2{font-weight:900;line-height:1.2}
+h2 em{font-style:normal;color:var(--red)}
+.sh{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:clamp(34px,5vw,60px)}
+.sub{color:var(--mute);max-width:34em;margin:16px 0 0;font-size:17px}
+.rv{opacity:0;transform:translateY(46px);transition:opacity 1s cubic-bezier(.2,.8,.2,1),transform 1s cubic-bezier(.2,.8,.2,1)}
+.rv.in{opacity:1;transform:none}
+.wipe{clip-path:inset(0 0 100% 0);transition:clip-path 1.3s cubic-bezier(.7,0,.2,1)}
+.wipe.in{clip-path:inset(0 0 0 0)}
+
+/* selected frame */
+.sel{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:end}
+.sel .frame{position:relative;aspect-ratio:16/10;overflow:hidden;background:#000;border-radius:4px}
+.sel .frame img{width:100%;height:100%;object-fit:cover;transform:scale(1.15);transition:transform 2s cubic-bezier(.2,.8,.2,1)}
+.sel .frame.in img{transform:scale(1)}
+.sel .frame .tc{position:absolute;top:14px;inset-inline-start:14px;display:flex;gap:8px;align-items:center}
+.sel .frame .tc b{width:8px;height:8px;border-radius:50%;background:var(--red)}
+.sel .corner{position:absolute;width:22px;height:22px;border:solid rgba(239,233,223,.6);border-width:0}
+.c1{top:12px;right:12px;border-top-width:2px!important;border-right-width:2px!important}.c2{bottom:12px;left:12px;border-bottom-width:2px!important;border-left-width:2px!important}
+.cred{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px 24px;border-top:1px solid var(--line);padding-top:20px;margin:22px 0}
+.cred dt{color:var(--mute)}.cred dd{margin:0;font-weight:700}
+.sel h3{font:400 clamp(40px,5vw,72px)/.95 var(--disp);text-transform:uppercase;margin:0}
+[dir=rtl] .sel h3{font-weight:900;line-height:1.2}
+@media(max-width:860px){.sel{grid-template-columns:minmax(0,1fr)}}
+
+/* about */
+.big{font:500 clamp(24px,3.4vw,46px)/1.18 var(--body);margin:0;max-width:22em;letter-spacing:-.01em}
+.big span{color:var(--mute)}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--line);margin-top:clamp(40px,6vw,80px)}
+.stat{padding:26px 18px 0 0;border-inline-end:1px solid var(--line)}
+.stat:last-child{border:0}
+.stat b{display:block;font:400 clamp(54px,7vw,104px)/1 var(--disp)}
+.stat b em{font-style:normal;color:var(--red)}
+.stat span{color:var(--mute);font-size:14px;display:block;margin-top:8px;padding-inline-end:12px}
+@media(max-width:760px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.stat:nth-child(2){border:0}.stat{padding-bottom:22px}}
+.story{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px clamp(24px,5vw,70px);margin-top:clamp(40px,6vw,70px);color:#cfc8bd;font-size:17px}
+.story p{margin:0}
+@media(max-width:760px){.story{grid-template-columns:minmax(0,1fr)}}
+
+/* phones */
+.phones{display:flex;gap:clamp(14px,2vw,26px);overflow-x:auto;scroll-snap-type:x mandatory;padding:10px 4px 24px;scrollbar-width:none}
+.phones::-webkit-scrollbar{display:none}
+.ph{flex:none;width:min(66vw,250px);scroll-snap-align:start}
+.ph:nth-child(even){margin-top:46px}
+.device{position:relative;border-radius:36px;padding:9px;background:linear-gradient(145deg,#2c2a28,#0e0d0c);box-shadow:0 40px 80px -40px #000,inset 0 0 0 1px #3a3735;transition:transform .6s cubic-bezier(.2,.8,.2,1)}
+.ph:hover .device{transform:translateY(-10px) rotate(-1.5deg)}
+.screen{position:relative;border-radius:28px;overflow:hidden;aspect-ratio:9/19.2;background:#000}
+.screen video{width:100%;height:100%;object-fit:cover}
+.notch{position:absolute;top:8px;left:50%;transform:translateX(-50%);width:34%;height:20px;border-radius:12px;background:#000;z-index:2}
+.ui{position:absolute;inset:auto 0 0;padding:14px 12px;background:linear-gradient(transparent,rgba(0,0,0,.7));font-size:12px;z-index:2}
+.ui b{display:block;font-size:13px}
+.side{position:absolute;inset-inline-end:8px;bottom:70px;display:grid;gap:12px;z-index:2}
+.side i{width:30px;height:30px;border-radius:50%;background:rgba(255,255,255,.16);backdrop-filter:blur(4px)}
+.snd{position:absolute;top:36px;inset-inline-end:10px;z-index:3;min-height:32px;border:0;border-radius:99px;background:rgba(0,0,0,.55);padding:0 12px;font-size:12px}
+.ph .meta{display:flex;justify-content:space-between;gap:10px;margin-top:14px}
+.ph h3{margin:0;font-size:16px}.ph p{margin:2px 0 0;color:var(--mute);font-size:14px}
+.pn{display:flex;gap:10px}
+.pn button{width:48px;height:48px;border-radius:50%;border:1px solid var(--line);background:none;font-size:20px}
+.pn button:hover{background:var(--red);border-color:var(--red)}
+
+/* grade slider */
+.grade{position:relative;aspect-ratio:16/9;overflow:hidden;border-radius:6px;user-select:none;touch-action:pan-y;background:#000}
+.grade img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.grade .raw{filter:saturate(.25) contrast(.72) brightness(1.12) sepia(.08)}
+.grade .after{clip-path:inset(0 0 0 var(--p,50%))}
+.grade .bar{position:absolute;top:0;bottom:0;left:var(--p,50%);width:2px;background:#fff;transform:translateX(-1px)}
+.grade .bar::after{content:"⇆";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:48px;height:48px;border-radius:50%;background:#fff;color:#000;display:grid;place-items:center;font-size:20px}
+.grade .t1,.grade .t2{position:absolute;bottom:14px;padding:6px 10px;border-radius:99px;background:rgba(0,0,0,.6)}
+.grade .t1{left:14px}.grade .t2{right:14px}
+.grade input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+.gradeg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:clamp(24px,5vw,70px);align-items:center}
+.ticks{list-style:none;padding:0;margin:26px 0 0;display:grid;gap:12px}
+.ticks li{display:flex;gap:12px;color:#cfc8bd}.ticks li::before{content:"";flex:none;width:8px;height:8px;margin-top:9px;background:var(--red);border-radius:50%}
+@media(max-width:860px){.gradeg{grid-template-columns:minmax(0,1fr)}}
+
+/* services list */
+.svc{border-top:1px solid var(--line)}
+.sv{display:grid;grid-template-columns:70px minmax(0,1.2fr) minmax(0,1.4fr) auto;gap:20px;align-items:start;padding:28px 0;border-bottom:1px solid var(--line);transition:background .3s,padding .3s}
+.sv:hover{background:var(--bg2);padding-inline:14px}
+.sv .n{color:var(--red)}
+.sv h3{margin:0;font:400 clamp(26px,3vw,40px)/1 var(--disp);text-transform:uppercase}
+[dir=rtl] .sv h3{font-weight:900;line-height:1.3}
+.sv p{margin:0 0 10px;color:#cfc8bd}
+.sv .tags{color:var(--mute)}
+.sv .pr{font-weight:800;white-space:nowrap;text-align:end}
+.sv .pr small{display:block;color:var(--mute);font-weight:500;font-size:13px}
+@media(max-width:860px){.sv{grid-template-columns:44px minmax(0,1fr)}.sv>div:nth-child(3),.sv .pr{grid-column:2}.sv .pr{text-align:start}}
+
+/* packages */
+.tabs{display:inline-flex;border:1px solid var(--line);border-radius:99px;padding:4px;gap:4px;margin:0 0 26px;flex-wrap:wrap}
+.tabs button{border:0;background:none;border-radius:99px;min-height:44px;padding:0 20px;font-weight:800;color:var(--mute)}
+.tabs button[aria-selected=true]{background:var(--ink);color:var(--bg)}
+.plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.plan{border:1px solid var(--line);border-radius:22px;padding:28px 24px;display:flex;flex-direction:column;background:var(--bg2);transition:transform .35s,border-color .35s;position:relative}
+.plan:hover{transform:translateY(-6px);border-color:#4a4542}
+.plan.hot{border-color:var(--red)}
+.plan .badge{position:absolute;top:-12px;inset-inline-start:22px;background:var(--red);color:#fff;font-size:12px;font-weight:800;padding:5px 12px;border-radius:99px}
+.plan h4{margin:0;color:var(--mute);font-weight:500}
+.price{font:400 64px/1 var(--disp);margin:14px 0 6px}
+.plan .what{font-weight:700;margin:0 0 16px;min-height:3em}
+.plan ul{list-style:none;padding:0;margin:0 0 24px;display:grid;gap:9px;color:#cfc8bd;font-size:15px}
+.plan li::before{content:"✓  ";color:var(--red)}
+.plan .btn{margin-top:auto}
+.pp{display:flex;align-items:center;justify-content:center;min-height:44px;margin-top:10px;border-radius:99px;font-size:14px;font-weight:800;text-decoration:none;color:#ffc439;border:1px solid rgba(255,196,57,.35)}
+.pp:hover{background:rgba(255,196,57,.08)}
+.extra{display:flex;flex-wrap:wrap;gap:10px 26px;margin-top:22px;color:var(--mute)}
+.extra b{color:var(--ink)}
+@media(max-width:900px){.plans{grid-template-columns:minmax(0,1fr)}.plan .what{min-height:0}}
+
+/* timeline editor */
+.ed{border:1px solid var(--line);border-radius:16px;background:var(--bg2);overflow:hidden}
+.ed .bar1{display:flex;justify-content:space-between;align-items:center;padding:12px 16px;border-bottom:1px solid var(--line);color:var(--mute)}
+.ed .tracks{position:relative;padding:14px 16px 18px;display:grid;gap:8px}
+.trk{display:grid;grid-template-columns:34px minmax(0,1fr);gap:10px;align-items:center}
+.trk>span{color:var(--mute)}
+.lane{position:relative;height:34px;background:#0d0c0b;border-radius:6px}
+.clip{position:absolute;top:3px;bottom:3px;border-radius:5px;padding:0 8px;font:500 11px/28px var(--mono);white-space:nowrap;overflow:hidden;color:#120706;transform:scaleX(0);transform-origin:left;transition:transform .8s cubic-bezier(.2,.8,.2,1)}
+.ed.in .clip{transform:none}
+.wave{background:repeating-linear-gradient(90deg,#3d6b57 0 2px,transparent 2px 4px);opacity:.9}
+.head{position:absolute;top:0;bottom:0;width:2px;background:var(--red);left:60px;animation:ph 9s linear infinite}
+.head::before{content:"";position:absolute;top:-2px;left:-5px;border:6px solid transparent;border-top-color:var(--red)}
+@keyframes ph{from{left:60px}to{left:calc(100% - 16px)}}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:26px}
+.step{border-top:2px solid var(--line);padding-top:18px;position:relative}
+.step::before{content:"";position:absolute;top:-2px;inset-inline-start:0;height:2px;width:0;background:var(--red);transition:width 1.2s}
+.step.in::before{width:100%}
+.step .d{color:var(--red)}
+.step h3{margin:8px 0 6px;font-size:19px}
+.step p{margin:0;color:var(--mute);font-size:15px}
+@media(max-width:860px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.steps{grid-template-columns:minmax(0,1fr)}}
+
+/* design gallery */
+.gal{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:14px}
+.g{margin:0;position:relative;overflow:hidden;border-radius:4px;cursor:zoom-in;background:#000}
+.g img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.8,.2,1),filter .6s;filter:saturate(.85)}
+.g:hover img{transform:scale(1.05);filter:saturate(1)}
+.g figcaption{position:absolute;inset:auto 0 0;padding:28px 14px 12px;background:linear-gradient(transparent,rgba(0,0,0,.8));display:flex;justify-content:space-between;gap:10px}
+.g1{grid-column:span 5;aspect-ratio:4/5}.g2{grid-column:span 7;aspect-ratio:4/3.2}.g3{grid-column:span 4;aspect-ratio:4/5}.g4{grid-column:span 4;aspect-ratio:4/5}.g5{grid-column:span 4;aspect-ratio:4/5}.g6{grid-column:span 12;aspect-ratio:21/9}
+@media(max-width:760px){.g1,.g2,.g3,.g4,.g5{grid-column:span 12;aspect-ratio:4/3.4}.g6{grid-column:span 12;aspect-ratio:16/9}}
+.note{color:var(--mute);font-size:13px;margin:14px 0 0}
+.lb{position:fixed;inset:0;z-index:85;background:rgba(5,5,5,.94);display:grid;place-items:center;padding:60px 16px 16px}
+.lb[hidden]{display:none}
+.lb img{max-width:100%;max-height:calc(100svh - 90px);border-radius:6px}
+.lb button{position:absolute;top:12px;inset-inline-end:14px;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:none;font-size:24px}
+
+/* field cards */
+.fgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.fc{border:1px solid var(--line);border-radius:18px;padding:24px 20px;display:flex;flex-direction:column;gap:10px;background:var(--bg2);transition:border-color .3s,transform .3s}
+.fc:hover{border-color:var(--red);transform:translateY(-6px)}
+.fc .n{color:var(--red)}
+.fc h3{margin:0;font-size:19px;line-height:1.3}
+.fc p{margin:0;color:var(--mute);font-size:15px}
+.fc .q{margin-top:auto;font-weight:800}
+@media(max-width:1000px){.fgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.fgrid{grid-template-columns:minmax(0,1fr)}}
+
+/* experience */
+.xp{border-top:1px solid var(--line)}
+.xr{display:grid;grid-template-columns:150px minmax(0,1.2fr) minmax(0,1.6fr);gap:20px;padding:26px 0;border-bottom:1px solid var(--line)}
+.xr .y{color:var(--red)}
+.xr h3{margin:0;font-size:clamp(18px,2vw,22px)}
+.xr .o{color:var(--mute);font-size:15px}
+.xr ul{margin:0;padding-inline-start:18px;color:#cfc8bd;font-size:15px;display:grid;gap:4px}
+@media(max-width:860px){.xr{grid-template-columns:minmax(0,1fr);gap:8px}}
+.two{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,4vw,50px);margin-top:50px}
+.two h4{margin:0 0 14px;color:var(--mute);font-weight:500}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{border:1px solid var(--line);border-radius:99px;padding:7px 13px;font-size:14px}
+.dl{list-style:none;padding:0;margin:0;display:grid;gap:14px}
+.dl b{display:block}.dl span{color:var(--mute);font-size:15px}
+@media(max-width:860px){.two{grid-template-columns:minmax(0,1fr)}}
+
+/* books */
+.books{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.book{display:grid;grid-template-columns:minmax(0,170px) minmax(0,1fr);gap:26px;align-items:center;border:1px solid var(--line);border-radius:20px;padding:24px;background:var(--bg2)}
+.book img{width:100%;border-radius:4px;box-shadow:0 30px 60px -30px #000;transition:transform .6s}
+.book:hover img{transform:rotate(-3deg) scale(1.04)}
+.book h3{margin:0 0 6px;font:400 clamp(26px,2.6vw,36px)/1 var(--disp);text-transform:uppercase}
+[dir=rtl] .book h3{font-weight:900;line-height:1.3}
+.book p{margin:0 0 18px;color:var(--mute)}
+@media(max-width:860px){.books{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:440px){.book{grid-template-columns:minmax(0,110px) minmax(0,1fr);gap:14px;padding:16px}}
+
+/* faq */
+.faq{border-top:1px solid var(--line)}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:20px;padding:22px 0;font-size:clamp(17px,1.8vw,21px);font-weight:700}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--red);font-size:26px;line-height:1;transition:transform .3s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq p{margin:0 0 22px;color:#cfc8bd;max-width:46em}
+
+/* contact */
+.cta{background:var(--red);color:#130706;padding:clamp(80px,10vw,130px) 0 0;overflow:hidden}
+.cta .lab,.cta .lab b{color:#3b120d}
+.cta h2{font-size:clamp(54px,11vw,190px)}
+.cta .row{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:end;margin-top:30px}
+.cta p{max-width:30em;margin:0;font-size:18px;font-weight:500}
+.cta .btn{background:#130706;color:#fff}.cta .btn:hover{background:#fff;color:#130706}
+.cta .btn.line{background:none;border-color:rgba(0,0,0,.3);color:#130706}
+.addr{font:700 clamp(20px,3vw,36px)/1.2 var(--body);text-decoration:none;direction:ltr;overflow-wrap:anywhere;display:inline-block;margin-top:34px;border-bottom:2px solid currentColor}
+.soc{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.soc a{border:1px solid rgba(0,0,0,.3);border-radius:99px;padding:0 18px;min-height:44px;display:inline-flex;align-items:center;text-decoration:none;font-weight:700}
+.soc a:hover{background:#130706;color:#fff}
+.mq2{margin-top:clamp(50px,8vw,90px);border-top:1px solid rgba(0,0,0,.25);padding:20px 0;overflow:hidden}
+.mq2 div{display:flex;gap:40px;width:max-content;animation:mq 30s linear infinite;font:400 clamp(30px,4vw,56px)/1 var(--disp);text-transform:uppercase;white-space:nowrap}
+[dir=rtl] .mq2 div{font-weight:900;animation-direction:reverse}
+footer{background:#050505;padding:30px 0;color:var(--mute)}
+footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;align-items:center}
+.fsoc{display:flex;gap:18px}.fsoc a{text-decoration:none;color:var(--ink)}.fsoc a:hover{color:var(--red)}
+footer .end{font:400 clamp(28px,4vw,48px)/1 var(--disp);color:var(--ink);text-transform:uppercase}
+[dir=rtl] .fsoc{display:flex;gap:18px}.fsoc a{text-decoration:none;color:var(--ink)}.fsoc a:hover{color:var(--red)}
+footer .end{font-weight:900}
+
+#lens{position:absolute;inset:0;z-index:0;opacity:.55;pointer-events:none}
+#lens canvas{width:100%!important;height:100%!important}
+.about .wrap{position:relative;z-index:1}
+
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv,.wipe{opacity:1;transform:none;clip-path:none}.hero .name span{transform:none}.clip{transform:none}}
+</style>
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+
+<nav id="nav"><div class="wrap">
+ <a class="logo" href="#top" data-k="logo">HAZEM ABU HAMDA</a>
+ <span class="rec mono"><b></b>REC <span id="tc">00:00:00:00</span></span>
+ <span class="clock mono" id="clock">KUALA LUMPUR</span>
+ <button class="lang" id="lang" type="button">العربية</button>
+ <a class="btn red" href="#contact" data-k="nCta" style="min-height:40px;padding:0 18px;font-size:14px">Work with me</a>
+ <button class="menu-b" id="mb" type="button" aria-expanded="false"><span></span><b data-k="menu">Menu</b></button>
+</div></nav>
+
+<div class="fm" id="fm" aria-hidden="true">
+ <div class="top"><span class="logo" data-k="logo">HAZEM ABU HAMDA</span><button class="x" id="mx" type="button" data-k="close">Close</button></div>
+ <ol id="fml"></ol>
+ <div class="foot"><a href="mailto:hazemkmabuhamda@gmail.com" style="font:inherit;transform:none;opacity:1">hazemkmabuhamda@gmail.com</a><a href="https://www.youtube.com/@hazemabuhamda" target="_blank" rel="noopener" style="font:inherit;transform:none;opacity:1">YouTube</a><a href="https://www.instagram.com/hazemabuhamda" target="_blank" rel="noopener" style="font:inherit;transform:none;opacity:1">Instagram</a><a href="https://www.tiktok.com/@hazemabuhamda" target="_blank" rel="noopener" style="font:inherit;transform:none;opacity:1">TikTok</a><span data-k="remote">Remote · Working worldwide</span></div>
+</div>
+
+<header class="hero" id="top">
+ <div class="wrap" style="width:100%">
+  <h1 class="name" aria-label="Hazem Abu Hamda"><span data-k="n1">Hazem</span> <span data-k="n2">Abu Hamda</span></h1>
+ </div>
+ <div class="strip" aria-hidden="true"><div class="film" id="film"></div></div>
+ <div class="wrap" style="width:100%;margin-top:auto">
+  <div class="hbar">
+   <p class="rv" data-k="lead">TV cameraman, video editor and documentary filmmaker from Gaza. Nearly 15 years of filming news on the ground. Now in Kuala Lumpur, editing for channels and creators worldwide.</p>
+   <div class="ctas rv"><a class="btn red" href="#contact"><span data-k="cta1">Work with me</span><i></i></a><a class="btn line" href="https://youtu.be/VDW8Fk-MSjE" target="_blank" rel="noopener" data-k="cta2">Watch showreel</a></div>
+   <span class="mono hsoc"><a href="https://www.youtube.com/@hazemabuhamda" target="_blank" rel="noopener">YT</a><a href="https://www.instagram.com/hazemabuhamda" target="_blank" rel="noopener">IG</a><a href="https://www.tiktok.com/@hazemabuhamda" target="_blank" rel="noopener">TT</a> @hazemabuhamda</span><span class="dev mono" data-k="dev">Scroll to develop</span>
+  </div>
+ </div>
+</header>
+
+<section id="selected" style="padding-top:clamp(50px,7vw,90px)">
+ <div class="wrap">
+  <p class="lab mono"><b>01</b> <span data-k="selLab">Selected frame</span></p>
+  <div class="sel">
+   <div class="frame wipe" id="self"><img src="../mock-menu.jpg" alt=""><span class="tc mono"><b></b>A001_C014 · 23.976</span><span class="corner c1"></span><span class="corner c2"></span></div>
+   <div class="rv">
+    <h3 data-k="selT">Sumaq House</h3>
+    <dl class="cred mono"><dt data-k="cType">Type</dt><dd data-k="selType">Menu design · promo reel</dd><dt data-k="cClient">Client</dt><dd data-k="selClient">Concept brand</dd><dt data-k="cYear">Year</dt><dd>2026</dd></dl>
+    <a class="btn line" href="#design" data-k="selBtn">See the design work</a>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="about" class="about" style="background:var(--bg2)">
+ <div id="lens" aria-hidden="true"></div>
+ <div class="wrap">
+  <p class="lab mono"><b>02</b> <span data-k="aLab">The story</span></p>
+  <p class="big rv" data-k-html="aBig">A cameraman from Gaza who spent fifteen years filming the news. <span>Now I cut your footage with the same eye for story.</span></p>
+  <div class="stats rv">
+   <div class="stat"><b>15<em>y</em></b><span data-k="s1">behind a TV news camera</span></div>
+   <div class="stat"><b>4</b><span data-k="s2">wars in Gaza covered on the ground</span></div>
+   <div class="stat"><b>2</b><span data-k="s3">books published about Gaza</span></div>
+   <div class="stat"><b>4</b><span data-k="s4">languages: Arabic, English, Malay, Indonesian</span></div>
+  </div>
+  <div class="story rv"><p data-k="a1"></p><p data-k="a2"></p></div>
+ </div>
+</section>
+
+<section id="work">
+ <div class="wrap">
+  <div class="sh"><div><p class="lab mono"><b>03</b> <span data-k="wLab">Selected work</span></p><h2 class="rv" data-k-html="wH">Reels made for <em>the feed</em></h2><p class="sub rv" data-k="wS"></p></div><div class="pn"><button type="button" id="prev" aria-label="Previous">‹</button><button type="button" id="next" aria-label="Next">›</button></div></div>
+  <div class="phones" id="phones" tabindex="0"></div>
+ </div>
+</section>
+
+<section id="grade" style="padding-top:0">
+ <div class="wrap gradeg">
+  <div><p class="lab mono"><b>04</b> <span data-k="gLab">Colour and sound</span></p><h2 class="rv" data-k-html="gH">Flat in. <em>Graded</em> out.</h2><p class="sub rv" data-k="gS"></p><ul class="ticks rv" id="ticks"></ul></div>
+  <div class="grade rv" id="gr" style="--p:50%">
+   <img class="raw" src="../mock-banner.jpg" alt=""><img class="after" src="../mock-banner.jpg" alt="">
+   <span class="bar"></span><span class="t1 mono" data-k="gRaw">Flat</span><span class="t2 mono" data-k="gFin">Graded</span>
+   <input type="range" min="0" max="100" value="50" id="grin" aria-label="Compare flat and graded">
+  </div>
+ </div>
+</section>
+
+<section id="services" style="background:var(--bg2)">
+ <div class="wrap">
+  <div class="sh"><div><p class="lab mono"><b>05</b> <span data-k="svLab">What I do</span></p><h2 class="rv" data-k-html="svH">Edits for every <em>screen</em></h2></div></div>
+  <div class="svc" id="svc"></div>
+ </div>
+</section>
+
+<section id="pricing">
+ <div class="wrap">
+  <div class="sh"><div><p class="lab mono"><b>06</b> <span data-k="pLab">Packages</span></p><h2 class="rv" data-k-html="pH">Clear <em>prices</em></h2><p class="sub rv" data-k="pS"></p></div></div>
+  <div class="tabs" role="tablist"><button type="button" role="tab" aria-selected="true" data-t="yt" data-k="tYt">YouTube editing</button><button type="button" role="tab" aria-selected="false" data-t="rl" data-k="tRl">Reels and shorts</button></div>
+  <div class="plans" id="plans"></div>
+  <div class="extra"><span><b>+$5</b> <span data-k="x1">extra revision</span></span><span><b>$15+</b> <span data-k="x2">logo design</span></span><span><b>$10+</b> <span data-k="x3">social media ad designs</span></span></div>
+ </div>
+</section>
+
+<section id="field" style="padding-top:0">
+ <div class="wrap">
+  <div class="sh"><div><p class="lab mono"><b>07</b> <span data-k="fLab">On location</span></p><h2 class="rv" data-k-html="fH">Filming, events and <em>freelance</em></h2><p class="sub rv" data-k="fS"></p></div></div>
+  <div class="fgrid" id="fgrid"></div>
+  <p class="note" data-k="fN"></p>
+ </div>
+</section>
+
+<section id="process" style="background:var(--bg2)">
+ <div class="wrap">
+  <div class="sh"><div><p class="lab mono"><b>08</b> <span data-k="prLab">Process</span></p><h2 class="rv" data-k-html="prH">From raw clips to <em>ready to post</em></h2></div></div>
+  <div class="ed" id="ed">
+   <div class="bar1 mono"><span>YOUR_VIDEO_FINAL_v2.mp4</span><span id="tc2">00:00:00:00</span></div>
+   <div class="tracks" id="tracks"></div>
+  </div>
+  <div class="steps" id="steps"></div>
+ </div>
+</section>
+
+<section id="design">
+ <div class="wrap">
+  <div class="sh"><div><p class="lab mono"><b>09</b> <span data-k="dLab">Design</span></p><h2 class="rv" data-k-html="dH">Brands, menus and <em>print</em></h2><p class="sub rv" data-k="dS"></p></div></div>
+  <div class="gal" id="gal"></div>
+  <p class="note" data-k="dN"></p>
+ </div>
+</section>
+
+<section id="experience" style="background:var(--bg2)">
+ <div class="wrap">
+  <div class="sh"><div><p class="lab mono"><b>10</b> <span data-k="xLab">Experience</span></p><h2 class="rv" data-k-html="xH">From Gaza newsrooms to <em>Kuala Lumpur</em></h2></div></div>
+  <div class="xp" id="xp"></div>
+  <div class="two">
+   <div class="rv"><h4 data-k="sk">Skills and tools</h4><div class="chips" id="chips"></div></div>
+   <div class="rv"><h4 data-k="dw">Documentary work</h4><ul class="dl" id="docs"></ul></div>
+   <div class="rv"><h4 data-k="ed">Education</h4><p style="margin:0" data-k="edu"></p></div>
+  </div>
+ </div>
+</section>
+
+<section id="books">
+ <div class="wrap">
+  <div class="sh"><div><p class="lab mono"><b>11</b> <span data-k="bLab">Books</span></p><h2 class="rv" data-k-html="bH">Writing <em>Gaza</em></h2></div><a class="btn line rv" href="https://payhip.com/hazemabuhamda" target="_blank" rel="noopener" data-k="bStore">Visit my book store</a></div>
+  <div class="books" id="books-l"></div>
+ </div>
+</section>
+
+<section id="faq" style="padding-top:0">
+ <div class="wrap">
+  <div class="sh"><div><p class="lab mono"><b>12</b> <span data-k="qLab">FAQ</span></p><h2 class="rv" data-k-html="qH">Questions, <em>answered</em></h2></div></div>
+  <div class="faq" id="faql"></div>
+ </div>
+</section>
+
+<section class="cta" id="contact">
+ <div class="wrap">
+  <p class="lab mono"><b>13</b> <span data-k="cLab">Contact</span></p>
+  <h2 class="rv" data-k="cH">Let's make it watchable</h2>
+  <div class="row">
+   <p class="rv" data-k="cS"></p>
+   <div class="rv" style="display:flex;gap:10px;flex-wrap:wrap"><a class="btn" href="mailto:hazemkmabuhamda@gmail.com?subject=Video%20project"><span data-k="cBtn">Start a project</span><i></i></a><button class="btn line" type="button" id="copy" data-k="cCopy">Copy email</button></div>
+  </div>
+  <a class="addr rv" href="mailto:hazemkmabuhamda@gmail.com">hazemkmabuhamda@gmail.com</a>
+  <div class="soc rv"><a href="https://youtu.be/VDW8Fk-MSjE" target="_blank" rel="noopener" data-k="sReel">Showreel</a><a href="https://www.youtube.com/@hazemabuhamda" target="_blank" rel="noopener">YouTube</a><a href="https://www.instagram.com/hazemabuhamda" target="_blank" rel="noopener">Instagram</a><a href="https://www.tiktok.com/@hazemabuhamda" target="_blank" rel="noopener">TikTok</a><a href="https://payhip.com/hazemabuhamda" target="_blank" rel="noopener" data-k="sBooks">Books</a><a href="https://paypal.me/hazemabuhamda93" target="_blank" rel="noopener">PayPal</a></div>
+ </div>
+ <div class="mq2" aria-hidden="true"><div id="mq2"></div></div>
+</section>
+
+<footer><div class="wrap"><span class="end" data-k="end">End of reel</span><span class="mono" id="tc3">00:00:00:00</span><span class="fsoc"><a href="https://www.youtube.com/@hazemabuhamda" target="_blank" rel="noopener">YouTube</a><a href="https://www.instagram.com/hazemabuhamda" target="_blank" rel="noopener">Instagram</a><a href="https://www.tiktok.com/@hazemabuhamda" target="_blank" rel="noopener">TikTok</a></span><span>© 2026 Hazem Abu Hamda</span></div></footer>
+
+<div class="lb" id="lb" hidden><button type="button" id="lbx" aria-label="Close">×</button><img id="lbi" alt=""></div>
+
+<script>
+{
+const T={
+en:{logo:"HAZEM ABU HAMDA",nCta:"Work with me",menu:"Menu",close:"Close",remote:"Remote · Working worldwide",n1:"Hazem",n2:"Abu Hamda",lead:"TV cameraman, video editor and documentary filmmaker from Gaza. Nearly 15 years of filming news on the ground. Now in Kuala Lumpur, editing for channels and creators worldwide.",cta1:"Work with me",cta2:"Watch showreel",dev:"Scroll to develop",lang:"العربية",
+selLab:"Selected frame",selT:"Sumaq House",cType:"Type",cClient:"Client",cYear:"Year",selType:"Menu design · promo reel",selClient:"Concept brand",selBtn:"See the design work",
+aLab:"The story",aBig:'A cameraman from Gaza who spent fifteen years filming the news. <span>Now I cut your footage with the same eye for story.</span>',s1:"behind a TV news camera",s2:"wars in Gaza covered on the ground",s3:"books published about Gaza",s4:"languages: Arabic, English, Malay, Indonesian",
+a1:"I grew up in Gaza and studied public relations and media at Al-Aqsa University. I spent nearly fifteen years filming for TV as a cameraman and photojournalist, for local and international channels and agencies, including four wars covered on the ground.",
+a2:"News taught me what keeps people watching: a clear story, honest pictures and no wasted seconds. Since 2021 I've been based in Kuala Lumpur, where I make documentary content about Gaza, write books, and edit for channels and creators anywhere.",
+wLab:"Selected work",wH:'Reels made for <em>the feed</em>',wS:"Promo reels with motion graphics, titles, music and sound effects. Reels marked Template are samples for fictional brands. Tap Sound to listen.",snd:"Sound",mute:"Mute",tpl:"Template",prev:"Previous",next:"Next",
+gLab:"Colour and sound",gH:'Flat in. <em>Graded</em> out.',gS:"Drag the slider. A grade changes how a picture feels, and good sound keeps people watching. Demo on a sample image.",gRaw:"Flat",gFin:"Graded",ticks:["Colour correction and a look that fits your brand","Clean audio, music and sound effects","Captions in Arabic or English, hooks and pacing"],
+svLab:"What I do",svH:'Edits for every <em>screen</em>',from:"From",onReq:"Price on request",
+pLab:"Packages",pH:'Clear <em>prices</em>',pS:"Prices in US dollars, paid by PayPal. Not sure which fits? Email me your footage and I'll tell you.",tYt:"YouTube editing",tRl:"Reels and shorts",x1:"extra revision",x2:"logo design",x3:"social media ad designs",pick:"Choose",pay:"Pay with PayPal",pop:"Most popular",
+fLab:"On location",fH:'Filming, events and <em>freelance</em>',fS:"Fifteen years filming news on the ground, available for your channel, agency or event. Priced per assignment.",fN:"Filming and event shoots: assignments outside Malaysia, on request. Editing and collaboration: remote, worldwide.",ask:"Ask for a quote",
+prLab:"Process",prH:'From raw clips to <em>ready to post</em>',
+dLab:"Design",dH:'Brands, menus and <em>print</em>',dS:"Sample designs for fictional brands, shown as real-world mockups. Tap one to see it full size.",dN:"All brands shown are fictional. Mockup photos made with AI tools.",
+xLab:"Experience",xH:'From Gaza newsrooms to <em>Kuala Lumpur</em>',sk:"Skills and tools",dw:"Documentary work",ed:"Education",edu:"Public Relations and Media, Al-Aqsa University, Gaza (2011–2013, two years completed)",
+bLab:"Books",bH:'Writing <em>Gaza</em>',bStore:"Visit my book store",getBook:"Get the book",
+qLab:"FAQ",qH:'Questions, <em>answered</em>',
+cLab:"Contact",cH:"Let's make it watchable",cS:"Send me a link to your clips and a few lines about the video you want. I'll reply with the package that fits and when you'll get it.",cBtn:"Start a project",cCopy:"Copy email",copied:"Copied",sReel:"Showreel",sBooks:"Books",end:"End of reel",
+mq:["Let's make something worth watching","Start a project","Remote · Worldwide"]},
+ar:{logo:"حازم أبو حمدة",nCta:"اشتغل معي",menu:"القائمة",close:"إغلاق",remote:"عن بُعد · لأي مكان بالعالم",n1:"حازم",n2:"أبو حمدة",lead:"مصور تلفزيوني ومونتير وصانع أفلام وثائقية من غزة. قرابة 15 سنة بتصوير الأخبار من الميدان. اليوم بكوالالمبور، بعمل مونتاج لقنوات وصنّاع محتوى من كل العالم.",cta1:"اشتغل معي",cta2:"شاهد الشوريل",dev:"انزل لتكتمل الصورة",lang:"English",
+selLab:"لقطة مختارة",selT:"بيت السماق",cType:"النوع",cClient:"العميل",cYear:"السنة",selType:"تصميم منيو · ريل إعلاني",selClient:"علامة تجريبية",selBtn:"شوف التصاميم",
+aLab:"القصة",aBig:'مصور من غزة قضى خمسة عشر عاماً يصوّر الأخبار. <span>واليوم بعمل مونتاج لقطاتك بنفس العين اللي بتشوف القصة.</span>',s1:"سنة خلف كاميرا الأخبار",s2:"حروب في غزة غطيتها ميدانياً",s3:"كتب منشورة عن غزة",s4:"لغات: العربية، الإنجليزية، الماليزية، الإندونيسية",
+a1:"كبرت في غزة ودرست العلاقات العامة والإعلام في جامعة الأقصى. اشتغلت قرابة خمسة عشر عاماً مصوراً تلفزيونياً ومصوراً صحفياً لقنوات ووكالات محلية ودولية، وغطيت أربع حروب ميدانياً.",
+a2:"علّمتني الأخبار شو اللي بخلّي الناس تكمّل المشاهدة: قصة واضحة، صور صادقة، ولا ثانية ضايعة. من 2021 وأنا بكوالالمبور، بصنع محتوى وثائقي عن غزة، بكتب كتب، وبعمل مونتاج لقنوات وصنّاع محتوى من كل مكان.",
+wLab:"أعمال مختارة",wH:'ريلز معمولة <em>للفيد</em>',wS:"ريلز إعلانية مع موشن جرافيك وعناوين وموسيقى ومؤثرات صوتية. المكتوب عليها «قالب» نماذج لعلامات خيالية. اضغط «صوت» لتسمع.",snd:"صوت",mute:"كتم",tpl:"قالب",prev:"السابق",next:"التالي",
+gLab:"الألوان والصوت",gH:'لقطة باهتة. <em>ونتيجة</em> سينمائية.',gS:"اسحب السلايدر. التلوين بيغيّر إحساس الصورة، والصوت النظيف بخلّي الناس تكمّل. عرض توضيحي على صورة نموذجية.",gRaw:"قبل",gFin:"بعد",ticks:["تصحيح ألوان ولوك مناسب لهويتك","صوت نظيف وموسيقى ومؤثرات","ترجمة بالعربي أو الإنجليزي، بدايات جاذبة وإيقاع"],
+svLab:"شو بعمل",svH:'مونتاج لكل <em>شاشة</em>',from:"من",onReq:"السعر حسب الطلب",
+pLab:"الباقات",pH:'أسعار <em>واضحة</em>',pS:"الأسعار بالدولار الأمريكي والدفع عبر PayPal. مش متأكد أي باقة تناسبك؟ ابعثلي لقطاتك وأنا بقلك.",tYt:"مونتاج يوتيوب",tRl:"ريلز وشورتس",x1:"تعديل إضافي",x2:"تصميم شعار",x3:"تصاميم إعلانات سوشيال ميديا",pick:"اختر",pay:"ادفع عبر PayPal",pop:"الأكثر طلباً",
+fLab:"بالموقع",fH:'تصوير، مناسبات، و<em>عمل بالقطعة</em>',fS:"خمسة عشر عاماً من تصوير الأخبار بالميدان، متاحة لقناتك أو وكالتك أو مناسبتك. السعر حسب المهمة.",fN:"التصوير الميداني وتصوير المناسبات: مهام خارج ماليزيا وحسب الطلب. المونتاج والتعاون: عن بُعد، لأي مكان بالعالم.",ask:"اطلب عرض سعر",
+prLab:"طريقة العمل",prH:'من اللقطات الخام <em>للنشر</em>',
+dLab:"التصميم",dH:'هويات، منيو، و<em>مطبوعات</em>',dS:"نماذج تصاميم لعلامات خيالية، معروضة كصور واقعية. اضغط على أي تصميم ليكبر.",dN:"كل العلامات هنا خيالية، والصور معمولة بأدوات ذكاء اصطناعي.",
+xLab:"الخبرة",xH:'من غرف أخبار غزة <em>لكوالالمبور</em>',sk:"المهارات والأدوات",dw:"أعمال وثائقية",ed:"التعليم",edu:"العلاقات العامة والإعلام، جامعة الأقصى، غزة (2011–2013، أكملت سنتين)",
+bLab:"الكتب",bH:'أكتب <em>غزة</em>',bStore:"زور متجر كتبي",getBook:"احصل على الكتاب",
+qLab:"أسئلة",qH:'أسئلة <em>وأجوبة</em>',
+cLab:"تواصل",cH:"خلّينا نعمل فيديو بينحضر",cS:"ابعثلي رابط اللقطات وكم سطر عن الفيديو اللي بدك إياه، وبرد عليك بالباقة المناسبة وموعد التسليم.",cBtn:"ابدأ مشروعك",cCopy:"انسخ الإيميل",copied:"تم النسخ",sReel:"الشوريل",sBooks:"الكتب",end:"نهاية الشريط",
+mq:["خلّينا نعمل إشي بيستاهل المشاهدة","ابدأ مشروعك","عن بُعد · لكل العالم"]}
+};
+const NAV=[["#about",{en:"Story",ar:"القصة"}],["#work",{en:"Work",ar:"الأعمال"}],["#services",{en:"Services",ar:"الخدمات"}],["#pricing",{en:"Pricing",ar:"الأسعار"}],["#design",{en:"Design",ar:"التصميم"}],["#experience",{en:"Experience",ar:"الخبرة"}],["#books",{en:"Books",ar:"الكتب"}],["#contact",{en:"Contact",ar:"تواصل"}]];
+const WORK=[
+ {v:"../reel-burger.mp4",p:"../reel-burger.jpg",tpl:1,en:["Stack'd Burgers","Restaurant promo · 2026"],ar:["ستاكد برجر","إعلان مطعم · 2026"]},
+ {v:"../reel-cafe.mp4",p:"../reel-cafe.jpg",tpl:1,en:["Orvane Coffee","Café launch · 2026"],ar:["أورفان كوفي","إطلاق مقهى · 2026"]},
+ {v:"../reel-restaurant.mp4",p:"../reel-restaurant.jpg",tpl:1,en:["Sumaq House","Restaurant dishes · 2026"],ar:["بيت السماق","أطباق مطعم · 2026"]},
+ {v:"../book-reel-clean.mp4",p:"../book-reel-clean.jpg",en:["Book store promo","Author promo · 2026"],ar:["إعلان متجر كتب","إعلان مؤلف · 2026"]},
+ {v:"../gaza-reel-clean.mp4",p:"../gaza-reel-clean.jpg",en:["Gaza designs shop","Product promo · 2026"],ar:["متجر تصاميم غزة","إعلان منتجات · 2026"]}
+];
+const FILM=[["../mock-menu.jpg","Sumaq House"],["../reel-burger.jpg","Stack'd"],["../mock-coffee.jpg","Orvane"],["../book-memoir.jpg","Erased from Afar"],["../mock-banner.jpg","Velt"],["../reel-cafe.jpg","Cardamom latte"],["../mock-invite.jpg","Layla & Omar"],["../mock-gym.jpg","Kestra"],["../reel-restaurant.jpg","Hummus"],["../mock-phone.jpg","Double smash"],["../book-moataz.jpg","Moataz"]];
+const SVC=[
+ {tags:"9:16 · Captions · Hooks",en:["Reels and shorts","Vertical edits for TikTok, Instagram and YouTube Shorts, with hooks, captions, music and sound effects."],ar:["ريلز وشورتس","مونتاج عمودي لتيك توك وإنستغرام وشورتس يوتيوب، مع بدايات جاذبة وترجمة وموسيقى ومؤثرات."],p:"$10"},
+ {tags:"16:9 · Story · Colour",en:["YouTube videos","Story structure, pacing, captions, colour and clean audio for long-form videos."],ar:["فيديوهات يوتيوب","بناء القصة والإيقاع والترجمة والتلوين والصوت النظيف للفيديوهات الطويلة."],p:"$15"},
+ {tags:"Ads · Motion · Sound",en:["Promo and ad videos","Product, restaurant, shop and book promos with motion graphics and a clear call to action."],ar:["فيديوهات إعلانية","إعلانات لمنتجات ومطاعم ومحلات وكتب، مع موشن جرافيك ودعوة واضحة للطلب."],p:"$15"},
+ {tags:"Logos · Menus · Social",en:["Design","Logos, menus, banners, invitations and social media ads."],ar:["تصميم","شعارات، منيو، بانرات، دعوات، وإعلانات سوشيال ميديا."],p:"$10"},
+ {tags:"Research · Script · Edit",en:["Documentary","Research, scripting and editing for documentary and historical stories, in Arabic and English."],ar:["وثائقي","بحث وكتابة ومونتاج لقصص وثائقية وتاريخية، بالعربي والإنجليزي."],p:null}
+];
+const PLANS={
+ yt:[{n:{en:"Basic",ar:"أساسية"},p:15,w:{en:"1 reel or short, up to 60 seconds",ar:"ريل أو شورت واحد، حتى 60 ثانية"},f:{en:["Captions","Music","Delivery in 2 days","1 revision"],ar:["ترجمة نصية","موسيقى","التسليم خلال يومين","تعديل واحد"]}},
+  {n:{en:"Standard",ar:"قياسية"},p:40,hot:1,w:{en:"YouTube video up to 10 minutes, or 3 reels",ar:"فيديو يوتيوب حتى 10 دقائق، أو 3 ريلز"},f:{en:["Captions","Color correction","Delivery in 3 days","2 revisions"],ar:["ترجمة نصية","تصحيح ألوان","التسليم خلال 3 أيام","تعديلان"]}},
+  {n:{en:"Premium",ar:"مميزة"},p:80,w:{en:"YouTube video up to 20 minutes, plus 3 shorts",ar:"فيديو يوتيوب حتى 20 دقيقة، و3 شورتس"},f:{en:["Color and audio cleanup","Thumbnail","Delivery in 5 days","3 revisions"],ar:["تلوين وتنظيف الصوت","صورة مصغّرة","التسليم خلال 5 أيام","3 تعديلات"]}}],
+ rl:[{n:{en:"Basic",ar:"أساسية"},p:10,w:{en:"1 reel, up to 30 seconds",ar:"ريل واحد، حتى 30 ثانية"},f:{en:["Captions","Delivery in 1 day"],ar:["ترجمة نصية","التسليم خلال يوم"]}},
+  {n:{en:"Standard",ar:"قياسية"},p:25,hot:1,w:{en:"3 reels, up to 60 seconds each",ar:"3 ريلز، حتى 60 ثانية لكل واحد"},f:{en:["Captions","Sound effects","Delivery in 2 days"],ar:["ترجمة نصية","مؤثرات صوتية","التسليم خلال يومين"]}},
+  {n:{en:"Premium",ar:"مميزة"},p:50,w:{en:"7 reels",ar:"7 ريلز"},f:{en:["Strong hooks","Animated captions","Delivery in 4 days"],ar:["بدايات جاذبة","ترجمة متحركة","التسليم خلال 4 أيام"]}}]
+};
+const FIELD=[
+ {en:["Field filming","News-style shooting on location: reports, interviews and B-roll, filmed the way TV crews need it."],ar:["تصوير ميداني","تصوير بأسلوب الأخبار بالموقع: تقارير، مقابلات، ولقطات مساندة، بالطريقة اللي بتحتاجها طواقم التلفزيون."]},
+ {en:["Per-assignment shooting and video","One shoot, one video or one package. You pay for the job, with no contract."],ar:["تصوير وفيديو بالقطعة","تصوير واحد، فيديو واحد، أو باقة. بتدفع على الشغلة بدون عقد."]},
+ {en:["Event filming and photography","Weddings, parties, conferences and other occasions, with an edited film and photos."],ar:["تصوير حفلات ومناسبات","أعراس وحفلات ومؤتمرات ومناسبات، مع فيلم مُمنتج وصور."]},
+ {en:["Collaboration with channels and agencies","Ongoing editing and production support for your team, remote."],ar:["تعاون مع القنوات والوكالات","دعم مستمر بالمونتاج والإنتاج لفريقك، عن بُعد."]}
+];
+const TRACKS=[["V2",[[8,22,"#ffd23f","Titles"],[48,20,"#ffd23f","Captions"],[78,18,"#ffd23f","CTA"]]],["V1",[[0,16,"#ff3b2a","Hook"],[16,30,"#efe9df","Story"],[46,22,"#c9a45c","B-roll"],[68,32,"#efe9df","Talking head"]]],["A1",[[0,100,"wave",""]]],["A2",[[0,100,"#3d6b57","Music · licensed"]]]];
+const STEPS=[{d:{en:"Day 0",ar:"اليوم 0"},en:["Send your footage","Share a Google Drive or WeTransfer link and tell me what the video is for."],ar:["ابعث لقطاتك","ابعث رابط Google Drive أو WeTransfer وقلّي الفيديو لشو."]},{d:{en:"Day 1–3",ar:"اليوم 1–3"},en:["I edit","Story, pacing, captions, colour, music and sound, cut for your platform."],ar:["أنا بعمل المونتاج","القصة والإيقاع والترجمة والألوان والموسيقى والصوت، حسب منصتك."]},{d:{en:"Review",ar:"مراجعة"},en:["You review","Watch the cut and ask for changes. Revisions depend on the package."],ar:["أنت بتراجع","بتشوف المونتاج وبتطلب تعديلات، حسب الباقة."]},{d:{en:"Delivery",ar:"التسليم"},en:["Pay and publish","Pay by PayPal and get the final file, ready to post."],ar:["ادفع وانشر","الدفع عبر PayPal وبتستلم الملف النهائي جاهز للنشر."]}];
+const GAL=[["mock-menu","g1",{en:"Restaurant menu · Sumaq House",ar:"منيو مطعم · بيت السماق"}],["mock-coffee","g2",{en:"Brand identity · Orvane Coffee",ar:"هوية بصرية · أورفان كوفي"}],["mock-phone","g3",{en:"Instagram ad · burger restaurant",ar:"إعلان إنستغرام · مطعم برجر"}],["mock-invite","g4",{en:"Wedding invitation · Layla & Omar",ar:"دعوة زفاف · ليلى وعمر"}],["mock-gym","g5",{en:"Logo sign · Kestra gym",ar:"شعار نادي · كيسترا"}],["mock-banner","g6",{en:"Store banner · Velt sneakers",ar:"لافتة محل · فيلت"}]];
+const EXP=[
+ {y:"2021 — NOW",en:["Freelance video producer and editor","Kuala Lumpur, Malaysia",["Shoot, edit and publish video for YouTube, TikTok and Instagram","Produce documentary content on Gaza's history, cities and refugee camps","Build AI-assisted video workflows"]],ar:["منتج ومونتير فيديو مستقل","كوالالمبور، ماليزيا",["تصوير ومونتاج ونشر فيديوهات ليوتيوب وتيك توك وإنستغرام","إنتاج محتوى وثائقي عن تاريخ غزة ومدنها ومخيماتها","بناء طرق عمل فيديو بمساعدة الذكاء الاصطناعي"]]},
+ {y:"2015 — 2020",en:["TV cameraman, video editor and reporter","Lans Media Production, Gaza",["Filmed and edited news packages for local and international channels and agencies","Covered wars, breaking news and humanitarian crises on the ground","Wrote and reported news stories alongside camera work"]],ar:["مصور تلفزيوني ومونتير ومراسل","لانس ميديا للإنتاج، غزة",["تصوير ومونتاج تقارير إخبارية لقنوات ووكالات محلية ودولية","تغطية الحروب والأخبار العاجلة والأزمات الإنسانية من الميدان","كتابة وتقديم تقارير إخبارية إلى جانب التصوير"]]},
+ {y:"2012 — 2015",en:["TV cameraman and media producer","Palestine Media Production Company, Gaza",["Filmed news, features and interviews for local and international channels and agencies","Worked in the field with international press teams, including during the 2012 and 2014 wars"]],ar:["مصور تلفزيوني ومنتج إعلامي","شركة فلسطين للإنتاج الإعلامي، غزة",["تصوير أخبار وتقارير ومقابلات لقنوات ووكالات محلية ودولية","العمل الميداني مع فرق صحفية دولية، منها خلال حربي 2012 و2014"]]},
+ {y:"2010 — 2018",en:["Media and public relations officer","Gaza",["Coordinated with international press, diplomats and NGOs","Wrote press releases and statements"]],ar:["مسؤول إعلام وعلاقات عامة","غزة",["التنسيق مع الصحافة الدولية والدبلوماسيين والمنظمات","كتابة البيانات والتصريحات الصحفية"]]}
+];
+const SKILLS={en:["TV / ENG camera","Field and conflict filming","Interviews and B-roll","Photojournalism","Adobe Premiere Pro","Final Cut Pro","DaVinci Resolve","Adobe Photoshop","AI video tools","Gimbals and wireless audio","Field lighting","Research and scripting"],ar:["كاميرا تلفزيونية ENG","تصوير ميداني وتغطية حروب","مقابلات ولقطات مساندة","تصوير صحفي","Adobe Premiere Pro","Final Cut Pro","DaVinci Resolve","Adobe Photoshop","أدوات فيديو بالذكاء الاصطناعي","جيمبال وصوت لاسلكي","إضاءة ميدانية","بحث وكتابة سيناريو"]};
+const DOCS=[{en:["Gaza's governorates and refugee camps","Arabic documentary video series: filming, research and editing"],ar:["محافظات غزة ومخيماتها","سلسلة فيديو وثائقية بالعربي: تصوير وبحث ومونتاج"]},{en:["Gaza: Between the Present and the Past","Bilingual Arabic and English history book, the research base for documentary projects"],ar:["غزة بين الحاضر والماضي","كتاب تاريخي بالعربي والإنجليزي، أساس بحثي لمشاريع وثائقية"]}];
+const BOOKS=[{img:"../book-memoir.jpg",url:"https://payhip.com/b/N9Ht3",en:["I Watch My City Erased from Afar","The testimony of a photojournalist from Gaza in exile. A memoir."],ar:["أرى مدينتي تُمحى من بعيد","شهادة مصور صحفي من غزة في المنفى. سيرة ذاتية."]},{img:"../book-moataz.jpg",url:"https://payhip.com/hazemabuhamda",en:["Moataz and a Kite Made of Paper","A novel of a child from Gaza, in Arabic and English."],ar:["معتز وطائرة من ورق","رواية عن طفل من غزة، بالعربي والإنجليزي."]}];
+const FAQ=[{en:["How do I send you my footage?","Upload your clips to Google Drive or WeTransfer and email me the link, with a few lines about the video you want."],ar:["كيف بعتلك اللقطات؟","ارفع اللقطات على Google Drive أو WeTransfer وابعثلي الرابط بالإيميل، مع كم سطر عن الفيديو اللي بدك إياه."]},{en:["How fast is delivery?","From 1 to 5 days, depending on the package. Each package shows its delivery time."],ar:["قديش بياخد التسليم؟","من يوم لـ5 أيام حسب الباقة. كل باقة مكتوب عليها مدة التسليم."]},{en:["How many revisions are included?","From 1 to 3, depending on the package. An extra revision is $5."],ar:["كم تعديل مشمول؟","من 1 لـ3 حسب الباقة. التعديل الإضافي بـ5 دولار."]},{en:["How do I pay?","By PayPal. Each package has its own PayPal button."],ar:["كيف بدفع؟","عبر PayPal. كل باقة إلها زر PayPal خاص فيها."]},{en:["Can you edit in Arabic?","Yes. I write captions, titles and on-screen text in Arabic or English."],ar:["بتعمل مونتاج بالعربي؟","آه. بكتب الترجمة والعناوين والنصوص على الشاشة بالعربي أو الإنجليزي."]}];
+
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let L="en";try{L=localStorage.getItem("hz-lang")||"en"}catch(e){}
+let tab="yt";
+const rio=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");rio.unobserve(e.target)}}),{threshold:.14});
+const vio=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;if(e.isIntersecting){if(!v.src)v.src=v.dataset.src;v.play().catch(()=>{})}else v.pause()}),{threshold:.55});
+const watch=()=>$$(".rv:not(.in),.wipe:not(.in),.step:not(.in),.ed:not(.in)").forEach(e=>rio.observe(e));
+
+function render(){
+ const t=T[L];
+ $("#fml").innerHTML=NAV.map((n,i)=>`<li><a href="${n[0]}" style="transition-delay:${.08*i+.25}s"><small>0${i+1}</small>${esc(n[1][L])}</a></li>`).join("");
+ const fr=FILM.map(f=>`<figure><img src="${f[0]}" alt=""><figcaption>${esc(f[1])}</figcaption></figure>`).join("");$("#film").innerHTML=fr+fr;
+ $("#phones").innerHTML=WORK.map((w,i)=>`<article class="ph rv"><div class="device"><div class="screen"><span class="notch"></span><video muted loop playsinline preload="none" poster="${w.p}" data-src="${w.v}"></video><button class="snd" type="button" data-i="${i}">${esc(t.snd)}</button><div class="side"><i></i><i></i><i></i></div><div class="ui"><b>@hazemabuhamda</b>${esc(w[L][0])}</div></div></div><div class="meta"><div><h3>${esc(w[L][0])}</h3><p>${esc(w[L][1])}</p></div><span class="mono" style="color:var(--red)">${w.tpl?esc(t.tpl):"0"+(i+1)}</span></div></article>`).join("");
+ $$("#phones video").forEach(v=>vio.observe(v));
+ $("#ticks").innerHTML=t.ticks.map(x=>`<li>${esc(x)}</li>`).join("");
+ $("#svc").innerHTML=SVC.map((s,i)=>`<div class="sv rv"><span class="n mono">0${i+1}</span><h3>${esc(s[L][0])}</h3><div><p>${esc(s[L][1])}</p><span class="tags mono">${esc(s.tags)}</span></div><div class="pr">${s.p?`<small>${esc(t.from)}</small>${s.p}`:esc(t.onReq)}</div></div>`).join("");
+ renderPlans();
+ $("#fgrid").innerHTML=FIELD.map((f,i)=>`<div class="fc rv"><span class="n mono">0${i+1}</span><h3>${esc(f[L][0])}</h3><p>${esc(f[L][1])}</p><span class="q">${esc(t.onReq)}</span><a class="btn line" href="mailto:hazemkmabuhamda@gmail.com?subject=${encodeURIComponent("Quote: "+f.en[0])}">${esc(t.ask)}</a></div>`).join("");
+ $("#tracks").innerHTML=TRACKS.map(tr=>`<div class="trk"><span class="mono">${tr[0]}</span><div class="lane">${tr[1].map((c,j)=>`<span class="clip ${c[2]=="wave"?"wave":""}" style="left:${c[0]}%;width:${c[1]}%;${c[2]!="wave"?"background:"+c[2]+";":""}transition-delay:${j*.15}s">${esc(c[3])}</span>`).join("")}</div></div>`).join("")+`<span class="head"></span>`;
+ $("#steps").innerHTML=STEPS.map(s=>`<div class="step"><span class="d mono">${esc(s.d[L])}</span><h3>${esc(s[L][0])}</h3><p>${esc(s[L][1])}</p></div>`).join("");
+ $("#gal").innerHTML=GAL.map(g=>`<figure class="g ${g[1]} rv"><img src="../${g[0]}.jpg" alt="${esc(g[2][L])}" loading="lazy"><figcaption class="mono"><span>${esc(g[2][L])}</span><span>↗</span></figcaption></figure>`).join("");
+ $("#xp").innerHTML=EXP.map(x=>`<div class="xr rv"><span class="y mono">${x.y}</span><div><h3>${esc(x[L][0])}</h3><div class="o">${esc(x[L][1])}</div></div><ul>${x[L][2].map(s=>`<li>${esc(s)}</li>`).join("")}</ul></div>`).join("");
+ $("#chips").innerHTML=SKILLS[L].map(s=>`<span>${esc(s)}</span>`).join("");
+ $("#docs").innerHTML=DOCS.map(d=>`<li><b>${esc(d[L][0])}</b><span>${esc(d[L][1])}</span></li>`).join("");
+ $("#books-l").innerHTML=BOOKS.map(b=>`<div class="book rv"><img src="${b.img}" alt="${esc(b[L][0])}" loading="lazy"><div><h3>${esc(b[L][0])}</h3><p>${esc(b[L][1])}</p><a class="btn red" href="${b.url}" target="_blank" rel="noopener">${esc(t.getBook)}</a></div></div>`).join("");
+ $("#faql").innerHTML=FAQ.map(q=>`<details class="rv"><summary>${esc(q[L][0])}</summary><p>${esc(q[L][1])}</p></details>`).join("");
+ const m=t.mq.map(x=>`<span>${esc(x)}</span><span>✦</span>`).join("");$("#mq2").innerHTML=m+m+m;
+}
+function renderPlans(){
+ const t=T[L];
+ $("#plans").innerHTML=PLANS[tab].map(p=>`<div class="plan ${p.hot?"hot":""}">${p.hot?`<span class="badge">${esc(t.pop)}</span>`:""}<h4>${esc(p.n[L])}</h4><div class="price">$${p.p}</div><p class="what">${esc(p.w[L])}</p><ul>${p.f[L].map(f=>`<li>${esc(f)}</li>`).join("")}</ul><a class="btn ${p.hot?"red":"line"}" href="mailto:hazemkmabuhamda@gmail.com?subject=${encodeURIComponent((tab=="yt"?"YouTube editing":"Reels & shorts")+" - "+p.n.en+" $"+p.p)}">${esc(t.pick)} ${esc(p.n[L])}</a><a class="pp" href="https://paypal.me/hazemabuhamda93/${p.p}USD" target="_blank" rel="noopener">${esc(t.pay)} · $${p.p}</a></div>`).join("");
+}
+function apply(){
+ const d=document.documentElement;d.lang=L;d.dir=L=="ar"?"rtl":"ltr";
+ const t=T[L];
+ $$("[data-k]").forEach(e=>{const v=t[e.dataset.k];if(typeof v=="string")e.textContent=v});
+ $$("[data-k-html]").forEach(e=>{const v=t[e.dataset.kHtml];if(typeof v=="string")e.innerHTML=v});
+ $("#lang").textContent=t.lang;$("#prev").ariaLabel=t.prev;$("#next").ariaLabel=t.next;
+ document.title=L=="ar"?"حازم أبو حمدة | مصور تلفزيوني ومونتير وصانع أفلام":"Hazem Abu Hamda | TV cameraman, video editor, filmmaker";
+ render();watch();
+}
+
+/* menu */
+const fm=$("#fm"),mb=$("#mb");
+const setMenu=o=>{fm.classList.toggle("open",o);fm.setAttribute("aria-hidden",String(!o));mb.setAttribute("aria-expanded",String(o));document.body.style.overflow=o?"hidden":""};
+mb.onclick=()=>setMenu(true);$("#mx").onclick=()=>setMenu(false);
+fm.onclick=e=>{if(e.target.closest("a"))setMenu(false)};
+addEventListener("keydown",e=>{if(e.key=="Escape"){setMenu(false);closeLb()}});
+
+$("#lang").onclick=()=>{L=L=="en"?"ar":"en";try{localStorage.setItem("hz-lang",L)}catch(e){}apply()};
+$(".tabs").onclick=e=>{const b=e.target.closest("button");if(!b)return;tab=b.dataset.t;$$(".tabs button").forEach(x=>x.ariaSelected=String(x==b));renderPlans()};
+$("#phones").onclick=e=>{const b=e.target.closest(".snd");if(!b)return;const v=b.parentNode.querySelector("video");if(!v.src)v.src=v.dataset.src;
+ $$("#phones video").forEach(o=>{if(o!==v){o.muted=true;o.parentNode.querySelector(".snd").textContent=T[L].snd}});
+ v.muted=!v.muted;v.play().catch(()=>{});b.textContent=v.muted?T[L].snd:T[L].mute};
+const step=dir=>{const r=$("#phones"),c=r.querySelector(".ph");r.scrollBy({left:dir*((c?c.offsetWidth:250)+24)*(L=="ar"?-1:1),behavior:"smooth"})};
+$("#prev").onclick=()=>step(-1);$("#next").onclick=()=>step(1);
+$("#phones").onkeydown=e=>{if(e.key=="ArrowRight")step(L=="ar"?-1:1);if(e.key=="ArrowLeft")step(L=="ar"?1:-1)};
+$("#grin").oninput=e=>$("#gr").style.setProperty("--p",e.target.value+"%");
+$("#gal").onclick=e=>{const f=e.target.closest(".g");if(!f)return;$("#lbi").src=f.querySelector("img").src;$("#lb").hidden=false;$("#lbx").focus()};
+const closeLb=()=>{$("#lb").hidden=true};$("#lbx").onclick=closeLb;$("#lb").onclick=e=>{if(e.target.id=="lb")closeLb()};
+$("#copy").onclick=()=>{const b=$("#copy");navigator.clipboard.writeText("hazemkmabuhamda@gmail.com").then(()=>{b.textContent=T[L].copied;setTimeout(()=>b.textContent=T[L].cCopy,1800)}).catch(()=>{b.textContent="hazemkmabuhamda@gmail.com"})};
+addEventListener("scroll",()=>$("#nav").classList.toggle("on",scrollY>30),{passive:true});
+
+apply();
+
+/* timecodes + clock */
+const t0=performance.now(),p2=n=>String(n).padStart(2,"0");
+(function tick(){const s=(performance.now()-t0)/1000,tc=`${p2(Math.floor(s/3600))}:${p2(Math.floor(s/60)%60)}:${p2(Math.floor(s)%60)}:${p2(Math.floor(s*25)%25)}`;$("#tc").textContent=tc;$("#tc2").textContent=tc;$("#tc3").textContent=tc;requestAnimationFrame(tick)})();
+const clk=()=>{try{$("#clock").textContent=(L=="ar"?"كوالالمبور ":"KUALA LUMPUR ")+new Date().toLocaleTimeString("en-GB",{hour:"2-digit",minute:"2-digit",timeZone:"Asia/Kuala_Lumpur"})}catch(e){}};clk();setInterval(clk,20000);$("#lang").addEventListener("click",clk);
+
+/* 3D lens in story band */
+const reduce=matchMedia("(prefers-reduced-motion:reduce)").matches;
+function lens(){
+ if(!window.THREE)return;const box=$("#lens");let R;try{R=new THREE.WebGLRenderer({antialias:true,alpha:true})}catch(e){return}
+ R.setPixelRatio(Math.min(devicePixelRatio,2));box.appendChild(R.domElement);
+ const S=new THREE.Scene(),C=new THREE.PerspectiveCamera(30,1,.1,100);C.position.set(0,0,12);
+ const G=new THREE.Group();S.add(G);const mt=(c,r)=>new THREE.MeshStandardMaterial({color:c,metalness:.9,roughness:r});
+ [[2.4,.18,0x2a2a2c,.35,0],[2.1,.1,0x111112,.6,-.3],[1.86,.13,0x3a3a3d,.3,-.6],[1.62,.07,0xff3b2a,.4,-.75],[1.48,.1,0x1a1a1b,.5,-.9]].forEach(([r,t,c,ro,z])=>{const m=new THREE.Mesh(new THREE.TorusGeometry(r,t,32,160),mt(c,ro));m.position.z=z;G.add(m)});
+ const rid=new THREE.Group();for(let i=0;i<80;i++){const b=new THREE.Mesh(new THREE.BoxGeometry(.05,.24,.55),mt(0x18181a,.55));const a=i/80*Math.PI*2;b.position.set(Math.cos(a)*2.62,Math.sin(a)*2.62,-.4);b.rotation.z=a;rid.add(b)}G.add(rid);
+ S.add(new THREE.AmbientLight(0xffffff,.25));const k=new THREE.DirectionalLight(0xffffff,1.3);k.position.set(4,5,6);S.add(k);const rd=new THREE.PointLight(0xff3b2a,3,16);rd.position.set(-3,-2,3);S.add(rd);
+ const size=()=>{const w=box.clientWidth,h=box.clientHeight;R.setSize(w,h,false);C.aspect=w/h;C.updateProjectionMatrix();G.position.x=w>860?3.6:0;G.position.y=w>860?0:1.8};
+ const ro=new ResizeObserver(size);ro.observe(box);size();let vis=false;new IntersectionObserver(e=>vis=e[0].isIntersecting).observe(box);
+ const t1=performance.now();(function loop(){requestAnimationFrame(loop);if(!vis)return;const t=(performance.now()-t1)/1000;G.rotation.y=-.5+(reduce?0:Math.sin(t*.4)*.25);G.rotation.x=.25+(reduce?0:Math.cos(t*.3)*.1);rid.rotation.z=reduce?0:t*.08;R.render(S,C)})();
+}
+const sc=document.createElement("script");sc.src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js";sc.onload=lens;document.body.appendChild(sc);
+}
+</script>
+</body>
+</html>
