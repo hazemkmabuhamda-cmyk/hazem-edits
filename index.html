@@ -340,9 +340,62 @@ footer .end{font-weight:900}
  </div>
 </header>
 
-<section id="selected" style="padding-top:clamp(50px,7vw,90px)">
+<section id="services" style="background:var(--bg2)">
  <div class="wrap">
-  <p class="lab mono"><b>01</b> <span data-k="selLab">Selected frame</span></p>
+  <div class="sh"><div><p class="lab mono"><b>01</b> <span data-k="svLab">What I do</span></p><h2 class="rv" data-k-html="svH">Edits for every <em>screen</em></h2></div></div>
+  <div class="svc" id="svc"></div>
+ </div>
+</section>
+
+<section id="pricing">
+ <div class="wrap">
+  <div class="sh"><div><p class="lab mono"><b>02</b> <span data-k="pLab">Packages</span></p><h2 class="rv" data-k-html="pH">Clear <em>prices</em></h2><p class="sub rv" data-k="pS"></p></div></div>
+  <div class="tabs" role="tablist"><button type="button" role="tab" aria-selected="true" data-t="yt" data-k="tYt">YouTube editing</button><button type="button" role="tab" aria-selected="false" data-t="rl" data-k="tRl">Reels and shorts</button></div>
+  <div class="plans" id="plans"></div>
+  <div class="extra"><span><b>+$5</b> <span data-k="x1">extra revision</span></span><span><b>$15+</b> <span data-k="x2">logo design</span></span><span><b>$10+</b> <span data-k="x3">social media ad designs</span></span></div>
+ </div>
+</section>
+
+<section id="process" style="background:var(--bg2)">
+ <div class="wrap">
+  <div class="sh"><div><p class="lab mono"><b>03</b> <span data-k="prLab">Process</span></p><h2 class="rv" data-k-html="prH">From raw clips to <em>ready to post</em></h2></div></div>
+  <div class="ed" id="ed">
+   <div class="bar1 mono"><span>YOUR_VIDEO_FINAL_v2.mp4</span><span id="tc2">00:00:00:00</span></div>
+   <div class="tracks" id="tracks"></div>
+  </div>
+  <div class="steps" id="steps"></div>
+ </div>
+</section>
+
+<section id="work">
+ <div class="wrap">
+  <div class="sh"><div><p class="lab mono"><b>04</b> <span data-k="wLab">Selected work</span></p><h2 class="rv" data-k-html="wH">Reels made for <em>the feed</em></h2><p class="sub rv" data-k="wS"></p></div><div class="pn"><button type="button" id="prev" aria-label="Previous">‹</button><button type="button" id="next" aria-label="Next">›</button></div></div>
+  <div class="phones" id="phones" tabindex="0"></div>
+ </div>
+</section>
+
+<section id="field" style="background:var(--bg2)">
+ <div class="wrap">
+  <div class="sh"><div><p class="lab mono"><b>05</b> <span data-k="fLab">On location</span></p><h2 class="rv" data-k-html="fH">Filming, events and <em>freelance</em></h2><p class="sub rv" data-k="fS"></p></div></div>
+  <div class="fgrid" id="fgrid"></div>
+  <p class="note" data-k="fN"></p>
+ </div>
+</section>
+
+<section id="grade">
+ <div class="wrap gradeg">
+  <div><p class="lab mono"><b>06</b> <span data-k="gLab">Colour and sound</span></p><h2 class="rv" data-k-html="gH">Flat in. <em>Graded</em> out.</h2><p class="sub rv" data-k="gS"></p><ul class="ticks rv" id="ticks"></ul></div>
+  <div class="grade rv" id="gr" style="--p:50%">
+   <img class="raw" src="mock-banner.jpg" alt=""><img class="after" src="mock-banner.jpg" alt="">
+   <span class="bar"></span><span class="t1 mono" data-k="gRaw">Flat</span><span class="t2 mono" data-k="gFin">Graded</span>
+   <input type="range" min="0" max="100" value="50" id="grin" aria-label="Compare flat and graded">
+  </div>
+ </div>
+</section>
+
+<section id="selected" style="background:var(--bg2)">
+ <div class="wrap">
+  <p class="lab mono"><b>07</b> <span data-k="selLab">Selected frame</span></p>
   <div class="sel">
    <div class="frame wipe" id="self"><img src="mock-menu.jpg" alt=""><span class="tc mono"><b></b>A001_C014 · 23.976</span><span class="corner c1"></span><span class="corner c2"></span></div>
    <div class="rv">
@@ -354,10 +407,10 @@ footer .end{font-weight:900}
  </div>
 </section>
 
-<section id="about" class="about" style="background:var(--bg2)">
+<section id="about" class="about">
  <div id="lens" aria-hidden="true"></div>
  <div class="wrap">
-  <p class="lab mono"><b>02</b> <span data-k="aLab">The story</span></p>
+  <p class="lab mono"><b>08</b> <span data-k="aLab">The story</span></p>
   <p class="big rv" data-k-html="aBig">A cameraman from Gaza who spent fifteen years filming the news. <span>Now I cut your footage with the same eye for story.</span></p>
   <div class="stats rv">
    <div class="stat"><b>15<em>y</em></b><span data-k="s1">behind a TV news camera</span></div>
@@ -369,60 +422,7 @@ footer .end{font-weight:900}
  </div>
 </section>
 
-<section id="work">
- <div class="wrap">
-  <div class="sh"><div><p class="lab mono"><b>03</b> <span data-k="wLab">Selected work</span></p><h2 class="rv" data-k-html="wH">Reels made for <em>the feed</em></h2><p class="sub rv" data-k="wS"></p></div><div class="pn"><button type="button" id="prev" aria-label="Previous">‹</button><button type="button" id="next" aria-label="Next">›</button></div></div>
-  <div class="phones" id="phones" tabindex="0"></div>
- </div>
-</section>
-
-<section id="grade" style="padding-top:0">
- <div class="wrap gradeg">
-  <div><p class="lab mono"><b>04</b> <span data-k="gLab">Colour and sound</span></p><h2 class="rv" data-k-html="gH">Flat in. <em>Graded</em> out.</h2><p class="sub rv" data-k="gS"></p><ul class="ticks rv" id="ticks"></ul></div>
-  <div class="grade rv" id="gr" style="--p:50%">
-   <img class="raw" src="mock-banner.jpg" alt=""><img class="after" src="mock-banner.jpg" alt="">
-   <span class="bar"></span><span class="t1 mono" data-k="gRaw">Flat</span><span class="t2 mono" data-k="gFin">Graded</span>
-   <input type="range" min="0" max="100" value="50" id="grin" aria-label="Compare flat and graded">
-  </div>
- </div>
-</section>
-
-<section id="services" style="background:var(--bg2)">
- <div class="wrap">
-  <div class="sh"><div><p class="lab mono"><b>05</b> <span data-k="svLab">What I do</span></p><h2 class="rv" data-k-html="svH">Edits for every <em>screen</em></h2></div></div>
-  <div class="svc" id="svc"></div>
- </div>
-</section>
-
-<section id="pricing">
- <div class="wrap">
-  <div class="sh"><div><p class="lab mono"><b>06</b> <span data-k="pLab">Packages</span></p><h2 class="rv" data-k-html="pH">Clear <em>prices</em></h2><p class="sub rv" data-k="pS"></p></div></div>
-  <div class="tabs" role="tablist"><button type="button" role="tab" aria-selected="true" data-t="yt" data-k="tYt">YouTube editing</button><button type="button" role="tab" aria-selected="false" data-t="rl" data-k="tRl">Reels and shorts</button></div>
-  <div class="plans" id="plans"></div>
-  <div class="extra"><span><b>+$5</b> <span data-k="x1">extra revision</span></span><span><b>$15+</b> <span data-k="x2">logo design</span></span><span><b>$10+</b> <span data-k="x3">social media ad designs</span></span></div>
- </div>
-</section>
-
-<section id="field" style="padding-top:0">
- <div class="wrap">
-  <div class="sh"><div><p class="lab mono"><b>07</b> <span data-k="fLab">On location</span></p><h2 class="rv" data-k-html="fH">Filming, events and <em>freelance</em></h2><p class="sub rv" data-k="fS"></p></div></div>
-  <div class="fgrid" id="fgrid"></div>
-  <p class="note" data-k="fN"></p>
- </div>
-</section>
-
-<section id="process" style="background:var(--bg2)">
- <div class="wrap">
-  <div class="sh"><div><p class="lab mono"><b>08</b> <span data-k="prLab">Process</span></p><h2 class="rv" data-k-html="prH">From raw clips to <em>ready to post</em></h2></div></div>
-  <div class="ed" id="ed">
-   <div class="bar1 mono"><span>YOUR_VIDEO_FINAL_v2.mp4</span><span id="tc2">00:00:00:00</span></div>
-   <div class="tracks" id="tracks"></div>
-  </div>
-  <div class="steps" id="steps"></div>
- </div>
-</section>
-
-<section id="design">
+<section id="design" style="background:var(--bg2)">
  <div class="wrap">
   <div class="sh"><div><p class="lab mono"><b>09</b> <span data-k="dLab">Design</span></p><h2 class="rv" data-k-html="dH">Brands, menus and <em>print</em></h2><p class="sub rv" data-k="dS"></p></div></div>
   <div class="gal" id="gal"></div>
@@ -430,7 +430,7 @@ footer .end{font-weight:900}
  </div>
 </section>
 
-<section id="experience" style="background:var(--bg2)">
+<section id="experience">
  <div class="wrap">
   <div class="sh"><div><p class="lab mono"><b>10</b> <span data-k="xLab">Experience</span></p><h2 class="rv" data-k-html="xH">From Gaza newsrooms to <em>Kuala Lumpur</em></h2></div></div>
   <div class="xp" id="xp"></div>
@@ -442,14 +442,14 @@ footer .end{font-weight:900}
  </div>
 </section>
 
-<section id="books">
+<section id="books" style="background:var(--bg2)">
  <div class="wrap">
   <div class="sh"><div><p class="lab mono"><b>11</b> <span data-k="bLab">Books</span></p><h2 class="rv" data-k-html="bH">Writing <em>Gaza</em></h2></div><a class="btn line rv" href="https://payhip.com/hazemabuhamda" target="_blank" rel="noopener" data-k="bStore">Visit my book store</a></div>
   <div class="books" id="books-l"></div>
  </div>
 </section>
 
-<section id="faq" style="padding-top:0">
+<section id="faq">
  <div class="wrap">
   <div class="sh"><div><p class="lab mono"><b>12</b> <span data-k="qLab">FAQ</span></p><h2 class="rv" data-k-html="qH">Questions, <em>answered</em></h2></div></div>
   <div class="faq" id="faql"></div>
@@ -512,7 +512,7 @@ qLab:"أسئلة",qH:'أسئلة <em>وأجوبة</em>',
 cLab:"تواصل",cH:"خلّينا نعمل فيديو بينحضر",cS:"ابعثلي رابط اللقطات وكم سطر عن الفيديو اللي بدك إياه، وبرد عليك بالباقة المناسبة وموعد التسليم.",cBtn:"ابدأ مشروعك",cCopy:"انسخ الإيميل",copied:"تم النسخ",sReel:"الشوريل",sBooks:"الكتب",end:"نهاية الشريط",
 mq:["خلّينا نعمل إشي بيستاهل المشاهدة","ابدأ مشروعك","عن بُعد · لكل العالم"]}
 };
-const NAV=[["#about",{en:"Story",ar:"القصة"}],["#work",{en:"Work",ar:"الأعمال"}],["#services",{en:"Services",ar:"الخدمات"}],["#pricing",{en:"Pricing",ar:"الأسعار"}],["#design",{en:"Design",ar:"التصميم"}],["#experience",{en:"Experience",ar:"الخبرة"}],["#books",{en:"Books",ar:"الكتب"}],["#contact",{en:"Contact",ar:"تواصل"}]];
+const NAV=[["#services",{en:"Services",ar:"الخدمات"}],["#pricing",{en:"Pricing",ar:"الأسعار"}],["#work",{en:"Work",ar:"الأعمال"}],["#about",{en:"Story",ar:"القصة"}],["#design",{en:"Design",ar:"التصميم"}],["#experience",{en:"Experience",ar:"الخبرة"}],["#books",{en:"Books",ar:"الكتب"}],["#contact",{en:"Contact",ar:"تواصل"}]];
 const WORK=[
  {v:"reel-burger.mp4",p:"reel-burger.jpg",tpl:1,en:["Stack'd Burgers","Restaurant promo · 2026"],ar:["ستاكد برجر","إعلان مطعم · 2026"]},
  {v:"reel-cafe.mp4",p:"reel-cafe.jpg",tpl:1,en:["Orvane Coffee","Café launch · 2026"],ar:["أورفان كوفي","إطلاق مقهى · 2026"]},
