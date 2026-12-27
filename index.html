@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Hazem Abu Hamda | Video editing</title>
-<meta name="claude:search" content="A dark, cinematic one-page portfolio and price list for a video editing service: YouTube videos, reels and shorts. Visitors watch sample edits, compare packages, read how the process works and email to start. It has field filming and freelance services, a gallery of design mockups, an animated 3D camera lens hero, scroll animations and an Arabic and English language switch, like a creative studio or freelancer site.">
+<title>Hazem Abu Hamda | TV cameraman, video editor, filmmaker</title>
+<meta name="claude:search" content="A dark, cinematic personal website for a Palestinian TV cameraman, video editor and documentary filmmaker: his story, career timeline, skills, books, sample reels, design mockups, prices and contact. It has an animated 3D camera lens hero, scroll animations and an Arabic and English switch, like a filmmaker portfolio or creative studio site.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;800&family=Manrope:wght@400;500;700&family=IBM+Plex+Sans+Arabic:wght@400;500;700&family=Amiri:wght@400;700&family=Playfair+Display:ital,wght@0,700;1,400&family=Bebas+Neue&display=swap" rel="stylesheet">
@@ -133,6 +133,32 @@ h2{font:800 clamp(34px,5vw,62px)/1.02 var(--disp);margin:0;letter-spacing:-.015e
 .why p{font-size:15px!important;margin:0!important;color:var(--mute)!important}
 @media(max-width:820px){.ab{grid-template-columns:minmax(0,1fr)}}
 
+/* experience */
+.tl{list-style:none;margin:0 0 56px;padding:0;position:relative;display:grid;gap:0}
+.tl::before{content:"";position:absolute;inset-block:8px;inset-inline-start:7px;width:2px;background:var(--line)}
+.tl li{position:relative;padding:0 0 34px;padding-inline-start:44px}
+.tl li::before{content:"";position:absolute;top:6px;inset-inline-start:0;width:16px;height:16px;border-radius:50%;background:var(--bg);border:2px solid var(--red)}
+.tl .yr{font:600 14px/1 var(--body);color:var(--red);letter-spacing:.02em}
+.tl h3{margin:8px 0 2px;font:700 clamp(19px,2vw,23px)/1.3 var(--body)}
+.tl .org{color:var(--mute);font-size:15px}
+.tl ul{margin:10px 0 0;padding-inline-start:18px;color:#d4cec4;font-size:15px;display:grid;gap:4px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px)}
+.mini{font:700 15px/1 var(--body);color:var(--mute);margin:0 0 16px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{border:1px solid var(--line);border-radius:99px;padding:8px 14px;font-size:14px}
+.dl{list-style:none;padding:0;margin:0 0 30px;display:grid;gap:14px}
+.dl b{display:block;font-size:16px}
+.dl span{color:var(--mute);font-size:15px}
+.edu{margin:0;font-size:16px}
+@media(max-width:820px){.two{grid-template-columns:minmax(0,1fr)}}
+.books{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.book{display:grid;grid-template-columns:minmax(0,150px) minmax(0,1fr);gap:22px;align-items:center;border:1px solid var(--line);border-radius:22px;padding:22px;background:var(--bg)}
+.book img{width:100%;border-radius:6px;box-shadow:0 30px 60px -30px rgba(0,0,0,.9);transition:transform .5s}
+.book:hover img{transform:rotate(-2deg) scale(1.03)}
+.book h3{margin:0 0 6px;font:700 20px/1.3 var(--body)}
+.book p{margin:0 0 16px;color:var(--mute);font-size:15px}
+@media(max-width:820px){.books{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:420px){.book{grid-template-columns:minmax(0,110px) minmax(0,1fr);gap:14px;padding:16px}}
 /* pricing */
 .tabs{display:inline-flex;border:1px solid var(--line);border-radius:99px;padding:4px;gap:4px;margin-bottom:28px;flex-wrap:wrap}
 .tabs button{border:0;background:none;border-radius:99px;min-height:44px;padding:0 20px;font-weight:700;color:var(--mute);transition:background .25s,color .25s}
@@ -157,7 +183,7 @@ h2{font:800 clamp(34px,5vw,62px)/1.02 var(--disp);margin:0;letter-spacing:-.015e
 @media(max-width:900px){.plans{grid-template-columns:minmax(0,1fr)}.plan .what{min-height:0}}
 
 /* field */
-.fcards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.fcards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
 .fc{border:1px solid var(--line);border-radius:22px;padding:28px 24px;background:var(--bg2);display:flex;flex-direction:column;gap:10px;transition:transform .35s,border-color .35s}
 .fc:hover{transform:translateY(-6px);border-color:var(--red)}
 .fc h3{margin:0;font:700 21px/1.25 var(--body)}
@@ -186,6 +212,9 @@ h2{font:800 clamp(34px,5vw,62px)/1.02 var(--disp);margin:0;letter-spacing:-.015e
 .mail{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;align-items:center}
 .addr{font:500 clamp(16px,2vw,20px) var(--body);direction:ltr;overflow-wrap:anywhere}
 .pay{margin-top:28px;color:var(--mute);font-size:15px}
+.soc{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:26px}
+.soc a{border:1px solid var(--line);border-radius:99px;padding:10px 18px;text-decoration:none;font-size:14px;min-height:44px;display:inline-flex;align-items:center}
+.soc a:hover{border-color:var(--red)}
 footer{border-top:1px solid var(--line);padding:28px 0;color:var(--mute);font-size:14px}
 footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 
@@ -198,26 +227,26 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 <nav id="nav"><div class="wrap">
  <a class="brand" href="#top"><i></i><span data-k="brand">Hazem Abu Hamda</span></a>
  <div class="links">
-  <a href="#work" data-k="nWork">Work</a>
-  <a href="#design" data-k="nDesign">Design</a>
   <a href="#about" data-k="nAbout">About</a>
+  <a href="#experience" data-k="nExp">Experience</a>
+  <a href="#work" data-k="nWork">Work</a>
+  <a href="#books" data-k="nBooks">Books</a>
   <a href="#pricing" data-k="nPrice">Pricing</a>
-  <a href="#field" data-k="nField">Field</a>
-  <a href="#process" data-k="nProc">Process</a>
+  <a href="#field" data-k="nField">Filming</a>
  </div>
  <button class="lang" id="lang" type="button">العربية</button>
- <a class="btn sm" href="#contact" data-k="nCta">Start a project</a>
+ <a class="btn sm" href="#contact" data-k="nCta">Work with me</a>
 </div></nav>
 
 <header class="hero" id="top">
  <div class="wrap">
   <div>
-   <p class="kick rv" data-k="kick">Video editor · Former TV cameraman</p>
-   <h1><span class="ln"><span data-k="h1a">Raw footage in.</span></span><span class="ln"><span data-k="h1b">Story out.</span></span></h1>
-   <p class="lead rv" data-k="lead">I edit YouTube videos, reels and shorts for channels and creators anywhere in the world. Clear story, tight pacing, clean sound, captions in Arabic or English.</p>
+   <p class="kick rv" data-k="kick">TV cameraman · Video editor · Documentary filmmaker</p>
+   <h1><span class="ln"><span data-k="h1a">Hazem</span></span><span class="ln"><span data-k="h1b">Abu Hamda</span></span></h1>
+   <p class="lead rv" data-k="lead">Palestinian TV cameraman, video editor and documentary filmmaker from Gaza, with nearly 15 years of filming news on the ground. Now based in Kuala Lumpur, editing for channels and creators worldwide.</p>
    <div class="ctas rv">
-    <a class="btn" href="#contact" data-k="cta1">Send me your footage</a>
-    <a class="btn ghost" href="#work" data-k="cta2">Watch my work</a>
+    <a class="btn" href="#contact" data-k="cta1">Work with me</a>
+    <a class="btn ghost" href="https://youtu.be/VDW8Fk-MSjE" target="_blank" rel="noopener" data-k="cta2">Watch my showreel</a>
    </div>
    <p class="from rv"><span data-k="from1">Packages from</span> <b>$10</b> · <span data-k="from2">Paid by PayPal</span></p>
   </div>
@@ -270,13 +299,13 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
    <div class="facts rv">
     <div class="fact"><b>15<em>y</em></b><span data-k="f1">as a TV cameraman and photojournalist</span></div>
     <div class="fact"><b>4</b><span data-k="f2">wars in Gaza covered on the ground</span></div>
-    <div class="fact"><b>AR<em>/</em>EN</b><span data-k="f3">captions and on-screen text</span></div>
-    <div class="fact"><b>100<em>%</em></b><span data-k="f4">remote, from Malaysia to anywhere</span></div>
+    <div class="fact"><b>2</b><span data-k="f3">books published about Gaza</span></div>
+    <div class="fact"><b>4</b><span data-k="f4">languages: Arabic, English, Malay, Indonesian</span></div>
    </div>
   </div>
   <div>
-   <p class="rv" data-k="a1">I'm Hazem Abu Hamda. I grew up in Gaza and spent nearly fifteen years filming for TV as a cameraman and photojournalist, including four wars covered on the ground.</p>
-   <p class="rv" data-k="a2">News taught me what keeps people watching: a clear story, honest pictures and no wasted seconds. That is how I edit your videos. Today I'm based in Malaysia and work remotely with channels and creators anywhere.</p>
+   <p class="rv" data-k="a1">I'm Hazem Abu Hamda, a TV cameraman, video editor and documentary filmmaker from Gaza. I studied public relations and media at Al-Aqsa University, then spent nearly fifteen years filming for TV, including four wars covered on the ground.</p>
+   <p class="rv" data-k="a2">News taught me what keeps people watching: a clear story, honest pictures and no wasted seconds. Since 2021 I've been based in Kuala Lumpur, where I make documentary content about Gaza, write books, and edit for channels and creators anywhere.</p>
    <div class="why rv">
     <div><h4 data-k="w1h">A cameraman's eye</h4><p data-k="w1p">I know which shot tells the story, because I spent years taking them.</p></div>
     <div><h4 data-k="w2h">Arabic and English</h4><p data-k="w2p">Captions, titles and on-screen text in either language, written right.</p></div>
@@ -286,6 +315,22 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
  </div>
 </section>
 
+<section id="experience">
+ <div class="wrap">
+  <div class="sh"><div><h2 class="rv" data-k="xH">Experience</h2><p class="sub rv" data-k="xS">From TV news in Gaza to video production in Kuala Lumpur.</p></div></div>
+  <ol class="tl" id="tl"></ol>
+  <div class="two">
+   <div class="rv"><h3 class="mini" data-k="sk">Skills and tools</h3><div class="chips" id="chips"></div></div>
+   <div class="rv"><h3 class="mini" data-k="dw">Documentary work</h3><ul class="dl" id="docs"></ul><h3 class="mini" data-k="ed">Education</h3><p class="edu" data-k="edu">Public Relations and Media, Al-Aqsa University, Gaza (2011–2013, two years completed)</p></div>
+  </div>
+ </div>
+</section>
+<section id="books" class="about">
+ <div class="wrap">
+  <div class="sh"><div><h2 class="rv" data-k="bH">Books</h2><p class="sub rv" data-k="bS">Writing about Gaza, in Arabic and English.</p></div><a class="btn ghost rv" href="https://payhip.com/hazemabuhamda" target="_blank" rel="noopener" data-k="bStore">Visit my book store</a></div>
+  <div class="books" id="booklist"></div>
+ </div>
+</section>
 <section id="pricing">
  <div class="wrap">
   <div class="sh"><div>
@@ -308,11 +353,11 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 <section id="field" style="padding-top:0">
  <div class="wrap">
   <div class="sh"><div>
-   <h2 class="rv" data-k="fH">Field filming and freelance work</h2>
+   <h2 class="rv" data-k="fH">Filming, events and freelance work</h2>
    <p class="sub rv" data-k="fS">Fifteen years filming news on the ground, available for your channel or agency. Priced per assignment.</p>
   </div></div>
   <div class="fcards" id="fcards"></div>
-  <p class="note rv" data-k="fN">Field shoots: assignments outside Malaysia. Editing and collaboration: remote, worldwide.</p>
+  <p class="note rv" data-k="fN">Filming and event shoots: assignments outside Malaysia, on request. Editing and collaboration: remote, worldwide.</p>
  </div>
 </section>
 <section id="process" style="padding-top:0">
@@ -331,6 +376,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
    <button class="btn ghost" type="button" id="copy" data-k="cCopy">Copy email</button>
   </div>
   <p class="addr rv">hazemkmabuhamda@gmail.com</p>
+  <div class="soc rv"><a href="https://youtu.be/VDW8Fk-MSjE" target="_blank" rel="noopener" data-k="sReel">Showreel</a><a href="https://www.youtube.com/@hazemabuhamda" target="_blank" rel="noopener">YouTube</a><a href="https://www.instagram.com/hazemabuhamda" target="_blank" rel="noopener">Instagram</a><a href="https://www.tiktok.com/@hazemp.s" target="_blank" rel="noopener">TikTok</a><a href="https://payhip.com/hazemabuhamda" target="_blank" rel="noopener" data-k="sBooks">Books</a></div>
   <p class="pay rv" data-k="cPay">Payment by PayPal · Files shared by Google Drive or WeTransfer</p>
  </div>
 </section>
@@ -340,9 +386,9 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 <script>
 {
 const T={
-en:{brand:"Hazem Abu Hamda",nWork:"Work",nField:"Field",fH:"Field filming and freelance work",fS:"Fifteen years filming news on the ground, available for your channel or agency. Priced per assignment.",fN:"Field shoots: assignments outside Malaysia. Editing and collaboration: remote, worldwide.",quote:"Price on request",ask:"Ask for a quote",nDesign:"Design",dH:"Design templates",dS:"Sample designs for fictional brands, shown as real-world mockups: menus, logos and brand identity, banners, invitations and social posts. Tap one to see it full size.",d1:"Restaurant menu · Sumaq House",d2:"Store banner · Velt sneakers",d3:"Brand identity · Orvane Coffee",d4:"Wedding invitation · Layla & Omar",d5:"Instagram ad · burger restaurant",d6:"Logo sign · Kestra gym",dN:"All brands shown are fictional. Mockup photos made with AI tools.",nAbout:"About",nPrice:"Pricing",nProc:"Process",nCta:"Start a project",kick:"Video editor · Former TV cameraman",h1a:"Raw footage in.",h1b:"Story out.",lead:"I edit YouTube videos, reels and shorts for channels and creators anywhere in the world. Clear story, tight pacing, clean sound, captions in Arabic or English.",cta1:"Send me your footage",cta2:"Watch my work",from1:"Packages from",from2:"Paid by PayPal",wH:"Recent edits",wS:"Promo reels with motion graphics, titles, music and sound effects. Reels marked Template are samples for fictional brands. Tap a video for sound.",aH:"15 years behind a news camera. Now in your edit.",f1:"as a TV cameraman and photojournalist",f2:"wars in Gaza covered on the ground",f3:"captions and on-screen text",f4:"remote, from Malaysia to anywhere",a1:"I'm Hazem Abu Hamda. I grew up in Gaza and spent nearly fifteen years filming for TV as a cameraman and photojournalist, including four wars covered on the ground.",a2:"News taught me what keeps people watching: a clear story, honest pictures and no wasted seconds. That is how I edit your videos. Today I'm based in Malaysia and work remotely with channels and creators anywhere.",w1h:"A cameraman's eye",w1p:"I know which shot tells the story, because I spent years taking them.",w2h:"Arabic and English",w2p:"Captions, titles and on-screen text in either language, written right.",w3h:"Built for each platform",w3p:"Vertical 9:16 for reels, shorts and TikTok. Wide 16:9 for YouTube.",pH:"Simple packages. Clear prices.",pS:"Prices in US dollars, paid by PayPal. Not sure which fits? Email me your footage and I'll tell you.",tYt:"YouTube editing",tRl:"Reels & shorts",x1:"extra revision",x2:"logo design",x3:"social media ad designs",sH:"How it works",cH:"Got footage? Let's make it watchable.",cS:"Email me a link to your clips and a few lines about the video you want. I'll reply with the package that fits and when you'll get it.",cBtn:"Email me",cCopy:"Copy email",copied:"Copied",cPay:"Payment by PayPal · Files shared by Google Drive or WeTransfer",foot:"Video editing · Reels · Shorts · YouTube",lang:"العربية",snd:"Sound",mute:"Mute",pick:"Choose",pay:"Pay with PayPal",pop:"Most popular",days:"days",day:"day",rev:"revisions",rev1:"revision",prev:"Previous",next:"Next",
+en:{sBooks:"Books",sReel:"Showreel",getBook:"Get the book",bStore:"Visit my book store",bS:"Writing about Gaza, in Arabic and English.",bH:"Books",edu:"Public Relations and Media, Al-Aqsa University, Gaza (2011–2013, two years completed)",dw:"Documentary work",xS:"From TV news in Gaza to video production in Kuala Lumpur.",xH:"Experience",nBooks:"Books",nExp:"Experience",brand:"Hazem Abu Hamda",nWork:"Work",nField:"Filming",fH:"Filming, events and freelance work",fS:"Fifteen years filming news on the ground, available for your channel or agency. Priced per assignment.",fN:"Filming and event shoots: assignments outside Malaysia, on request. Editing and collaboration: remote, worldwide.",quote:"Price on request",ask:"Skills and tools",nDesign:"Design",dH:"Design templates",dS:"Sample designs for fictional brands, shown as real-world mockups: menus, logos and brand identity, banners, invitations and social posts. Tap one to see it full size.",d1:"Restaurant menu · Sumaq House",d2:"Store banner · Velt sneakers",d3:"Brand identity · Orvane Coffee",d4:"Wedding invitation · Layla & Omar",d5:"Instagram ad · burger restaurant",d6:"Logo sign · Kestra gym",dN:"All brands shown are fictional. Mockup photos made with AI tools.",nAbout:"About",nPrice:"Pricing",nProc:"Process",nCta:"Work with me",kick:"TV cameraman · Video editor · Documentary filmmaker",h1a:"Hazem",h1b:"Abu Hamda",lead:"Palestinian TV cameraman, video editor and documentary filmmaker from Gaza, with nearly 15 years of filming news on the ground. Now based in Kuala Lumpur, editing for channels and creators worldwide.",cta1:"I'm Hazem Abu Hamda, a TV cameraman, video editor and documentary filmmaker from Gaza. I studied public relations and media at Al-Aqsa University, then spent nearly fifteen years filming for TV, including four wars covered on the ground.",cta2:"News taught me what keeps people watching: a clear story, honest pictures and no wasted seconds. Since 2021 I've been based in Kuala Lumpur, where I make documentary content about Gaza, write books, and edit for channels and creators anywhere.",from1:"Packages from",from2:"Paid by PayPal",wH:"Recent edits",wS:"Promo reels with motion graphics, titles, music and sound effects. Reels marked Template are samples for fictional brands. Tap a video for sound.",aH:"15 years behind a news camera. Now in your edit.",f1:"as a TV cameraman and photojournalist",f2:"wars in Gaza covered on the ground",f3:"books published about Gaza",f4:"languages: Arabic, English, Malay, Indonesian",a1:"I'm Hazem Abu Hamda. I grew up in Gaza and spent nearly fifteen years filming for TV as a cameraman and photojournalist, including four wars covered on the ground.",a2:"News taught me what keeps people watching: a clear story, honest pictures and no wasted seconds. That is how I edit your videos. Today I'm based in Malaysia and work remotely with channels and creators anywhere.",w1h:"A cameraman's eye",w1p:"I know which shot tells the story, because I spent years taking them.",w2h:"Arabic and English",w2p:"Captions, titles and on-screen text in either language, written right.",w3h:"Built for each platform",w3p:"Vertical 9:16 for reels, shorts and TikTok. Wide 16:9 for YouTube.",pH:"Simple packages. Clear prices.",pS:"Prices in US dollars, paid by PayPal. Not sure which fits? Email me your footage and I'll tell you.",tYt:"YouTube editing",tRl:"Reels & shorts",x1:"extra revision",x2:"logo design",x3:"social media ad designs",sH:"How it works",cH:"Got footage? Let's make it watchable.",cS:"Email me a link to your clips and a few lines about the video you want. I'll reply with the package that fits and when you'll get it.",cBtn:"Email me",cCopy:"Copy email",copied:"Education",cPay:"Payment by PayPal · Files shared by Google Drive or WeTransfer",foot:"TV camera · Video editing · Documentary · Design",lang:"العربية",snd:"Sound",mute:"Mute",pick:"Choose",pay:"Pay with PayPal",pop:"Most popular",days:"days",day:"day",rev:"revisions",rev1:"revision",prev:"Previous",next:"Next",
  marq:["YouTube videos","Reels","Shorts","TikTok","Arabic captions","English captions","Color","Sound design","Motion graphics"]},
-ar:{brand:"حازم أبو حمدة",nWork:"الأعمال",nField:"ميداني",fH:"تصوير ميداني وعمل بالقطعة",fS:"خمسة عشر عاماً من تصوير الأخبار في الميدان، متاحة لقناتك أو وكالتك. السعر حسب المهمة.",fN:"التصوير الميداني: مهام خارج ماليزيا. المونتاج والتعاون: عن بُعد، لأي مكان بالعالم.",quote:"السعر حسب الطلب",ask:"اطلب عرض سعر",nDesign:"التصاميم",dH:"قوالب تصاميم",dS:"نماذج تصاميم لعلامات تجارية خيالية، معروضة كصور واقعية: منيو، شعارات وهوية بصرية، لافتات، دعوات وبوستات. اضغط على أي تصميم لتشوفه بالحجم الكامل.",d1:"منيو مطعم · بيت السماق",d2:"لافتة محل · Velt",d3:"هوية بصرية · Orvane Coffee",d4:"دعوة زفاف · ليلى وعمر",d5:"إعلان إنستغرام · مطعم برجر",d6:"شعار نادي رياضي · Kestra",dN:"كل العلامات التجارية هنا خيالية، والصور معمولة بأدوات ذكاء اصطناعي.",nAbout:"من أنا",nPrice:"الأسعار",nProc:"طريقة العمل",nCta:"ابدأ مشروعك",kick:"مونتير فيديو · مصور تلفزيوني سابق",h1a:"لقطاتك الخام عندي.",h1b:"والقصة عندك.",lead:"أعمل مونتاج فيديوهات يوتيوب والريلز والشورتس للقنوات وصنّاع المحتوى في أي مكان بالعالم. قصة واضحة، إيقاع مشدود، صوت نظيف، وترجمة نصية بالعربي أو الإنجليزي.",cta1:"أرسل لي لقطاتك",cta2:"شاهد أعمالي",from1:"الباقات تبدأ من",from2:"الدفع عبر PayPal",wH:"من أعمالي",wS:"ريلز إعلانية مع موشن جرافيك وعناوين وموسيقى ومؤثرات صوتية. الريلز المكتوب عليها «قالب» نماذج لعلامات خيالية. اضغط على الفيديو لتشغيل الصوت.",aH:"15 سنة خلف كاميرا الأخبار. والآن في مونتاج فيديوهاتك.",f1:"مصور تلفزيوني ومصور صحفي",f2:"حروب في غزة غطيتها ميدانياً",f3:"ترجمة ونصوص على الشاشة",f4:"عن بُعد، من ماليزيا لأي مكان",a1:"أنا حازم أبو حمدة. كبرت في غزة وعملت قرابة خمسة عشر عاماً مصوراً تلفزيونياً ومصوراً صحفياً، وغطيت أربع حروب ميدانياً.",a2:"علّمتني الأخبار ما الذي يُبقي المشاهد: قصة واضحة، صور صادقة، ولا ثانية ضائعة. وهكذا أعمل مونتاج فيديوهاتك. أعيش اليوم في ماليزيا وأعمل عن بُعد مع قنوات وصنّاع محتوى من كل مكان.",w1h:"عين المصوّر",w1p:"أعرف أي لقطة تحكي القصة، لأني قضيت سنوات وأنا أصوّرها.",w2h:"عربي وإنجليزي",w2p:"ترجمة وعناوين ونصوص على الشاشة باللغتين، مكتوبة صح.",w3h:"مناسب لكل منصة",w3p:"عمودي 9:16 للريلز والشورتس وتيك توك، وعريض 16:9 ليوتيوب.",pH:"باقات بسيطة. أسعار واضحة.",pS:"الأسعار بالدولار الأمريكي والدفع عبر PayPal. مش متأكد أي باقة تناسبك؟ ابعثلي لقطاتك وأنا بقلك.",tYt:"مونتاج يوتيوب",tRl:"ريلز وشورتس",x1:"تعديل إضافي",x2:"تصميم شعار",x3:"تصاميم إعلانات سوشيال ميديا",sH:"طريقة العمل",cH:"عندك لقطات؟ خلّينا نخليها تنحضر.",cS:"ابعثلي رابط اللقطات وكم سطر عن الفيديو اللي بدك إياه، وبرد عليك بالباقة المناسبة وموعد التسليم.",cBtn:"راسلني بالإيميل",cCopy:"انسخ الإيميل",copied:"تم النسخ",cPay:"الدفع عبر PayPal · إرسال الملفات عبر Google Drive أو WeTransfer",foot:"مونتاج فيديو · ريلز · شورتس · يوتيوب",lang:"English",snd:"صوت",mute:"كتم",pick:"اختر",pay:"ادفع عبر PayPal",pop:"الأكثر طلباً",days:"أيام",day:"يوم",rev:"تعديلات",rev1:"تعديل",prev:"السابق",next:"التالي",
+ar:{sBooks:"الكتب",sReel:"الشوريل",getBook:"احصل على الكتاب",bStore:"زور متجر كتبي",bS:"كتابة عن غزة، بالعربي والإنجليزي.",bH:"كتبي",edu:"العلاقات العامة والإعلام، جامعة الأقصى، غزة (2011–2013، أكملت سنتين)",dw:"أعمال وثائقية",xS:"من أخبار التلفزيون في غزة إلى إنتاج الفيديو في كوالالمبور.",xH:"الخبرة",nBooks:"الكتب",nExp:"الخبرة",brand:"حازم أبو حمدة",nWork:"الأعمال",nField:"التصوير",fH:"تصوير ميداني، مناسبات، وعمل بالقطعة",fS:"خمسة عشر عاماً من تصوير الأخبار في الميدان، متاحة لقناتك أو وكالتك. السعر حسب المهمة.",fN:"التصوير الميداني وتصوير المناسبات: مهام خارج ماليزيا وحسب الطلب. المونتاج والتعاون: عن بُعد، لأي مكان بالعالم.",quote:"السعر حسب الطلب",ask:"المهارات والأدوات",nDesign:"التصاميم",dH:"قوالب تصاميم",dS:"نماذج تصاميم لعلامات تجارية خيالية، معروضة كصور واقعية: منيو، شعارات وهوية بصرية، لافتات، دعوات وبوستات. اضغط على أي تصميم لتشوفه بالحجم الكامل.",d1:"منيو مطعم · بيت السماق",d2:"لافتة محل · Velt",d3:"هوية بصرية · Orvane Coffee",d4:"دعوة زفاف · ليلى وعمر",d5:"إعلان إنستغرام · مطعم برجر",d6:"شعار نادي رياضي · Kestra",dN:"كل العلامات التجارية هنا خيالية، والصور معمولة بأدوات ذكاء اصطناعي.",nAbout:"من أنا",nPrice:"الأسعار",nProc:"طريقة العمل",nCta:"اشتغل معي",kick:"مصور تلفزيوني · مونتير · صانع أفلام وثائقية",h1a:"حازم",h1b:"أبو حمدة",lead:"مصور تلفزيوني ومونتير وصانع أفلام وثائقية فلسطيني من غزة، عندي قرابة 15 سنة خبرة بتصوير الأخبار من الميدان. أعيش اليوم في كوالالمبور، وأعمل مونتاج لقنوات وصنّاع محتوى من كل العالم.",cta1:"أنا حازم أبو حمدة، مصور تلفزيوني ومونتير وصانع أفلام وثائقية من غزة. درست العلاقات العامة والإعلام في جامعة الأقصى، وعملت قرابة خمسة عشر عاماً في التصوير التلفزيوني، وغطيت أربع حروب ميدانياً.",cta2:"علّمتني الأخبار ما الذي يُبقي المشاهد: قصة واضحة، صور صادقة، ولا ثانية ضائعة. منذ 2021 أعيش في كوالالمبور، أصنع محتوى وثائقياً عن غزة، أكتب الكتب، وأعمل مونتاج لقنوات وصنّاع محتوى من كل مكان.",from1:"الباقات تبدأ من",from2:"الدفع عبر PayPal",wH:"من أعمالي",wS:"ريلز إعلانية مع موشن جرافيك وعناوين وموسيقى ومؤثرات صوتية. الريلز المكتوب عليها «قالب» نماذج لعلامات خيالية. اضغط على الفيديو لتشغيل الصوت.",aH:"15 سنة خلف كاميرا الأخبار. والآن في مونتاج فيديوهاتك.",f1:"مصور تلفزيوني ومصور صحفي",f2:"حروب في غزة غطيتها ميدانياً",f3:"كتب منشورة عن غزة",f4:"لغات: العربية، الإنجليزية، الماليزية، الإندونيسية",a1:"أنا حازم أبو حمدة. كبرت في غزة وعملت قرابة خمسة عشر عاماً مصوراً تلفزيونياً ومصوراً صحفياً، وغطيت أربع حروب ميدانياً.",a2:"علّمتني الأخبار ما الذي يُبقي المشاهد: قصة واضحة، صور صادقة، ولا ثانية ضائعة. وهكذا أعمل مونتاج فيديوهاتك. أعيش اليوم في ماليزيا وأعمل عن بُعد مع قنوات وصنّاع محتوى من كل مكان.",w1h:"عين المصوّر",w1p:"أعرف أي لقطة تحكي القصة، لأني قضيت سنوات وأنا أصوّرها.",w2h:"عربي وإنجليزي",w2p:"ترجمة وعناوين ونصوص على الشاشة باللغتين، مكتوبة صح.",w3h:"مناسب لكل منصة",w3p:"عمودي 9:16 للريلز والشورتس وتيك توك، وعريض 16:9 ليوتيوب.",pH:"باقات بسيطة. أسعار واضحة.",pS:"الأسعار بالدولار الأمريكي والدفع عبر PayPal. مش متأكد أي باقة تناسبك؟ ابعثلي لقطاتك وأنا بقلك.",tYt:"مونتاج يوتيوب",tRl:"ريلز وشورتس",x1:"تعديل إضافي",x2:"تصميم شعار",x3:"تصاميم إعلانات سوشيال ميديا",sH:"طريقة العمل",cH:"عندك لقطات؟ خلّينا نخليها تنحضر.",cS:"ابعثلي رابط اللقطات وكم سطر عن الفيديو اللي بدك إياه، وبرد عليك بالباقة المناسبة وموعد التسليم.",cBtn:"راسلني بالإيميل",cCopy:"انسخ الإيميل",copied:"التعليم",cPay:"الدفع عبر PayPal · إرسال الملفات عبر Google Drive أو WeTransfer",foot:"تصوير تلفزيوني · مونتاج · وثائقي · تصميم",lang:"English",snd:"صوت",mute:"كتم",pick:"اختر",pay:"ادفع عبر PayPal",pop:"الأكثر طلباً",days:"أيام",day:"يوم",rev:"تعديلات",rev1:"تعديل",prev:"السابق",next:"التالي",
  marq:["فيديوهات يوتيوب","ريلز","شورتس","تيك توك","ترجمة عربية","ترجمة إنجليزية","تلوين","هندسة صوت","موشن جرافيك"]}
 };
 const WORK=[
@@ -364,9 +410,26 @@ const PLANS={
   {n:{en:"Premium",ar:"مميزة"},p:50,w:{en:"7 reels",ar:"7 ريلز"},f:{en:["Strong hooks","Animated captions","Delivery in 4 days"],ar:["بدايات جاذبة (Hooks)","ترجمة متحركة","التسليم خلال 4 أيام"]}}
  ]
 };
+const EXP=[
+ {y:"2021 – now",en:["Freelance video producer and editor","Kuala Lumpur, Malaysia",["Shoot, edit and publish video for YouTube, TikTok and Instagram","Produce documentary content on Gaza's history, cities and refugee camps","Build AI-assisted video workflows"]],ar:["منتج ومونتير فيديو مستقل","كوالالمبور، ماليزيا",["تصوير ومونتاج ونشر فيديوهات ليوتيوب وتيك توك وإنستغرام","إنتاج محتوى وثائقي عن تاريخ غزة ومدنها ومخيماتها","بناء طرق عمل فيديو بمساعدة الذكاء الاصطناعي"]]},
+ {y:"2015 – 2020",en:["TV cameraman, video editor and reporter","Lans Media Production, Gaza",["Filmed and edited news packages for local and international channels and agencies","Covered wars, breaking news and humanitarian crises on the ground","Wrote and reported news stories alongside camera work"]],ar:["مصور تلفزيوني ومونتير ومراسل","لانس ميديا للإنتاج، غزة",["تصوير ومونتاج تقارير إخبارية لقنوات ووكالات محلية ودولية","تغطية الحروب والأخبار العاجلة والأزمات الإنسانية من الميدان","كتابة وتقديم تقارير إخبارية إلى جانب التصوير"]]},
+ {y:"2012 – 2015",en:["TV cameraman and media producer","Palestine Media Production Company, Gaza",["Filmed news, features and interviews for local and international channels and agencies","Worked in the field with international press teams, including during the 2012 and 2014 wars"]],ar:["مصور تلفزيوني ومنتج إعلامي","شركة فلسطين للإنتاج الإعلامي، غزة",["تصوير أخبار وتقارير ومقابلات لقنوات ووكالات محلية ودولية","العمل الميداني مع فرق صحفية دولية، منها خلال حربي 2012 و2014"]]},
+ {y:"2010 – 2018",en:["Media and public relations officer","Gaza",["Coordinated with international press, diplomats and NGOs","Wrote press releases and statements"]],ar:["مسؤول إعلام وعلاقات عامة","غزة",["التنسيق مع الصحافة الدولية والدبلوماسيين والمنظمات","كتابة البيانات والتصريحات الصحفية"]]}
+];
+const SKILLS={en:["TV / ENG camera","Field and conflict filming","Interviews and B-roll","Photojournalism","Adobe Premiere Pro","Final Cut Pro","DaVinci Resolve","Adobe Photoshop","AI video tools","Gimbals and wireless audio","Field lighting","Research and scripting"],ar:["كاميرا تلفزيونية ENG","تصوير ميداني وتغطية حروب","مقابلات ولقطات مساندة","تصوير صحفي","Adobe Premiere Pro","Final Cut Pro","DaVinci Resolve","Adobe Photoshop","أدوات فيديو بالذكاء الاصطناعي","جيمبال وصوت لاسلكي","إضاءة ميدانية","بحث وكتابة سيناريو"]};
+const DOCS=[{en:["Gaza's governorates and refugee camps","Arabic documentary video series: filming, research and editing"],ar:["محافظات غزة ومخيماتها","سلسلة فيديو وثائقية بالعربي: تصوير وبحث ومونتاج"]},{en:["Gaza: Between the Present and the Past","Bilingual Arabic and English history book, the research base for documentary projects"],ar:["غزة بين الحاضر والماضي","كتاب تاريخي بالعربي والإنجليزي، وأساس بحثي لمشاريع وثائقية"]}];
+const BOOKS=[{img:"book-memoir.jpg",url:"https://payhip.com/b/N9Ht3",en:["I Watch My City Erased from Afar","The testimony of a photojournalist from Gaza in exile. A memoir."],ar:["أرى مدينتي تُمحى من بعيد","شهادة مصور صحفي من غزة في المنفى. سيرة ذاتية."]},{img:"book-moataz.jpg",url:"https://payhip.com/hazemabuhamda",en:["Moataz and a Kite Made of Paper","A novel of a child from Gaza, in Arabic and English."],ar:["معتز وطائرة من ورق","رواية عن طفل من غزة، بالعربي والإنجليزي."]}];
+function renderExp(){
+ $("#tl").innerHTML=EXP.map(x=>`<li class="rv"><span class="yr">${esc(x.y)}</span><h3>${esc(x[L][0])}</h3><div class="org">${esc(x[L][1])}</div><ul>${x[L][2].map(s=>`<li>${esc(s)}</li>`).join("")}</ul></li>`).join("");
+ $("#chips").innerHTML=SKILLS[L].map(s=>`<span>${esc(s)}</span>`).join("");
+ $("#docs").innerHTML=DOCS.map(d=>`<li><b>${esc(d[L][0])}</b><span>${esc(d[L][1])}</span></li>`).join("");
+ $("#booklist").innerHTML=BOOKS.map(b=>`<div class="book rv"><img src="${b.img}" alt="${esc(b[L][0])}" loading="lazy"><div><h3>${esc(b[L][0])}</h3><p>${esc(b[L][1])}</p><a class="btn sm" href="${b.url}" target="_blank" rel="noopener">${esc(T[L].getBook)}</a></div></div>`).join("");
+ $$("#tl .rv, #booklist .rv").forEach(e=>rio.observe(e));
+}
 const FIELD=[
  {en:["Field filming","News-style shooting on location: reports, interviews and B-roll, filmed the way TV crews need it.",["Reports and stories","Interviews","B-roll and cutaways"]],ar:["تصوير ميداني","تصوير بأسلوب الأخبار في الموقع: تقارير، مقابلات، ولقطات مساندة، بالطريقة اللي بتحتاجها طواقم التلفزيون.",["تقارير وقصص","مقابلات","لقطات مساندة (B-roll)"]]},
  {en:["Per-assignment shooting and video","One shoot, one video or one package. You pay for the job, with no contract.",["Single shoots","Edited video per job","Raw footage delivery"]],ar:["تصوير وفيديو بالقطعة","تصوير واحد، فيديو واحد، أو باقة. بتدفع على الشغلة بدون عقد.",["تصوير لمرة واحدة","فيديو مُمنتج لكل مهمة","تسليم اللقطات الخام"]]},
+ {en:["Event filming and photography","Weddings, parties, celebrations and other occasions, filmed and photographed, with an edited film and photos.",["Weddings and parties","Conferences and events","Edited highlight film and photos"]],ar:["تصوير حفلات ومناسبات","أعراس وحفلات واحتفالات ومناسبات، تصوير فيديو وفوتوغراف، مع فيلم مُمنتج وصور.",["أعراس وحفلات","مؤتمرات وفعاليات","فيلم ملخص مُمنتج وصور"]]},
  {en:["Collaboration with channels and agencies","Ongoing editing and production support for your team, remote.",["Regular editing","Shorts from long videos","Arabic and English versions"]],ar:["تعاون مع القنوات والوكالات","دعم مستمر بالمونتاج والإنتاج لفريقك، عن بُعد.",["مونتاج بشكل منتظم","شورتس من الفيديوهات الطويلة","نسخ بالعربي والإنجليزي"]]}
 ];
 function renderField(){
@@ -400,8 +463,8 @@ function apply(){
  const d=document.documentElement;d.lang=L;d.dir=L=="ar"?"rtl":"ltr";
  $$("[data-k]").forEach(e=>{const v=T[L][e.dataset.k];if(typeof v=="string")e.textContent=v});
  $("#lang").textContent=T[L].lang;$("#prev").ariaLabel=T[L].prev;$("#next").ariaLabel=T[L].next;
- document.title=L=="ar"?"حازم أبو حمدة | مونتاج فيديو":"Hazem Abu Hamda | Video editing";
- renderWork();renderPlans();renderField();renderSteps();renderMarq();
+ document.title=L=="ar"?"حازم أبو حمدة | مصور تلفزيوني ومونتير وصانع أفلام":"Hazem Abu Hamda | TV cameraman, video editor, filmmaker";
+ renderWork();renderExp();renderPlans();renderField();renderSteps();renderMarq();
 }
 
 /* reveal */
