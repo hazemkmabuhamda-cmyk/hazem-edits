@@ -101,6 +101,13 @@ h2 em{font-style:normal;color:var(--red)}
 .wipe.in{clip-path:inset(0 0 0 0)}
 
 /* selected frame */
+.cgrid{display:grid;grid-template-columns:1.25fr 1fr;grid-template-rows:1fr 1fr;gap:10px;aspect-ratio:16/11}
+.cg{margin:0;position:relative;overflow:hidden;border-radius:6px;background:#000;cursor:zoom-in}
+.cg:first-child{grid-row:span 2}
+.cg img{width:100%;height:100%;object-fit:cover;transition:transform 1s cubic-bezier(.2,.8,.2,1)}
+.cg:hover img{transform:scale(1.05)}
+.cg figcaption{position:absolute;inset:auto 0 0;padding:20px 10px 8px;background:linear-gradient(transparent,rgba(0,0,0,.8));font-size:11px;color:#fff}
+@media(max-width:760px){.cgrid{aspect-ratio:auto;grid-template-rows:auto}.cg{aspect-ratio:4/3}.cg:first-child{grid-column:span 2;grid-row:auto}}
 .sel{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:end}
 .sel .frame{position:relative;aspect-ratio:16/10;overflow:hidden;background:#000;border-radius:4px}
 .sel .frame img{width:100%;height:100%;object-fit:cover;transform:scale(1.15);transition:transform 2s cubic-bezier(.2,.8,.2,1)}
@@ -403,11 +410,11 @@ footer .end{font-weight:900}
  <div class="wrap">
   <p class="lab mono"><b>06</b> <span data-k="selLab">Selected frame</span></p>
   <div class="sel">
-   <div class="frame wipe" id="self"><img src="tph-store.jpg" alt=""><span class="tc mono"><b></b>A001_C014 · 23.976</span><span class="corner c1"></span><span class="corner c2"></span></div>
+   <div class="cgrid" id="cgrid"><figure class="cg"><img src="tph-brand.jpg" alt="" loading="lazy"><figcaption class="mono" data-k="cg0">Full identity</figcaption></figure><figure class="cg"><img src="tph-menu.jpg" alt="" loading="lazy"><figcaption class="mono" data-k="cg1">Menu</figcaption></figure><figure class="cg"><img src="tph-store.jpg" alt="" loading="lazy"><figcaption class="mono" data-k="cg2">Shop sign</figcaption></figure><figure class="cg"><img src="tph-social.jpg" alt="" loading="lazy"><figcaption class="mono" data-k="cg3">Social posts</figcaption></figure></div>
    <div class="rv">
     <h3 data-k="selT">The Palestinian House</h3>
     <dl class="cred mono"><dt data-k="cType">Type</dt><dd data-k="selType">Full identity · menu · sign · promo reel</dd><dt data-k="cClient">Client</dt><dd data-k="selClient">Concept brand</dd><dt data-k="cYear">Year</dt><dd>2026</dd></dl>
-    <a class="btn line" href="#design" data-k="selBtn">See the design work</a>
+    <a class="btn red" href="#contact" data-k="selBtn">Get a design like this</a>
    </div>
   </div>
  </div>
@@ -495,7 +502,7 @@ footer .end{font-weight:900}
 {
 const T={
 en:{logo:"HAZEM ABU HAMDA",nCta:"Work with me",menu:"Menu",close:"Close",remote:"Remote · Working worldwide",n1:"Hazem",n2:"Abu Hamda",lead:"TV cameraman, video editor and documentary filmmaker from Gaza. Nearly 15 years of filming news on the ground. Now in Kuala Lumpur, editing for channels and creators worldwide.",cta1:"Work with me",cta2:"Watch showreel",dev:"Scroll to develop",lang:"العربية",
-selLab:"Selected frame",selT:"The Palestinian House",cType:"Type",cClient:"Client",cYear:"Year",selType:"Full identity · menu · sign · promo reel",selClient:"Concept brand",selBtn:"See the design work",
+selLab:"Selected frame",selT:"The Palestinian House",cType:"Type",cClient:"Client",cYear:"Year",selType:"Full identity · menu · sign · promo reel",selClient:"Concept brand",selBtn:"Get a design like this",cg0:"Full identity",cg1:"Menu",cg2:"Shop sign",cg3:"Social posts",
 aLab:"The story",aBig:'A cameraman from Gaza who spent fifteen years filming the news. <span>Now I cut your footage with the same eye for story.</span>',s1:"behind a TV news camera",s2:"wars in Gaza covered on the ground",s3:"books published about Gaza",s4:"languages: Arabic, English, Malay, Indonesian",
 a1:"I grew up in Gaza and studied public relations and media at Al-Aqsa University. I spent nearly fifteen years filming for TV as a cameraman and photojournalist, for local and international channels and agencies, including four wars covered on the ground.",
 a2:"News taught me what keeps people watching: a clear story, honest pictures and no wasted seconds. Since 2021 I've been based in Kuala Lumpur, where I make documentary content about Gaza, write books, and edit for channels and creators anywhere.",
@@ -512,7 +519,7 @@ qLab:"FAQ",qH:'Questions, <em>answered</em>',
 cLab:"Contact",cH:"Let's make it watchable",cS:"Send me a link to your clips and a few lines about the video you want. I'll reply with the package that fits and when you'll get it.",cBtn:"Start a project",cCopy:"Copy email",copied:"Copied",sReel:"Showreel",sBooks:"Books",end:"End of reel",
 mq:["Let's make something worth watching","Start a project","Remote · Worldwide"]},
 ar:{logo:"حازم أبو حمدة",nCta:"اشتغل معي",menu:"القائمة",close:"إغلاق",remote:"عن بُعد · لأي مكان بالعالم",n1:"حازم",n2:"أبو حمدة",lead:"مصور تلفزيوني ومونتير وصانع أفلام وثائقية من غزة. قرابة 15 سنة بتصوير الأخبار من الميدان. اليوم بكوالالمبور، بعمل مونتاج لقنوات وصنّاع محتوى من كل العالم.",cta1:"اشتغل معي",cta2:"شاهد الشوريل",dev:"انزل لتكتمل الصورة",lang:"English",
-selLab:"لقطة مختارة",selT:"البيت الفلسطيني",cType:"النوع",cClient:"العميل",cYear:"السنة",selType:"هوية كاملة · منيو · لافتة · ريل إعلاني",selClient:"علامة تجريبية",selBtn:"شوف التصاميم",
+selLab:"لقطة مختارة",selT:"البيت الفلسطيني",cType:"النوع",cClient:"العميل",cYear:"السنة",selType:"هوية كاملة · منيو · لافتة · ريل إعلاني",selClient:"علامة تجريبية",selBtn:"بدي تصميم زي هيك",cg0:"الهوية الكاملة",cg1:"المنيو",cg2:"اللافتة",cg3:"بوستات سوشيال",
 aLab:"القصة",aBig:'مصور من غزة قضى خمسة عشر عاماً يصوّر الأخبار. <span>واليوم بعمل مونتاج لقطاتك بنفس العين اللي بتشوف القصة.</span>',s1:"سنة خلف كاميرا الأخبار",s2:"حروب في غزة غطيتها ميدانياً",s3:"كتب منشورة عن غزة",s4:"لغات: العربية، الإنجليزية، الماليزية، الإندونيسية",
 a1:"كبرت في غزة ودرست العلاقات العامة والإعلام في جامعة الأقصى. اشتغلت قرابة خمسة عشر عاماً مصوراً تلفزيونياً ومصوراً صحفياً لقنوات ووكالات محلية ودولية، وغطيت أربع حروب ميدانياً.",
 a2:"علّمتني الأخبار شو اللي بخلّي الناس تكمّل المشاهدة: قصة واضحة، صور صادقة، ولا ثانية ضايعة. من 2021 وأنا بكوالالمبور، بصنع محتوى وثائقي عن غزة، بكتب كتب، وبعمل مونتاج لقنوات وصنّاع محتوى من كل مكان.",
@@ -563,7 +570,7 @@ const FIELD=[
 ];
 const TRACKS=[["V2",[[8,22,"#ffd23f","Titles"],[48,20,"#ffd23f","Captions"],[78,18,"#ffd23f","CTA"]]],["V1",[[0,16,"#ff3b2a","Hook"],[16,30,"#efe9df","Story"],[46,22,"#c9a45c","B-roll"],[68,32,"#efe9df","Talking head"]]],["A1",[[0,100,"wave",""]]],["A2",[[0,100,"#3d6b57","Music · licensed"]]]];
 const STEPS=[{d:{en:"Day 0",ar:"اليوم 0"},en:["Send your footage","Share a Google Drive or WeTransfer link and tell me what the video is for."],ar:["ابعث لقطاتك","ابعث رابط Google Drive أو WeTransfer وقلّي الفيديو لشو."]},{d:{en:"Day 1–3",ar:"اليوم 1–3"},en:["I edit","Story, pacing, captions, colour, music and sound, cut for your platform."],ar:["أنا بعمل المونتاج","القصة والإيقاع والترجمة والألوان والموسيقى والصوت، حسب منصتك."]},{d:{en:"Review",ar:"مراجعة"},en:["You review","Watch the cut and ask for changes. Revisions depend on the package."],ar:["أنت بتراجع","بتشوف المونتاج وبتطلب تعديلات، حسب الباقة."]},{d:{en:"Delivery",ar:"التسليم"},en:["Pay and publish","Pay by PayPal and get the final file, ready to post."],ar:["ادفع وانشر","الدفع عبر PayPal وبتستلم الملف النهائي جاهز للنشر."]}];
-const GAL=[["tph-menu","g1",{en:"Case study · The Palestinian House · Menu",ar:"دراسة حالة · البيت الفلسطيني · المنيو"}],["tph-brand","g2",{en:"Case study · The Palestinian House · Full identity",ar:"دراسة حالة · البيت الفلسطيني · الهوية الكاملة"}],["tph-store","g6",{en:"Case study · The Palestinian House · Shop sign",ar:"دراسة حالة · البيت الفلسطيني · اللافتة"}],["tph-social","g3",{en:"Case study · The Palestinian House · Social posts",ar:"دراسة حالة · البيت الفلسطيني · بوستات سوشيال"}],["mock-phone","g4",{en:"Instagram ad · burger restaurant",ar:"إعلان إنستغرام · مطعم برجر"}],["mock-invite","g5",{en:"Wedding invitation · Layla & Omar",ar:"دعوة زفاف · ليلى وعمر"}],["mock-banner","g6",{en:"Store banner · Velt sneakers",ar:"لافتة محل · فيلت"}]];
+const GAL=[["mock-phone","g3",{en:"Instagram ad · burger restaurant",ar:"إعلان إنستغرام · مطعم برجر"}],["mock-invite","g4",{en:"Wedding invitation · Layla & Omar",ar:"دعوة زفاف · ليلى وعمر"}],["mock-coffee","g5",{en:"Brand identity · Orvane Coffee",ar:"هوية بصرية · أورفان كوفي"}],["mock-banner","g6",{en:"Store banner · Velt sneakers",ar:"لافتة محل · فيلت"}]];
 const EXP=[
  {y:"2021 — NOW",en:["Freelance video producer and editor","Kuala Lumpur, Malaysia",["Shoot, edit and publish video for YouTube, TikTok and Instagram","Produce documentary content on Gaza's history, cities and refugee camps","Build AI-assisted video workflows"]],ar:["منتج ومونتير فيديو مستقل","كوالالمبور، ماليزيا",["تصوير ومونتاج ونشر فيديوهات ليوتيوب وتيك توك وإنستغرام","إنتاج محتوى وثائقي عن تاريخ غزة ومدنها ومخيماتها","بناء طرق عمل فيديو بمساعدة الذكاء الاصطناعي"]]},
  {y:"2015 — 2020",en:["TV cameraman, video editor and reporter","Lans Media Production, Gaza",["Filmed and edited news packages for local and international channels and agencies","Covered wars, breaking news and humanitarian crises on the ground","Wrote and reported news stories alongside camera work"]],ar:["مصور تلفزيوني ومونتير ومراسل","لانس ميديا للإنتاج، غزة",["تصوير ومونتاج تقارير إخبارية لقنوات ووكالات محلية ودولية","تغطية الحروب والأخبار العاجلة والأزمات الإنسانية من الميدان","كتابة وتقديم تقارير إخبارية إلى جانب التصوير"]]},
@@ -636,6 +643,7 @@ const step=dir=>{const r=$("#phones"),c=r.querySelector(".ph");r.scrollBy({left:
 $("#prev").onclick=()=>step(-1);$("#next").onclick=()=>step(1);
 $("#phones").onkeydown=e=>{if(e.key=="ArrowRight")step(L=="ar"?-1:1);if(e.key=="ArrowLeft")step(L=="ar"?1:-1)};
 $("#grin").oninput=e=>$("#gr").style.setProperty("--p",e.target.value+"%");
+$("#cgrid").onclick=e=>{const f=e.target.closest(".cg");if(!f)return;$("#lbi").src=f.querySelector("img").src;$("#lb").hidden=false;$("#lbx").focus()};
 $("#gal").onclick=e=>{const f=e.target.closest(".g");if(!f)return;$("#lbi").src=f.querySelector("img").src;$("#lb").hidden=false;$("#lbx").focus()};
 const closeLb=()=>{$("#lb").hidden=true};$("#lbx").onclick=closeLb;$("#lb").onclick=e=>{if(e.target.id=="lb")closeLb()};
 $("#copy").onclick=()=>{const b=$("#copy");navigator.clipboard.writeText("hazemkmabuhamda@gmail.com").then(()=>{b.textContent=T[L].copied;setTimeout(()=>b.textContent=T[L].cCopy,1800)}).catch(()=>{b.textContent="hazemkmabuhamda@gmail.com"})};
