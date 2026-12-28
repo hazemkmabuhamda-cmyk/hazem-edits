@@ -1,0 +1,30 @@
+[
+  {
+    "title": {
+      "en": "Instagram ad · burger restaurant",
+      "ar": "إعلان إنستغرام · مطعم برجر"
+    },
+    "image": "media/mock-phone.jpg"
+  },
+  {
+    "title": {
+      "en": "Wedding invitation · Layla & Omar",
+      "ar": "دعوة زفاف · ليلى وعمر"
+    },
+    "image": "media/mock-invite.jpg"
+  },
+  {
+    "title": {
+      "en": "Brand identity · Orvane Coffee",
+      "ar": "هوية بصرية · أورفان كوفي"
+    },
+    "image": "media/mock-coffee.jpg"
+  },
+  {
+    "title": {
+      "en": "Store banner · Velt sneakers",
+      "ar": "لافتة محل · فيلت"
+    },
+    "image": "media/mock-banner.jpg"
+  }
+]

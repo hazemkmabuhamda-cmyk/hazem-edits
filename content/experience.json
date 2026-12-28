@@ -1,0 +1,202 @@
+{
+  "stats": [
+    {
+      "number": "15",
+      "suffix": "y",
+      "label": {
+        "ar": "سنة خلف كاميرا الأخبار",
+        "en": "behind a TV news camera"
+      }
+    },
+    {
+      "number": "4",
+      "suffix": "",
+      "label": {
+        "ar": "حروب في غزة غطيتها ميدانياً",
+        "en": "wars in Gaza covered on the ground"
+      }
+    },
+    {
+      "number": "2",
+      "suffix": "",
+      "label": {
+        "ar": "كتب منشورة عن غزة",
+        "en": "books published about Gaza"
+      }
+    },
+    {
+      "number": "4",
+      "suffix": "",
+      "label": {
+        "ar": "لغات: العربية، الإنجليزية، الماليزية، الإندونيسية",
+        "en": "languages: Arabic, English, Malay, Indonesian"
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "years": "2021 — NOW",
+      "title": {
+        "ar": "منتج ومونتير فيديو مستقل",
+        "en": "Freelance video producer and editor"
+      },
+      "place": {
+        "ar": "كوالالمبور، ماليزيا",
+        "en": "Kuala Lumpur, Malaysia"
+      },
+      "points": [
+        {
+          "ar": "تصوير ومونتاج ونشر فيديوهات ليوتيوب وتيك توك وإنستغرام",
+          "en": "Shoot, edit and publish video for YouTube, TikTok and Instagram"
+        },
+        {
+          "ar": "إنتاج محتوى وثائقي عن تاريخ غزة ومدنها ومخيماتها",
+          "en": "Produce documentary content on Gaza's history, cities and refugee camps"
+        },
+        {
+          "ar": "بناء طرق عمل فيديو بمساعدة الذكاء الاصطناعي",
+          "en": "Build AI-assisted video workflows"
+        }
+      ]
+    },
+    {
+      "years": "2015 — 2020",
+      "title": {
+        "ar": "مصور تلفزيوني ومونتير ومراسل",
+        "en": "TV cameraman, video editor and reporter"
+      },
+      "place": {
+        "ar": "لانس ميديا للإنتاج، غزة",
+        "en": "Lans Media Production, Gaza"
+      },
+      "points": [
+        {
+          "ar": "تصوير ومونتاج تقارير إخبارية لقنوات ووكالات محلية ودولية",
+          "en": "Filmed and edited news packages for local and international channels and agencies"
+        },
+        {
+          "ar": "تغطية الحروب والأخبار العاجلة والأزمات الإنسانية من الميدان",
+          "en": "Covered wars, breaking news and humanitarian crises on the ground"
+        },
+        {
+          "ar": "كتابة وتقديم تقارير إخبارية إلى جانب التصوير",
+          "en": "Wrote and reported news stories alongside camera work"
+        }
+      ]
+    },
+    {
+      "years": "2012 — 2015",
+      "title": {
+        "ar": "مصور تلفزيوني ومنتج إعلامي",
+        "en": "TV cameraman and media producer"
+      },
+      "place": {
+        "ar": "شركة فلسطين للإنتاج الإعلامي، غزة",
+        "en": "Palestine Media Production Company, Gaza"
+      },
+      "points": [
+        {
+          "ar": "تصوير أخبار وتقارير ومقابلات لقنوات ووكالات محلية ودولية",
+          "en": "Filmed news, features and interviews for local and international channels and agencies"
+        },
+        {
+          "ar": "العمل الميداني مع فرق صحفية دولية، منها خلال حربي 2012 و2014",
+          "en": "Worked in the field with international press teams, including during the 2012 and 2014 wars"
+        }
+      ]
+    },
+    {
+      "years": "2010 — 2018",
+      "title": {
+        "ar": "مسؤول إعلام وعلاقات عامة",
+        "en": "Media and public relations officer"
+      },
+      "place": {
+        "ar": "غزة",
+        "en": "Gaza"
+      },
+      "points": [
+        {
+          "ar": "التنسيق مع الصحافة الدولية والدبلوماسيين والمنظمات",
+          "en": "Coordinated with international press, diplomats and NGOs"
+        },
+        {
+          "ar": "كتابة البيانات والتصريحات الصحفية",
+          "en": "Wrote press releases and statements"
+        }
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "ar": "كاميرا تلفزيونية ENG",
+      "en": "TV / ENG camera"
+    },
+    {
+      "ar": "تصوير ميداني وتغطية حروب",
+      "en": "Field and conflict filming"
+    },
+    {
+      "ar": "مقابلات ولقطات مساندة",
+      "en": "Interviews and B-roll"
+    },
+    {
+      "ar": "تصوير صحفي",
+      "en": "Photojournalism"
+    },
+    {
+      "ar": "Adobe Premiere Pro",
+      "en": "Adobe Premiere Pro"
+    },
+    {
+      "ar": "Final Cut Pro",
+      "en": "Final Cut Pro"
+    },
+    {
+      "ar": "DaVinci Resolve",
+      "en": "DaVinci Resolve"
+    },
+    {
+      "ar": "Adobe Photoshop",
+      "en": "Adobe Photoshop"
+    },
+    {
+      "ar": "أدوات فيديو بالذكاء الاصطناعي",
+      "en": "AI video tools"
+    },
+    {
+      "ar": "جيمبال وصوت لاسلكي",
+      "en": "Gimbals and wireless audio"
+    },
+    {
+      "ar": "إضاءة ميدانية",
+      "en": "Field lighting"
+    },
+    {
+      "ar": "بحث وكتابة سيناريو",
+      "en": "Research and scripting"
+    }
+  ],
+  "documentaries": [
+    {
+      "title": {
+        "ar": "محافظات غزة ومخيماتها",
+        "en": "Gaza's governorates and refugee camps"
+      },
+      "text": {
+        "ar": "سلسلة فيديو وثائقية بالعربي: تصوير وبحث ومونتاج",
+        "en": "Arabic documentary video series: filming, research and editing"
+      }
+    },
+    {
+      "title": {
+        "ar": "غزة بين الحاضر والماضي",
+        "en": "Gaza: Between the Present and the Past"
+      },
+      "text": {
+        "ar": "كتاب تاريخي بالعربي والإنجليزي، أساس بحثي لمشاريع وثائقية",
+        "en": "Bilingual Arabic and English history book, the research base for documentary projects"
+      }
+    }
+  ]
+}

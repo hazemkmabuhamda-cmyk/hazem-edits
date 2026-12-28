@@ -1,0 +1,916 @@
+# إعدادات لوحة التحكم (Pages CMS). كل قسم هون بيعدّل ملف واحد بمجلد content.
+media:
+  - name: images
+    label: الصور
+    input: media
+    output: media
+    categories:
+      - image
+    rename: safe
+    maxsize: 3MB
+  - name: videos
+    label: الفيديوهات
+    input: media
+    output: media
+    extensions:
+      - mp4
+    rename: safe
+    maxsize: 20MB
+components:
+  bi:
+    type: object
+    fields:
+      - name: ar
+        label: عربي
+        type: string
+      - name: en
+        label: English
+        type: string
+  biText:
+    type: object
+    fields:
+      - name: ar
+        label: عربي
+        type: text
+      - name: en
+        label: English
+        type: text
+settings:
+  content:
+    merge: true
+content:
+  - name: pricing
+    label: الأسعار والباقات
+    type: file
+    path: content/pricing.json
+    operations: false
+    fields:
+      - name: youtube
+        label: باقات يوتيوب
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{fields.name.ar} · ${fields.price}'
+        fields:
+          - name: name
+            label: اسم الباقة
+            component: bi
+          - name: price
+            label: السعر بالدولار
+            type: number
+            required: true
+            options:
+              min: 1
+            description: زر PayPal بياخد نفس الرقم لحاله
+          - name: popular
+            label: الأكثر طلباً
+            type: boolean
+          - name: summary
+            label: شو بتشمل
+            component: bi
+          - name: features
+            label: المميزات
+            type: object
+            list:
+              collapsible:
+                collapsed: true
+                summary: '{fields.ar}'
+            fields:
+              - name: ar
+                label: عربي
+                type: string
+              - name: en
+                label: English
+                type: string
+      - name: reels
+        label: باقات الريلز
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{fields.name.ar} · ${fields.price}'
+        fields:
+          - name: name
+            label: اسم الباقة
+            component: bi
+          - name: price
+            label: السعر بالدولار
+            type: number
+            required: true
+            options:
+              min: 1
+            description: زر PayPal بياخد نفس الرقم لحاله
+          - name: popular
+            label: الأكثر طلباً
+            type: boolean
+          - name: summary
+            label: شو بتشمل
+            component: bi
+          - name: features
+            label: المميزات
+            type: object
+            list:
+              collapsible:
+                collapsed: true
+                summary: '{fields.ar}'
+            fields:
+              - name: ar
+                label: عربي
+                type: string
+              - name: en
+                label: English
+                type: string
+      - name: extras
+        label: الإضافات
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{fields.price} {fields.label.ar}'
+        fields:
+          - name: price
+            label: السعر (مثل +$5)
+            type: string
+          - name: label
+            label: الوصف
+            component: bi
+  - name: services
+    label: الخدمات
+    type: file
+    path: content/services.json
+    operations: false
+    list:
+      collapsible:
+        collapsed: true
+        summary: '{fields.title.ar}'
+    fields:
+      - name: title
+        label: الخدمة
+        component: bi
+      - name: text
+        label: الشرح
+        component: biText
+      - name: tags
+        label: الكلمات الصغيرة
+        type: string
+      - name: hasPrice
+        label: إلها سعر بقسم الأسعار
+        type: boolean
+        description: 'إذا مطفي بيظهر: السعر حسب الطلب'
+  - name: works
+    label: الريلز والأعمال
+    type: file
+    path: content/works.json
+    operations: false
+    list:
+      collapsible:
+        collapsed: true
+        summary: '{fields.title.ar}'
+    fields:
+      - name: title
+        label: العنوان
+        component: bi
+      - name: subtitle
+        label: السطر الثاني
+        component: bi
+      - name: badge
+        label: الشارة
+        component: bi
+        description: 'مثل: قالب. اتركها فاضية ليظهر رقم'
+      - name: video
+        label: الفيديو (mp4)
+        type: file
+        required: true
+        options:
+          media: videos
+      - name: cover
+        label: صورة الغلاف
+        type: image
+        options:
+          media: images
+        required: true
+  - name: designs
+    label: التصاميم
+    type: file
+    path: content/designs.json
+    operations: false
+    list:
+      collapsible:
+        collapsed: true
+        summary: '{fields.title.ar}'
+    fields:
+      - name: title
+        label: الوصف
+        component: bi
+      - name: image
+        label: الصورة
+        type: image
+        options:
+          media: images
+        required: true
+  - name: selected
+    label: المشروع المختار
+    type: file
+    path: content/selected.json
+    operations: false
+    fields:
+      - name: title
+        label: اسم المشروع
+        component: bi
+      - name: type
+        label: النوع
+        component: bi
+      - name: client
+        label: العميل
+        component: bi
+      - name: year
+        label: السنة
+        type: string
+      - name: images
+        label: الصور (4)
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{fields.caption.ar}'
+          max: 4
+        fields:
+          - name: image
+            label: الصورة
+            type: image
+            options:
+              media: images
+            required: true
+          - name: caption
+            label: الوصف
+            component: bi
+  - name: photos
+    label: صوري بشريط البداية
+    type: file
+    path: content/photos.json
+    operations: false
+    list:
+      collapsible:
+        collapsed: true
+        summary: '{fields.caption}'
+    fields:
+      - name: image
+        label: الصورة
+        type: image
+        options:
+          media: images
+        required: true
+      - name: caption
+        label: الوصف (بالإنجليزي)
+        type: string
+  - name: books
+    label: الكتب
+    type: file
+    path: content/books.json
+    operations: false
+    list:
+      collapsible:
+        collapsed: true
+        summary: '{fields.title.ar}'
+    fields:
+      - name: title
+        label: اسم الكتاب
+        component: bi
+      - name: text
+        label: الوصف
+        component: biText
+      - name: cover
+        label: الغلاف
+        type: image
+        options:
+          media: images
+        required: true
+      - name: url
+        label: رابط الشراء
+        type: string
+        pattern:
+          regex: ^https://\S+$
+          message: لازم يبدأ بـ https://
+        required: true
+  - name: field
+    label: التصوير الميداني
+    type: file
+    path: content/field.json
+    operations: false
+    list:
+      collapsible:
+        collapsed: true
+        summary: '{fields.title.ar}'
+    fields:
+      - name: title
+        label: العنوان
+        component: bi
+      - name: text
+        label: الشرح
+        component: biText
+  - name: steps
+    label: خطوات العمل
+    type: file
+    path: content/steps.json
+    operations: false
+    list:
+      collapsible:
+        collapsed: true
+        summary: '{fields.title.ar}'
+    fields:
+      - name: day
+        label: الموعد
+        component: bi
+      - name: title
+        label: الخطوة
+        component: bi
+      - name: text
+        label: الشرح
+        component: biText
+  - name: experience
+    label: الخبرة والأرقام
+    type: file
+    path: content/experience.json
+    operations: false
+    fields:
+      - name: stats
+        label: الأرقام
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{fields.number} {fields.label.ar}'
+        fields:
+          - name: number
+            label: الرقم
+            type: string
+          - name: suffix
+            label: حرف بعد الرقم
+            type: string
+          - name: label
+            label: الوصف
+            component: bi
+      - name: jobs
+        label: الوظائف
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{fields.years} {fields.title.ar}'
+        fields:
+          - name: years
+            label: السنوات
+            type: string
+          - name: title
+            label: المسمى
+            component: bi
+          - name: place
+            label: المكان
+            component: bi
+          - name: points
+            label: النقاط
+            type: object
+            list:
+              collapsible:
+                collapsed: true
+                summary: '{fields.ar}'
+            fields:
+              - name: ar
+                label: عربي
+                type: string
+              - name: en
+                label: English
+                type: string
+      - name: skills
+        label: المهارات
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{fields.ar}'
+        fields:
+          - name: ar
+            label: عربي
+            type: string
+          - name: en
+            label: English
+            type: string
+      - name: documentaries
+        label: الأعمال الوثائقية
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{fields.title.ar}'
+        fields:
+          - name: title
+            label: العنوان
+            component: bi
+          - name: text
+            label: الشرح
+            component: biText
+  - name: faq
+    label: الأسئلة الشائعة
+    type: file
+    path: content/faq.json
+    operations: false
+    list:
+      collapsible:
+        collapsed: true
+        summary: '{fields.question.ar}'
+    fields:
+      - name: question
+        label: السؤال
+        component: bi
+      - name: answer
+        label: الجواب
+        component: biText
+  - name: texts
+    label: نصوص الصفحة
+    type: file
+    path: content/texts.json
+    operations: false
+    fields:
+      - name: header
+        label: البداية (أول الصفحة)
+        type: object
+        collapsible:
+          collapsed: true
+          summary: البداية (أول الصفحة)
+        fields:
+          - name: pageTitle
+            label: عنوان الصفحة بالمتصفح
+            component: bi
+          - name: logo
+            label: الاسم بالشريط العلوي
+            component: bi
+          - name: n1
+            label: الاسم الكبير، السطر الأول
+            component: bi
+          - name: n2
+            label: الاسم الكبير، السطر الثاني
+            component: bi
+          - name: lead
+            label: التعريف القصير
+            component: biText
+          - name: cta1
+            label: زر العمل معي
+            component: bi
+          - name: cta2
+            label: زر الشوريل
+            component: bi
+          - name: nCta
+            label: الزر بالشريط العلوي
+            component: bi
+          - name: remote
+            label: جملة العمل عن بُعد
+            component: bi
+          - name: dev
+            label: جملة انزل لتحت
+            component: bi
+          - name: menu
+            label: كلمة القائمة
+            component: bi
+          - name: close
+            label: كلمة إغلاق
+            component: bi
+      - name: nav
+        label: أسماء القائمة
+        type: object
+        collapsible:
+          collapsed: true
+          summary: أسماء القائمة
+        fields:
+          - name: nav_services
+            label: الخدمات
+            component: bi
+          - name: nav_work
+            label: الأعمال
+            component: bi
+          - name: nav_about
+            label: القصة
+            component: bi
+          - name: nav_design
+            label: التصميم
+            component: bi
+          - name: nav_experience
+            label: الخبرة
+            component: bi
+          - name: nav_books
+            label: كتبي ومتجري
+            component: bi
+          - name: nav_pricing
+            label: الأسعار
+            component: bi
+          - name: nav_contact
+            label: تواصل
+            component: bi
+      - name: services
+        label: قسم الخدمات
+        type: object
+        collapsible:
+          collapsed: true
+          summary: قسم الخدمات
+        fields:
+          - name: svLab
+            label: اسم القسم
+            component: bi
+          - name: svH
+            label: العنوان
+            component: bi
+            description: الكلمة اللي بين نجمتين *هيك* بتطلع باللون المميز
+          - name: seePr
+            label: رابط الأسعار
+            component: bi
+          - name: onReq
+            label: السعر حسب الطلب
+            component: bi
+      - name: process
+        label: قسم طريقة العمل
+        type: object
+        collapsible:
+          collapsed: true
+          summary: قسم طريقة العمل
+        fields:
+          - name: prLab
+            label: اسم القسم
+            component: bi
+          - name: prH
+            label: العنوان
+            component: bi
+            description: الكلمة اللي بين نجمتين *هيك* بتطلع باللون المميز
+      - name: work
+        label: قسم الأعمال
+        type: object
+        collapsible:
+          collapsed: true
+          summary: قسم الأعمال
+        fields:
+          - name: wLab
+            label: اسم القسم
+            component: bi
+          - name: wH
+            label: العنوان
+            component: bi
+            description: الكلمة اللي بين نجمتين *هيك* بتطلع باللون المميز
+          - name: wS
+            label: الشرح
+            component: biText
+          - name: snd
+            label: زر الصوت
+            component: bi
+          - name: mute
+            label: زر الكتم
+            component: bi
+          - name: prev
+            label: السابق
+            component: bi
+          - name: next
+            label: التالي
+            component: bi
+      - name: field
+        label: قسم التصوير الميداني
+        type: object
+        collapsible:
+          collapsed: true
+          summary: قسم التصوير الميداني
+        fields:
+          - name: fLab
+            label: اسم القسم
+            component: bi
+          - name: fH
+            label: العنوان
+            component: bi
+            description: الكلمة اللي بين نجمتين *هيك* بتطلع باللون المميز
+          - name: fS
+            label: الشرح
+            component: biText
+          - name: fN
+            label: الملاحظة
+            component: biText
+          - name: ask
+            label: زر طلب السعر
+            component: bi
+      - name: colour
+        label: قسم الألوان والصوت
+        type: object
+        collapsible:
+          collapsed: true
+          summary: قسم الألوان والصوت
+        fields:
+          - name: gLab
+            label: اسم القسم
+            component: bi
+          - name: gH
+            label: العنوان
+            component: bi
+            description: الكلمة اللي بين نجمتين *هيك* بتطلع باللون المميز
+          - name: gS
+            label: الشرح
+            component: biText
+          - name: gRaw
+            label: كلمة قبل
+            component: bi
+          - name: gFin
+            label: كلمة بعد
+            component: bi
+          - name: ticks
+            label: النقاط
+            type: object
+            list:
+              collapsible:
+                collapsed: true
+                summary: '{fields.ar}'
+            fields:
+              - name: ar
+                label: عربي
+                type: string
+              - name: en
+                label: English
+                type: string
+      - name: selected
+        label: قسم اللقطة المختارة
+        type: object
+        collapsible:
+          collapsed: true
+          summary: قسم اللقطة المختارة
+        fields:
+          - name: selLab
+            label: اسم القسم
+            component: bi
+          - name: cType
+            label: كلمة النوع
+            component: bi
+          - name: cClient
+            label: كلمة العميل
+            component: bi
+          - name: cYear
+            label: كلمة السنة
+            component: bi
+          - name: selBtn
+            label: الزر
+            component: bi
+      - name: about
+        label: قسم القصة
+        type: object
+        collapsible:
+          collapsed: true
+          summary: قسم القصة
+        fields:
+          - name: aLab
+            label: اسم القسم
+            component: bi
+          - name: aBig
+            label: الجملة الكبيرة
+            component: bi
+            description: الكلمة اللي بين نجمتين *هيك* بتطلع باللون المميز
+          - name: a1
+            label: الفقرة الأولى
+            component: biText
+          - name: a2
+            label: الفقرة الثانية
+            component: biText
+      - name: design
+        label: قسم التصميم
+        type: object
+        collapsible:
+          collapsed: true
+          summary: قسم التصميم
+        fields:
+          - name: dLab
+            label: اسم القسم
+            component: bi
+          - name: dH
+            label: العنوان
+            component: bi
+            description: الكلمة اللي بين نجمتين *هيك* بتطلع باللون المميز
+          - name: dS
+            label: الشرح
+            component: biText
+          - name: dN
+            label: الملاحظة
+            component: biText
+      - name: experience
+        label: قسم الخبرة
+        type: object
+        collapsible:
+          collapsed: true
+          summary: قسم الخبرة
+        fields:
+          - name: xLab
+            label: اسم القسم
+            component: bi
+          - name: xH
+            label: العنوان
+            component: bi
+            description: الكلمة اللي بين نجمتين *هيك* بتطلع باللون المميز
+          - name: sk
+            label: عنوان المهارات
+            component: bi
+          - name: dw
+            label: عنوان الأعمال الوثائقية
+            component: bi
+          - name: ed
+            label: عنوان التعليم
+            component: bi
+          - name: edu
+            label: التعليم
+            component: biText
+      - name: books
+        label: قسم الكتب والمتجر
+        type: object
+        collapsible:
+          collapsed: true
+          summary: قسم الكتب والمتجر
+        fields:
+          - name: bLab
+            label: اسم القسم
+            component: bi
+          - name: bH
+            label: العنوان
+            component: bi
+            description: الكلمة اللي بين نجمتين *هيك* بتطلع باللون المميز
+          - name: bStore
+            label: زر الكتب
+            component: bi
+          - name: bShop
+            label: زر المتجر
+            component: bi
+          - name: getBook
+            label: زر شراء الكتاب
+            component: bi
+          - name: shH
+            label: عنوان المتجر
+            component: bi
+          - name: shP
+            label: شرح المتجر
+            component: biText
+          - name: shT1
+            label: منتج 1
+            component: bi
+          - name: shT2
+            label: منتج 2
+            component: bi
+          - name: shT3
+            label: منتج 3
+            component: bi
+      - name: faq
+        label: قسم الأسئلة
+        type: object
+        collapsible:
+          collapsed: true
+          summary: قسم الأسئلة
+        fields:
+          - name: qLab
+            label: اسم القسم
+            component: bi
+          - name: qH
+            label: العنوان
+            component: bi
+            description: الكلمة اللي بين نجمتين *هيك* بتطلع باللون المميز
+      - name: pricing
+        label: قسم الأسعار
+        type: object
+        collapsible:
+          collapsed: true
+          summary: قسم الأسعار
+        fields:
+          - name: pLab
+            label: اسم القسم
+            component: bi
+          - name: pH
+            label: العنوان
+            component: bi
+            description: الكلمة اللي بين نجمتين *هيك* بتطلع باللون المميز
+          - name: pS
+            label: الشرح
+            component: biText
+          - name: tYt
+            label: تبويب يوتيوب
+            component: bi
+          - name: tRl
+            label: تبويب الريلز
+            component: bi
+          - name: pick
+            label: كلمة اختر
+            component: bi
+          - name: pay
+            label: زر PayPal
+            component: bi
+          - name: pop
+            label: شارة الأكثر طلباً
+            component: bi
+      - name: contact
+        label: قسم التواصل وآخر الصفحة
+        type: object
+        collapsible:
+          collapsed: true
+          summary: قسم التواصل وآخر الصفحة
+        fields:
+          - name: cLab
+            label: اسم القسم
+            component: bi
+          - name: cH
+            label: العنوان
+            component: bi
+          - name: cS
+            label: الشرح
+            component: biText
+          - name: cBtn
+            label: زر ابدأ مشروعك
+            component: bi
+          - name: cCopy
+            label: زر نسخ الإيميل
+            component: bi
+          - name: copied
+            label: بعد النسخ
+            component: bi
+          - name: sReel
+            label: رابط الشوريل
+            component: bi
+          - name: sBooks
+            label: رابط الكتب
+            component: bi
+          - name: end
+            label: آخر كلمة بالصفحة
+            component: bi
+          - name: mq
+            label: الشريط المتحرك
+            type: object
+            list:
+              collapsible:
+                collapsed: true
+                summary: '{fields.ar}'
+            fields:
+              - name: ar
+                label: عربي
+                type: string
+              - name: en
+                label: English
+                type: string
+  - name: settings
+    label: الروابط والتواصل
+    type: file
+    path: content/settings.json
+    operations: false
+    fields:
+      - name: email
+        label: الإيميل
+        type: string
+        required: true
+        pattern:
+          regex: ^[^@\s]+@[^@\s]+\.[^@\s]+$
+          message: الإيميل مش صحيح
+      - name: paypal
+        label: اسم حساب PayPal.me
+        type: string
+        required: true
+        pattern:
+          regex: ^[A-Za-z0-9]+$
+          message: الاسم بس، بدون رابط
+        description: 'انتبه: الدفعات بتروح لهاد الحساب'
+      - name: handle
+        label: الاسم على شاشة الريلز
+        type: string
+      - name: showreel
+        label: رابط الشوريل
+        type: string
+        pattern:
+          regex: ^https://\S+$
+          message: لازم يبدأ بـ https://
+      - name: youtube
+        label: يوتيوب
+        type: string
+        pattern:
+          regex: ^https://\S+$
+          message: لازم يبدأ بـ https://
+      - name: instagram
+        label: إنستغرام
+        type: string
+        pattern:
+          regex: ^https://\S+$
+          message: لازم يبدأ بـ https://
+      - name: tiktok
+        label: تيك توك
+        type: string
+        pattern:
+          regex: ^https://\S+$
+          message: لازم يبدأ بـ https://
+      - name: books
+        label: متجر الكتب
+        type: string
+        pattern:
+          regex: ^https://\S+$
+          message: لازم يبدأ بـ https://
+      - name: shop
+        label: متجر التصاميم
+        type: string
+        pattern:
+          regex: ^https://\S+$
+          message: لازم يبدأ بـ https://
+      - name: gradeImage
+        label: صورة قسم الألوان
+        type: image
+        options:
+          media: images

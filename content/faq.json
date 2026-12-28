@@ -1,0 +1,52 @@
+[
+  {
+    "question": {
+      "ar": "كيف بعتلك اللقطات؟",
+      "en": "How do I send you my footage?"
+    },
+    "answer": {
+      "ar": "ارفع اللقطات على Google Drive أو WeTransfer وابعثلي الرابط بالإيميل، مع كم سطر عن الفيديو اللي بدك إياه.",
+      "en": "Upload your clips to Google Drive or WeTransfer and email me the link, with a few lines about the video you want."
+    }
+  },
+  {
+    "question": {
+      "ar": "قديش بياخد التسليم؟",
+      "en": "How fast is delivery?"
+    },
+    "answer": {
+      "ar": "من يوم لـ5 أيام حسب الباقة. كل باقة مكتوب عليها مدة التسليم.",
+      "en": "From 1 to 5 days, depending on the package. Each package shows its delivery time."
+    }
+  },
+  {
+    "question": {
+      "ar": "كم تعديل مشمول؟",
+      "en": "How many revisions are included?"
+    },
+    "answer": {
+      "ar": "من 1 لـ3 حسب الباقة. التعديل الإضافي بـ5 دولار.",
+      "en": "From 1 to 3, depending on the package. An extra revision is $5."
+    }
+  },
+  {
+    "question": {
+      "ar": "كيف بدفع؟",
+      "en": "How do I pay?"
+    },
+    "answer": {
+      "ar": "عبر PayPal. كل باقة إلها زر PayPal خاص فيها.",
+      "en": "By PayPal. Each package has its own PayPal button."
+    }
+  },
+  {
+    "question": {
+      "ar": "بتعمل مونتاج بالعربي؟",
+      "en": "Can you edit in Arabic?"
+    },
+    "answer": {
+      "ar": "آه. بكتب الترجمة والعناوين والنصوص على الشاشة بالعربي أو الإنجليزي.",
+      "en": "Yes. I write captions, titles and on-screen text in Arabic or English."
+    }
+  }
+]

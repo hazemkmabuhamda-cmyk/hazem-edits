@@ -1,0 +1,42 @@
+[
+  {
+    "title": {
+      "ar": "تصوير ميداني",
+      "en": "Field filming"
+    },
+    "text": {
+      "ar": "تصوير بأسلوب الأخبار بالموقع: تقارير، مقابلات، ولقطات مساندة، بالطريقة اللي بتحتاجها طواقم التلفزيون.",
+      "en": "News-style shooting on location: reports, interviews and B-roll, filmed the way TV crews need it."
+    }
+  },
+  {
+    "title": {
+      "ar": "تصوير وفيديو بالقطعة",
+      "en": "Per-assignment shooting and video"
+    },
+    "text": {
+      "ar": "تصوير واحد، فيديو واحد، أو باقة. بتدفع على الشغلة بدون عقد.",
+      "en": "One shoot, one video or one package. You pay for the job, with no contract."
+    }
+  },
+  {
+    "title": {
+      "ar": "تصوير حفلات ومناسبات",
+      "en": "Event filming and photography"
+    },
+    "text": {
+      "ar": "أعراس وحفلات ومؤتمرات ومناسبات، مع فيلم مُمنتج وصور.",
+      "en": "Weddings, parties, conferences and other occasions, with an edited film and photos."
+    }
+  },
+  {
+    "title": {
+      "ar": "تعاون مع القنوات والوكالات",
+      "en": "Collaboration with channels and agencies"
+    },
+    "text": {
+      "ar": "دعم مستمر بالمونتاج والإنتاج لفريقك، عن بُعد.",
+      "en": "Ongoing editing and production support for your team, remote."
+    }
+  }
+]

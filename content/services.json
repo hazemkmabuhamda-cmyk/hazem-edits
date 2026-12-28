@@ -1,0 +1,74 @@
+[
+  {
+    "title": {
+      "ar": "ريلز وشورتس",
+      "en": "Reels and shorts"
+    },
+    "text": {
+      "ar": "مونتاج عمودي لتيك توك وإنستغرام وشورتس يوتيوب، مع بدايات جاذبة وترجمة وموسيقى ومؤثرات.",
+      "en": "Vertical edits for TikTok, Instagram and YouTube Shorts, with hooks, captions, music and sound effects."
+    },
+    "tags": "9:16 · Captions · Hooks",
+    "hasPrice": true
+  },
+  {
+    "title": {
+      "ar": "فيديوهات يوتيوب",
+      "en": "YouTube videos"
+    },
+    "text": {
+      "ar": "بناء القصة والإيقاع والترجمة والتلوين والصوت النظيف للفيديوهات الطويلة.",
+      "en": "Story structure, pacing, captions, colour and clean audio for long-form videos."
+    },
+    "tags": "16:9 · Story · Colour",
+    "hasPrice": true
+  },
+  {
+    "title": {
+      "ar": "فيديوهات إعلانية",
+      "en": "Promo and ad videos"
+    },
+    "text": {
+      "ar": "إعلانات لمنتجات ومطاعم ومحلات وكتب، مع موشن جرافيك ودعوة واضحة للطلب.",
+      "en": "Product, restaurant, shop and book promos with motion graphics and a clear call to action."
+    },
+    "tags": "Ads · Motion · Sound",
+    "hasPrice": true
+  },
+  {
+    "title": {
+      "ar": "فيديوهات UGC",
+      "en": "UGC videos"
+    },
+    "text": {
+      "ar": "فيديوهات قصيرة بأسلوب الزبون للمنتجات والمطاعم والتطبيقات والبراندات، لتيك توك والريلز والإعلانات. بمقدّم حقيقي أو بالذكاء الاصطناعي.",
+      "en": "Customer-style short videos for products, restaurants, apps and brands, made for TikTok, Reels and ads. Real or AI-made presenters."
+    },
+    "tags": "UGC · AI · Ads",
+    "hasPrice": false
+  },
+  {
+    "title": {
+      "ar": "تصميم",
+      "en": "Design"
+    },
+    "text": {
+      "ar": "شعارات، منيو، بانرات، دعوات، وإعلانات سوشيال ميديا.",
+      "en": "Logos, menus, banners, invitations and social media ads."
+    },
+    "tags": "Logos · Menus · Social",
+    "hasPrice": true
+  },
+  {
+    "title": {
+      "ar": "وثائقي",
+      "en": "Documentary"
+    },
+    "text": {
+      "ar": "بحث وكتابة ومونتاج لقصص وثائقية وتاريخية، بالعربي والإنجليزي.",
+      "en": "Research, scripting and editing for documentary and historical stories, in Arabic and English."
+    },
+    "tags": "Research · Script · Edit",
+    "hasPrice": false
+  }
+]

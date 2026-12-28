@@ -1,0 +1,58 @@
+[
+  {
+    "day": {
+      "en": "Day 0",
+      "ar": "اليوم 0"
+    },
+    "title": {
+      "ar": "ابعث لقطاتك",
+      "en": "Send your footage"
+    },
+    "text": {
+      "ar": "ابعث رابط Google Drive أو WeTransfer وقلّي الفيديو لشو.",
+      "en": "Share a Google Drive or WeTransfer link and tell me what the video is for."
+    }
+  },
+  {
+    "day": {
+      "en": "Day 1–3",
+      "ar": "اليوم 1–3"
+    },
+    "title": {
+      "ar": "أنا بعمل المونتاج",
+      "en": "I edit"
+    },
+    "text": {
+      "ar": "القصة والإيقاع والترجمة والألوان والموسيقى والصوت، حسب منصتك.",
+      "en": "Story, pacing, captions, colour, music and sound, cut for your platform."
+    }
+  },
+  {
+    "day": {
+      "en": "Review",
+      "ar": "مراجعة"
+    },
+    "title": {
+      "ar": "أنت بتراجع",
+      "en": "You review"
+    },
+    "text": {
+      "ar": "بتشوف المونتاج وبتطلب تعديلات، حسب الباقة.",
+      "en": "Watch the cut and ask for changes. Revisions depend on the package."
+    }
+  },
+  {
+    "day": {
+      "en": "Delivery",
+      "ar": "التسليم"
+    },
+    "title": {
+      "ar": "ادفع وانشر",
+      "en": "Pay and publish"
+    },
+    "text": {
+      "ar": "الدفع عبر PayPal وبتستلم الملف النهائي جاهز للنشر.",
+      "en": "Pay by PayPal and get the final file, ready to post."
+    }
+  }
+]

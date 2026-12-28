@@ -1,0 +1,424 @@
+{
+  "header": {
+    "pageTitle": {
+      "ar": "حازم أبو حمدة | مصور تلفزيوني ومونتير وصانع أفلام",
+      "en": "Hazem Abu Hamda | TV cameraman, video editor, filmmaker"
+    },
+    "logo": {
+      "ar": "حازم أبو حمدة",
+      "en": "HAZEM ABU HAMDA"
+    },
+    "n1": {
+      "ar": "حازم",
+      "en": "Hazem"
+    },
+    "n2": {
+      "ar": "أبو حمدة",
+      "en": "Abu Hamda"
+    },
+    "lead": {
+      "ar": "مصور تلفزيوني ومونتير وصانع أفلام وثائقية من غزة. قرابة 15 سنة بتصوير الأخبار من الميدان. اليوم بكوالالمبور، بعمل مونتاج لقنوات وصنّاع محتوى من كل العالم.",
+      "en": "TV cameraman, video editor and documentary filmmaker from Gaza. Nearly 15 years of filming news on the ground. Now in Kuala Lumpur, editing for channels and creators worldwide."
+    },
+    "cta1": {
+      "ar": "اشتغل معي",
+      "en": "Work with me"
+    },
+    "cta2": {
+      "ar": "شاهد الشوريل",
+      "en": "Watch showreel"
+    },
+    "nCta": {
+      "ar": "اشتغل معي",
+      "en": "Work with me"
+    },
+    "remote": {
+      "ar": "عن بُعد · لأي مكان بالعالم",
+      "en": "Remote · Working worldwide"
+    },
+    "dev": {
+      "ar": "انزل لتكتمل الصورة",
+      "en": "Scroll to develop"
+    },
+    "menu": {
+      "ar": "القائمة",
+      "en": "Menu"
+    },
+    "close": {
+      "ar": "إغلاق",
+      "en": "Close"
+    }
+  },
+  "nav": {
+    "nav_services": {
+      "ar": "الخدمات",
+      "en": "Services"
+    },
+    "nav_work": {
+      "ar": "الأعمال",
+      "en": "Work"
+    },
+    "nav_about": {
+      "ar": "القصة",
+      "en": "Story"
+    },
+    "nav_design": {
+      "ar": "التصميم",
+      "en": "Design"
+    },
+    "nav_experience": {
+      "ar": "الخبرة",
+      "en": "Experience"
+    },
+    "nav_books": {
+      "ar": "كتبي ومتجري",
+      "en": "Books & shop"
+    },
+    "nav_pricing": {
+      "ar": "الأسعار",
+      "en": "Pricing"
+    },
+    "nav_contact": {
+      "ar": "تواصل",
+      "en": "Contact"
+    }
+  },
+  "services": {
+    "svLab": {
+      "ar": "شو بعمل",
+      "en": "What I do"
+    },
+    "svH": {
+      "ar": "مونتاج لكل *شاشة*",
+      "en": "Edits for every *screen*"
+    },
+    "seePr": {
+      "ar": "شوف الأسعار ↓",
+      "en": "See prices ↓"
+    },
+    "onReq": {
+      "ar": "السعر حسب الطلب",
+      "en": "Price on request"
+    }
+  },
+  "process": {
+    "prLab": {
+      "ar": "طريقة العمل",
+      "en": "Process"
+    },
+    "prH": {
+      "ar": "من اللقطات الخام *للنشر*",
+      "en": "From raw clips to *ready to post*"
+    }
+  },
+  "work": {
+    "wLab": {
+      "ar": "أعمال مختارة",
+      "en": "Selected work"
+    },
+    "wH": {
+      "ar": "ريلز معمولة *للفيد*",
+      "en": "Reels made for *the feed*"
+    },
+    "wS": {
+      "ar": "ريلز إعلانية مع موشن جرافيك وعناوين وموسيقى ومؤثرات صوتية. المكتوب عليها «قالب» نماذج لعلامات خيالية. اضغط «صوت» لتسمع.",
+      "en": "Promo reels with motion graphics, titles, music and sound effects. Reels marked Template are samples for fictional brands. Tap Sound to listen."
+    },
+    "snd": {
+      "ar": "صوت",
+      "en": "Sound"
+    },
+    "mute": {
+      "ar": "كتم",
+      "en": "Mute"
+    },
+    "prev": {
+      "ar": "السابق",
+      "en": "Previous"
+    },
+    "next": {
+      "ar": "التالي",
+      "en": "Next"
+    }
+  },
+  "field": {
+    "fLab": {
+      "ar": "بالموقع",
+      "en": "On location"
+    },
+    "fH": {
+      "ar": "تصوير، مناسبات، و*عمل بالقطعة*",
+      "en": "Filming, events and *freelance*"
+    },
+    "fS": {
+      "ar": "خمسة عشر عاماً من تصوير الأخبار بالميدان، متاحة لقناتك أو وكالتك أو مناسبتك. السعر حسب المهمة.",
+      "en": "Fifteen years filming news on the ground, available for your channel, agency or event. Priced per assignment."
+    },
+    "fN": {
+      "ar": "التصوير الميداني وتصوير المناسبات: مهام خارج ماليزيا وحسب الطلب. المونتاج والتعاون: عن بُعد، لأي مكان بالعالم.",
+      "en": "Filming and event shoots: assignments outside Malaysia, on request. Editing and collaboration: remote, worldwide."
+    },
+    "ask": {
+      "ar": "اطلب عرض سعر",
+      "en": "Ask for a quote"
+    }
+  },
+  "colour": {
+    "gLab": {
+      "ar": "الألوان والصوت",
+      "en": "Colour and sound"
+    },
+    "gH": {
+      "ar": "لقطة باهتة. *ونتيجة* سينمائية.",
+      "en": "Flat in. *Graded* out."
+    },
+    "gS": {
+      "ar": "اسحب السلايدر. التلوين بيغيّر إحساس الصورة، والصوت النظيف بخلّي الناس تكمّل. عرض توضيحي على صورة نموذجية.",
+      "en": "Drag the slider. A grade changes how a picture feels, and good sound keeps people watching. Demo on a sample image."
+    },
+    "gRaw": {
+      "ar": "قبل",
+      "en": "Flat"
+    },
+    "gFin": {
+      "ar": "بعد",
+      "en": "Graded"
+    },
+    "ticks": [
+      {
+        "ar": "تصحيح ألوان ولوك مناسب لهويتك",
+        "en": "Colour correction and a look that fits your brand"
+      },
+      {
+        "ar": "صوت نظيف وموسيقى ومؤثرات",
+        "en": "Clean audio, music and sound effects"
+      },
+      {
+        "ar": "ترجمة بالعربي أو الإنجليزي، بدايات جاذبة وإيقاع",
+        "en": "Captions in Arabic or English, hooks and pacing"
+      }
+    ]
+  },
+  "selected": {
+    "selLab": {
+      "ar": "لقطة مختارة",
+      "en": "Selected frame"
+    },
+    "cType": {
+      "ar": "النوع",
+      "en": "Type"
+    },
+    "cClient": {
+      "ar": "العميل",
+      "en": "Client"
+    },
+    "cYear": {
+      "ar": "السنة",
+      "en": "Year"
+    },
+    "selBtn": {
+      "ar": "بدي تصميم زي هيك",
+      "en": "Get a design like this"
+    }
+  },
+  "about": {
+    "aLab": {
+      "ar": "القصة",
+      "en": "The story"
+    },
+    "aBig": {
+      "ar": "مصور من غزة قضى خمسة عشر عاماً يصوّر الأخبار. *واليوم بعمل مونتاج لقطاتك بنفس العين اللي بتشوف القصة.*",
+      "en": "A cameraman from Gaza who spent fifteen years filming the news. *Now I cut your footage with the same eye for story.*"
+    },
+    "a1": {
+      "ar": "كبرت في غزة ودرست العلاقات العامة والإعلام في جامعة الأقصى. اشتغلت قرابة خمسة عشر عاماً مصوراً تلفزيونياً ومصوراً صحفياً لقنوات ووكالات محلية ودولية، وغطيت أربع حروب ميدانياً.",
+      "en": "I grew up in Gaza and studied public relations and media at Al-Aqsa University. I spent nearly fifteen years filming for TV as a cameraman and photojournalist, for local and international channels and agencies, including four wars covered on the ground."
+    },
+    "a2": {
+      "ar": "علّمتني الأخبار شو اللي بخلّي الناس تكمّل المشاهدة: قصة واضحة، صور صادقة، ولا ثانية ضايعة. من 2021 وأنا بكوالالمبور، بصنع محتوى وثائقي عن غزة، بكتب كتب، وبعمل مونتاج لقنوات وصنّاع محتوى من كل مكان.",
+      "en": "News taught me what keeps people watching: a clear story, honest pictures and no wasted seconds. Since 2021 I've been based in Kuala Lumpur, where I make documentary content about Gaza, write books, and edit for channels and creators anywhere."
+    }
+  },
+  "design": {
+    "dLab": {
+      "ar": "التصميم",
+      "en": "Design"
+    },
+    "dH": {
+      "ar": "هويات، منيو، و*مطبوعات*",
+      "en": "Brands, menus and *print*"
+    },
+    "dS": {
+      "ar": "نماذج تصاميم لعلامات خيالية، معروضة كصور واقعية. اضغط على أي تصميم ليكبر.",
+      "en": "Sample designs for fictional brands, shown as real-world mockups. Tap one to see it full size."
+    },
+    "dN": {
+      "ar": "كل العلامات هنا خيالية، والصور معمولة بأدوات ذكاء اصطناعي.",
+      "en": "All brands shown are fictional. Mockup photos made with AI tools."
+    }
+  },
+  "experience": {
+    "xLab": {
+      "ar": "الخبرة",
+      "en": "Experience"
+    },
+    "xH": {
+      "ar": "من غرف أخبار غزة *لكوالالمبور*",
+      "en": "From Gaza newsrooms to *Kuala Lumpur*"
+    },
+    "sk": {
+      "ar": "المهارات والأدوات",
+      "en": "Skills and tools"
+    },
+    "dw": {
+      "ar": "أعمال وثائقية",
+      "en": "Documentary work"
+    },
+    "ed": {
+      "ar": "التعليم",
+      "en": "Education"
+    },
+    "edu": {
+      "ar": "العلاقات العامة والإعلام، جامعة الأقصى، غزة (2011–2013، أكملت سنتين)",
+      "en": "Public Relations and Media, Al-Aqsa University, Gaza (2011–2013, two years completed)"
+    }
+  },
+  "books": {
+    "bLab": {
+      "ar": "كتبي ومتجري",
+      "en": "Books and shop"
+    },
+    "bH": {
+      "ar": "كتبي *ومتجري*",
+      "en": "My books and *my shop*"
+    },
+    "bStore": {
+      "ar": "زور كتبي",
+      "en": "Visit my books"
+    },
+    "bShop": {
+      "ar": "زور متجري",
+      "en": "Visit my shop"
+    },
+    "getBook": {
+      "ar": "احصل على الكتاب",
+      "en": "Get the book"
+    },
+    "shH": {
+      "ar": "متجري",
+      "en": "My shop"
+    },
+    "shP": {
+      "ar": "بلايز وأكواب وستيكرات وغيرها بتصاميمي. الطباعة والشحن لكل العالم عن طريق Redbubble.",
+      "en": "T-shirts, mugs, stickers and more with my own designs. Printed and shipped worldwide by Redbubble."
+    },
+    "shT1": {
+      "ar": "بلايز",
+      "en": "T-shirts"
+    },
+    "shT2": {
+      "ar": "أكواب",
+      "en": "Mugs"
+    },
+    "shT3": {
+      "ar": "ستيكرات",
+      "en": "Stickers"
+    }
+  },
+  "faq": {
+    "qLab": {
+      "ar": "أسئلة",
+      "en": "FAQ"
+    },
+    "qH": {
+      "ar": "أسئلة *وأجوبة*",
+      "en": "Questions, *answered*"
+    }
+  },
+  "pricing": {
+    "pLab": {
+      "ar": "الباقات",
+      "en": "Packages"
+    },
+    "pH": {
+      "ar": "أسعار *واضحة*",
+      "en": "Clear *prices*"
+    },
+    "pS": {
+      "ar": "الأسعار بالدولار الأمريكي والدفع عبر PayPal. مش متأكد أي باقة تناسبك؟ ابعثلي لقطاتك وأنا بقلك.",
+      "en": "Prices in US dollars, paid by PayPal. Not sure which fits? Email me your footage and I'll tell you."
+    },
+    "tYt": {
+      "ar": "مونتاج يوتيوب",
+      "en": "YouTube editing"
+    },
+    "tRl": {
+      "ar": "ريلز وشورتس",
+      "en": "Reels and shorts"
+    },
+    "pick": {
+      "ar": "اختر",
+      "en": "Choose"
+    },
+    "pay": {
+      "ar": "ادفع عبر PayPal",
+      "en": "Pay with PayPal"
+    },
+    "pop": {
+      "ar": "الأكثر طلباً",
+      "en": "Most popular"
+    }
+  },
+  "contact": {
+    "cLab": {
+      "ar": "تواصل",
+      "en": "Contact"
+    },
+    "cH": {
+      "ar": "خلّينا نعمل فيديو بينحضر",
+      "en": "Let's make it watchable"
+    },
+    "cS": {
+      "ar": "ابعثلي رابط اللقطات وكم سطر عن الفيديو اللي بدك إياه، وبرد عليك بالباقة المناسبة وموعد التسليم.",
+      "en": "Send me a link to your clips and a few lines about the video you want. I'll reply with the package that fits and when you'll get it."
+    },
+    "cBtn": {
+      "ar": "ابدأ مشروعك",
+      "en": "Start a project"
+    },
+    "cCopy": {
+      "ar": "انسخ الإيميل",
+      "en": "Copy email"
+    },
+    "copied": {
+      "ar": "تم النسخ",
+      "en": "Copied"
+    },
+    "sReel": {
+      "ar": "الشوريل",
+      "en": "Showreel"
+    },
+    "sBooks": {
+      "ar": "الكتب",
+      "en": "Books"
+    },
+    "end": {
+      "ar": "نهاية الشريط",
+      "en": "End of reel"
+    },
+    "mq": [
+      {
+        "ar": "خلّينا نعمل إشي بيستاهل المشاهدة",
+        "en": "Let's make something worth watching"
+      },
+      {
+        "ar": "ابدأ مشروعك",
+        "en": "Start a project"
+      },
+      {
+        "ar": "عن بُعد · لكل العالم",
+        "en": "Remote · Worldwide"
+      }
+    ]
+  }
+}

@@ -1,0 +1,114 @@
+[
+  {
+    "title": {
+      "ar": "ستاكد برجر",
+      "en": "Stack'd Burgers"
+    },
+    "subtitle": {
+      "ar": "إعلان مطعم · 2026",
+      "en": "Restaurant promo · 2026"
+    },
+    "badge": {
+      "ar": "قالب",
+      "en": "Template"
+    },
+    "video": "media/reel-burger.mp4",
+    "cover": "media/reel-burger.jpg"
+  },
+  {
+    "title": {
+      "ar": "أورفان كوفي",
+      "en": "Orvane Coffee"
+    },
+    "subtitle": {
+      "ar": "إطلاق مقهى · 2026",
+      "en": "Café launch · 2026"
+    },
+    "badge": {
+      "ar": "قالب",
+      "en": "Template"
+    },
+    "video": "media/reel-cafe.mp4",
+    "cover": "media/reel-cafe.jpg"
+  },
+  {
+    "title": {
+      "ar": "البيت الفلسطيني",
+      "en": "The Palestinian House"
+    },
+    "subtitle": {
+      "ar": "أطباق مطعم · 2026",
+      "en": "Restaurant dishes · 2026"
+    },
+    "badge": {
+      "ar": "قالب",
+      "en": "Template"
+    },
+    "video": "media/reel-restaurant.mp4",
+    "cover": "media/reel-restaurant.jpg"
+  },
+  {
+    "title": {
+      "ar": "عينة UGC · مطعم",
+      "en": "UGC sample · restaurant"
+    },
+    "subtitle": {
+      "ar": "عينة UGC بالذكاء الاصطناعي · بأسلوب زبون",
+      "en": "AI UGC sample · customer style"
+    },
+    "badge": {
+      "en": "AI UGC",
+      "ar": "UGC بالذكاء"
+    },
+    "video": "media/ugc-restaurant.mp4",
+    "cover": "media/ugc-restaurant.jpg"
+  },
+  {
+    "title": {
+      "ar": "عينة UGC · براند قهوة",
+      "en": "UGC sample · coffee brand"
+    },
+    "subtitle": {
+      "ar": "عينة UGC بالذكاء الاصطناعي · بأسلوب زبون",
+      "en": "AI UGC sample · customer style"
+    },
+    "badge": {
+      "en": "AI UGC",
+      "ar": "UGC بالذكاء"
+    },
+    "video": "media/ugc-coffee.mp4",
+    "cover": "media/ugc-coffee.jpg"
+  },
+  {
+    "title": {
+      "ar": "إعلان متجر كتب",
+      "en": "Book store promo"
+    },
+    "subtitle": {
+      "ar": "إعلان مؤلف · 2026",
+      "en": "Author promo · 2026"
+    },
+    "badge": {
+      "ar": "",
+      "en": ""
+    },
+    "video": "media/book-reel-clean.mp4",
+    "cover": "media/book-reel-clean.jpg"
+  },
+  {
+    "title": {
+      "ar": "متجر تصاميم غزة",
+      "en": "Gaza designs shop"
+    },
+    "subtitle": {
+      "ar": "إعلان منتجات · 2026",
+      "en": "Product promo · 2026"
+    },
+    "badge": {
+      "ar": "",
+      "en": ""
+    },
+    "video": "media/gaza-reel-clean.mp4",
+    "cover": "media/gaza-reel-clean.jpg"
+  }
+]

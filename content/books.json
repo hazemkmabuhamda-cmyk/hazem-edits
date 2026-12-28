@@ -1,0 +1,26 @@
+[
+  {
+    "title": {
+      "ar": "أرى مدينتي تُمحى من بعيد",
+      "en": "I Watch My City Erased from Afar"
+    },
+    "text": {
+      "ar": "شهادة مصور صحفي من غزة في المنفى. سيرة ذاتية.",
+      "en": "The testimony of a photojournalist from Gaza in exile. A memoir."
+    },
+    "cover": "media/book-memoir.jpg",
+    "url": "https://payhip.com/b/N9Ht3"
+  },
+  {
+    "title": {
+      "ar": "معتز وطائرة من ورق",
+      "en": "Moataz and a Kite Made of Paper"
+    },
+    "text": {
+      "ar": "رواية عن طفل من غزة، بالعربي والإنجليزي.",
+      "en": "A novel of a child from Gaza, in Arabic and English."
+    },
+    "cover": "media/book-moataz.jpg",
+    "url": "https://payhip.com/hazemabuhamda"
+  }
+]

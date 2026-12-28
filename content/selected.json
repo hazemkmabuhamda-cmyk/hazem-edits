@@ -1,0 +1,45 @@
+{
+  "title": {
+    "ar": "البيت الفلسطيني",
+    "en": "The Palestinian House"
+  },
+  "type": {
+    "ar": "هوية كاملة · منيو · لافتة · ريل إعلاني",
+    "en": "Full identity · menu · sign · promo reel"
+  },
+  "client": {
+    "ar": "علامة تجريبية",
+    "en": "Concept brand"
+  },
+  "year": "2026",
+  "images": [
+    {
+      "image": "media/tph-brand.jpg",
+      "caption": {
+        "ar": "الهوية الكاملة",
+        "en": "Full identity"
+      }
+    },
+    {
+      "image": "media/tph-menu.jpg",
+      "caption": {
+        "ar": "المنيو",
+        "en": "Menu"
+      }
+    },
+    {
+      "image": "media/tph-store.jpg",
+      "caption": {
+        "ar": "اللافتة",
+        "en": "Shop sign"
+      }
+    },
+    {
+      "image": "media/tph-social.jpg",
+      "caption": {
+        "ar": "بوستات سوشيال",
+        "en": "Social posts"
+      }
+    }
+  ]
+}

@@ -1,0 +1,200 @@
+{
+  "youtube": [
+    {
+      "name": {
+        "en": "Basic",
+        "ar": "أساسية"
+      },
+      "price": 15,
+      "popular": false,
+      "summary": {
+        "en": "1 reel or short, up to 60 seconds",
+        "ar": "ريل أو شورت واحد، حتى 60 ثانية"
+      },
+      "features": [
+        {
+          "ar": "ترجمة نصية",
+          "en": "Captions"
+        },
+        {
+          "ar": "موسيقى",
+          "en": "Music"
+        },
+        {
+          "ar": "التسليم خلال يومين",
+          "en": "Delivery in 2 days"
+        },
+        {
+          "ar": "تعديل واحد",
+          "en": "1 revision"
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Standard",
+        "ar": "قياسية"
+      },
+      "price": 40,
+      "popular": true,
+      "summary": {
+        "en": "YouTube video up to 10 minutes, or 3 reels",
+        "ar": "فيديو يوتيوب حتى 10 دقائق، أو 3 ريلز"
+      },
+      "features": [
+        {
+          "ar": "ترجمة نصية",
+          "en": "Captions"
+        },
+        {
+          "ar": "تصحيح ألوان",
+          "en": "Color correction"
+        },
+        {
+          "ar": "التسليم خلال 3 أيام",
+          "en": "Delivery in 3 days"
+        },
+        {
+          "ar": "تعديلان",
+          "en": "2 revisions"
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Premium",
+        "ar": "مميزة"
+      },
+      "price": 80,
+      "popular": false,
+      "summary": {
+        "en": "YouTube video up to 20 minutes, plus 3 shorts",
+        "ar": "فيديو يوتيوب حتى 20 دقيقة، و3 شورتس"
+      },
+      "features": [
+        {
+          "ar": "تلوين وتنظيف الصوت",
+          "en": "Color and audio cleanup"
+        },
+        {
+          "ar": "صورة مصغّرة",
+          "en": "Thumbnail"
+        },
+        {
+          "ar": "التسليم خلال 5 أيام",
+          "en": "Delivery in 5 days"
+        },
+        {
+          "ar": "3 تعديلات",
+          "en": "3 revisions"
+        }
+      ]
+    }
+  ],
+  "reels": [
+    {
+      "name": {
+        "en": "Basic",
+        "ar": "أساسية"
+      },
+      "price": 10,
+      "popular": false,
+      "summary": {
+        "en": "1 reel, up to 30 seconds",
+        "ar": "ريل واحد، حتى 30 ثانية"
+      },
+      "features": [
+        {
+          "ar": "ترجمة نصية",
+          "en": "Captions"
+        },
+        {
+          "ar": "التسليم خلال يوم",
+          "en": "Delivery in 1 day"
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Standard",
+        "ar": "قياسية"
+      },
+      "price": 25,
+      "popular": true,
+      "summary": {
+        "en": "3 reels, up to 60 seconds each",
+        "ar": "3 ريلز، حتى 60 ثانية لكل واحد"
+      },
+      "features": [
+        {
+          "ar": "ترجمة نصية",
+          "en": "Captions"
+        },
+        {
+          "ar": "مؤثرات صوتية",
+          "en": "Sound effects"
+        },
+        {
+          "ar": "التسليم خلال يومين",
+          "en": "Delivery in 2 days"
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Premium",
+        "ar": "مميزة"
+      },
+      "price": 50,
+      "popular": false,
+      "summary": {
+        "en": "7 reels",
+        "ar": "7 ريلز"
+      },
+      "features": [
+        {
+          "ar": "بدايات جاذبة",
+          "en": "Strong hooks"
+        },
+        {
+          "ar": "ترجمة متحركة",
+          "en": "Animated captions"
+        },
+        {
+          "ar": "التسليم خلال 4 أيام",
+          "en": "Delivery in 4 days"
+        }
+      ]
+    }
+  ],
+  "extras": [
+    {
+      "price": "+$5",
+      "label": {
+        "ar": "تعديل إضافي",
+        "en": "extra revision"
+      }
+    },
+    {
+      "price": "$15+",
+      "label": {
+        "ar": "تصميم شعار",
+        "en": "logo design"
+      }
+    },
+    {
+      "price": "$10+",
+      "label": {
+        "ar": "تصاميم إعلانات سوشيال ميديا",
+        "en": "social media ad designs"
+      }
+    },
+    {
+      "price": "UGC",
+      "label": {
+        "ar": "فيديوهات UGC: السعر حسب الطلب",
+        "en": "UGC videos: price on request"
+      }
+    }
+  ]
+}
