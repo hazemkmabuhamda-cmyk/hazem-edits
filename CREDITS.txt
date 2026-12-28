@@ -1,1 +1,3 @@
 hero-cam.mp4 / hero-cam.jpg: Pexels video 38492076 "Professional Videographer Adjusting Camera Setup", free Pexels licence (https://www.pexels.com/license/), no attribution required.
+
+three.min.js: three.js r128, MIT licence, copyright 2010-2021 Three.js Authors (https://threejs.org), served from this site instead of an outside CDN.

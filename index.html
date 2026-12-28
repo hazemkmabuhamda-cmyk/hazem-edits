@@ -2,6 +2,8 @@
 <html lang="en" dir="ltr">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; media-src 'self'; connect-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Hazem Abu Hamda | TV cameraman, video editor, filmmaker</title>
 <meta name="description" content="TV cameraman, video editor and filmmaker from Gaza, now in Kuala Lumpur. Reels, YouTube edits, UGC, design and field filming.">
@@ -687,7 +689,7 @@ function lens(){
  const ro=new ResizeObserver(size);ro.observe(box);size();let vis=false;new IntersectionObserver(e=>vis=e[0].isIntersecting).observe(box);
  const t1=performance.now();(function loop(){requestAnimationFrame(loop);if(!vis)return;const t=(performance.now()-t1)/1000;G.rotation.y=-.5+(reduce?0:Math.sin(t*.4)*.25);G.rotation.x=.25+(reduce?0:Math.cos(t*.3)*.1);rid.rotation.z=reduce?0:t*.08;R.render(S,C)})();
 }
-const sc=document.createElement("script");sc.src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js";sc.onload=lens;document.body.appendChild(sc);
+const sc=document.createElement("script");sc.src="three.min.js";sc.onload=lens;document.body.appendChild(sc);
 }
 (()=>{const v=document.getElementById("hbv");if(!v)return;const slow=navigator.connection&&(navigator.connection.saveData||/2g/.test(navigator.connection.effectiveType||""));if(slow||matchMedia("(prefers-reduced-motion: reduce)").matches)return;v.src=v.dataset.src;v.play().catch(()=>{})})();
 </script>
